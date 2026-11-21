@@ -1,0 +1,842 @@
+{
+  "created_utc": "2026-11-21T15:36:50+00:00",
+  "n_boot": 1000,
+  "alpha": 0.05,
+  "deciding": [
+    "breast",
+    "seqfish"
+  ],
+  "reference": [
+    "post",
+    "ant"
+  ],
+  "per_dataset": {
+    "breast": {
+      "receptors_common": 164,
+      "M": {
+        "no_ppi": 0.10544478685534028,
+        "raw": 0.10681571132661001,
+        "snorm": 0.10885755069791843,
+        "uniform": 0.10723191919575938,
+        "length_raw": 0.10681131990005047
+      },
+      "failed_cases": [],
+      "undetermined": false,
+      "D1_raw": {
+        "M": 0.10681571132661001,
+        "n_perm": 100,
+        "perm_mean": 0.10770951983240724,
+        "perm_sd": 0.0010139638913208692,
+        "p": 0.7920792079207921,
+        "label": "no_information"
+      },
+      "D2_raw": {
+        "delta": 0.0013709244712697439,
+        "ci95": [
+          -0.0008733442198397115,
+          0.0038540175435792636
+        ],
+        "receptors": 164,
+        "label": "uncertain"
+      },
+      "D1_snorm": {
+        "M": 0.10885755069791843,
+        "n_perm": 100,
+        "perm_mean": 0.1082799084589068,
+        "perm_sd": 0.0006393750962520678,
+        "p": 0.21782178217821782,
+        "label": "no_information"
+      },
+      "D2_snorm": {
+        "delta": 0.0034127638425781666,
+        "ci95": [
+          0.0013878283377839946,
+          0.005405009896161709
+        ],
+        "receptors": 164,
+        "label": "improved"
+      },
+      "D3_raw_vs_snorm": {
+        "delta": -0.0020418393713084225,
+        "ci95": [
+          -0.005032526385721437,
+          0.0009757550735740635
+        ],
+        "receptors": 164,
+        "label": "uncertain"
+      },
+      "descriptive": {
+        "uniform_vs_no_ppi": {
+          "delta": 0.001787132340419118,
+          "ci95": [
+            -0.00021029664154533046,
+            0.0038525657718974826
+          ],
+          "receptors": 164,
+          "label": "uncertain"
+        },
+        "length_raw_vs_no_ppi": {
+          "delta": 0.0013665330447102224,
+          "ci95": [
+            -0.0010050548174967997,
+            0.004202084117625538
+          ],
+          "receptors": 164,
+          "label": "uncertain"
+        },
+        "raw_vs_length_raw": {
+          "delta": 4.391426559521375e-06,
+          "ci95": [
+            -0.001660287317509026,
+            0.0012868958640983234
+          ],
+          "receptors": 164,
+          "label": "uncertain"
+        },
+        "no_ppi_vs_ref_commot_B": {
+          "delta": 0.010362829299205428,
+          "ci95": [
+            0.0057075722199573615,
+            0.015171726108347982
+          ],
+          "receptors": 164,
+          "label": "improved"
+        },
+        "M_ref_commot_B_on_its_receptors": {
+          "M": 0.09508195755613484,
+          "M_no_ppi": 0.10544478685534028,
+          "receptors": 164
+        }
+      },
+      "top_tf_5": {
+        "raw": {
+          "delta": 0.003292698265954204,
+          "ci95": [
+            0.0011994774690203033,
+            0.005847743735923466
+          ],
+          "receptors": 129,
+          "label": "improved"
+        },
+        "snorm": {
+          "delta": 0.00126789958803474,
+          "ci95": [
+            -0.0017430307487582748,
+            0.004211514266096888
+          ],
+          "receptors": 129,
+          "label": "uncertain"
+        }
+      },
+      "top_tf_20": {
+        "raw": {
+          "delta": 0.0016166827967025068,
+          "ci95": [
+            0.00015820762239784938,
+            0.0031896739095488413
+          ],
+          "receptors": 173,
+          "label": "improved"
+        },
+        "snorm": {
+          "delta": 0.005533768966561588,
+          "ci95": [
+            0.003104915175233278,
+            0.008085462858720862
+          ],
+          "receptors": 173,
+          "label": "improved"
+        }
+      }
+    },
+    "seqfish": {
+      "receptors_common": 174,
+      "M": {
+        "no_ppi": 0.04295383174706023,
+        "raw": 0.05357887537021584,
+        "snorm": 0.06581784560509084,
+        "uniform": 0.06002616205310173,
+        "length_raw": 0.051624272140478926
+      },
+      "failed_cases": [],
+      "undetermined": false,
+      "D1_raw": {
+        "M": 0.05357887537021584,
+        "n_perm": 100,
+        "perm_mean": 0.05692288213077856,
+        "perm_sd": 0.0017405902232481437,
+        "p": 0.9603960396039604,
+        "label": "no_information"
+      },
+      "D2_raw": {
+        "delta": 0.010625043623155604,
+        "ci95": [
+          0.006957219859059071,
+          0.014793932719216304
+        ],
+        "receptors": 174,
+        "label": "improved"
+      },
+      "D1_snorm": {
+        "M": 0.06581784560509084,
+        "n_perm": 100,
+        "perm_mean": 0.0641828464227992,
+        "perm_sd": 0.0014238066431820448,
+        "p": 0.1485148514851485,
+        "label": "no_information"
+      },
+      "D2_snorm": {
+        "delta": 0.022864013858030607,
+        "ci95": [
+          0.017794078865366228,
+          0.027887727280408784
+        ],
+        "receptors": 174,
+        "label": "improved"
+      },
+      "D3_raw_vs_snorm": {
+        "delta": -0.012238970234875005,
+        "ci95": [
+          -0.017517746429411108,
+          -0.0077239280273154985
+        ],
+        "receptors": 174,
+        "label": "worse"
+      },
+      "descriptive": {
+        "uniform_vs_no_ppi": {
+          "delta": 0.017072330306041494,
+          "ci95": [
+            0.013429983551047645,
+            0.020970371901882664
+          ],
+          "receptors": 174,
+          "label": "improved"
+        },
+        "length_raw_vs_no_ppi": {
+          "delta": 0.008670440393418695,
+          "ci95": [
+            0.004975781112297458,
+            0.012767232252938236
+          ],
+          "receptors": 174,
+          "label": "improved"
+        },
+        "raw_vs_length_raw": {
+          "delta": 0.0019546032297369114,
+          "ci95": [
+            -0.0009532643934306422,
+            0.005049571080670765
+          ],
+          "receptors": 174,
+          "label": "uncertain"
+        },
+        "no_ppi_vs_ref_commot_B": {
+          "delta": 0.015628283178544186,
+          "ci95": [
+            0.008289461407889418,
+            0.022531561359764564
+          ],
+          "receptors": 173,
+          "label": "improved"
+        },
+        "M_ref_commot_B_on_its_receptors": {
+          "M": 0.027423002889961242,
+          "M_no_ppi": 0.043051286068505425,
+          "receptors": 173
+        }
+      },
+      "top_tf_5": {
+        "raw": {
+          "delta": 0.010976688874875375,
+          "ci95": [
+            0.007107043487088128,
+            0.015411158167571585
+          ],
+          "receptors": 169,
+          "label": "improved"
+        },
+        "snorm": {
+          "delta": 0.016367472899567102,
+          "ci95": [
+            0.012088724223522586,
+            0.021370433932354705
+          ],
+          "receptors": 169,
+          "label": "improved"
+        }
+      },
+      "top_tf_20": {
+        "raw": {
+          "delta": 0.010996577729962148,
+          "ci95": [
+            0.007516911209345859,
+            0.014860142879150117
+          ],
+          "receptors": 174,
+          "label": "improved"
+        },
+        "snorm": {
+          "delta": 0.02322154536123528,
+          "ci95": [
+            0.018599153563659144,
+            0.027674646574929546
+          ],
+          "receptors": 174,
+          "label": "improved"
+        }
+      }
+    },
+    "post": {
+      "receptors_common": 138,
+      "M": {
+        "no_ppi": 0.09597255653016923,
+        "raw": 0.10421098087232972,
+        "snorm": 0.10645950797956266,
+        "uniform": 0.10839422274543205,
+        "length_raw": 0.10887267978530875
+      },
+      "failed_cases": [],
+      "undetermined": false,
+      "D1_raw": {
+        "M": 0.10421098087232972,
+        "n_perm": 100,
+        "perm_mean": 0.10651647361542574,
+        "perm_sd": 0.003170992936098718,
+        "p": 0.7920792079207921,
+        "label": "no_information"
+      },
+      "D2_raw": {
+        "delta": 0.008238424342160478,
+        "ci95": [
+          0.0018477056437528148,
+          0.014929035308848836
+        ],
+        "receptors": 138,
+        "label": "improved"
+      },
+      "D1_snorm": {
+        "M": 0.10645950797956266,
+        "n_perm": 100,
+        "perm_mean": 0.10818554528313216,
+        "perm_sd": 0.002348382205629728,
+        "p": 0.7524752475247525,
+        "label": "no_information"
+      },
+      "D2_snorm": {
+        "delta": 0.010486951449393428,
+        "ci95": [
+          0.004420577838943217,
+          0.017198142657090156
+        ],
+        "receptors": 138,
+        "label": "improved"
+      },
+      "D3_raw_vs_snorm": {
+        "delta": -0.0022485271072329505,
+        "ci95": [
+          -0.007737750221478752,
+          0.0038523683177090155
+        ],
+        "receptors": 138,
+        "label": "uncertain"
+      },
+      "descriptive": {
+        "uniform_vs_no_ppi": {
+          "delta": 0.01242166621526281,
+          "ci95": [
+            0.00594356683855045,
+            0.020652040608402058
+          ],
+          "receptors": 138,
+          "label": "improved"
+        },
+        "length_raw_vs_no_ppi": {
+          "delta": 0.012900123255139511,
+          "ci95": [
+            0.007599468341772465,
+            0.01926590458881656
+          ],
+          "receptors": 138,
+          "label": "improved"
+        },
+        "raw_vs_length_raw": {
+          "delta": -0.004661698912979034,
+          "ci95": [
+            -0.010523875552189189,
+            0.0008857253547766498
+          ],
+          "receptors": 138,
+          "label": "uncertain"
+        },
+        "no_ppi_vs_ref_commot_B": {
+          "delta": 0.006741618638351496,
+          "ci95": [
+            0.0017825143957286053,
+            0.012340795732325728
+          ],
+          "receptors": 138,
+          "label": "improved"
+        },
+        "M_ref_commot_B_on_its_receptors": {
+          "M": 0.08923093789181774,
+          "M_no_ppi": 0.09597255653016923,
+          "receptors": 138
+        }
+      },
+      "top_tf_5": {
+        "raw": {
+          "delta": 0.008321275097406381,
+          "ci95": [
+            0.002354058695796607,
+            0.01572862562863272
+          ],
+          "receptors": 136,
+          "label": "improved"
+        },
+        "snorm": {
+          "delta": 0.010607910444591678,
+          "ci95": [
+            0.005215105032504978,
+            0.016381284654780063
+          ],
+          "receptors": 136,
+          "label": "improved"
+        }
+      },
+      "top_tf_20": {
+        "raw": {
+          "delta": 0.008171593983919164,
+          "ci95": [
+            0.001905195352300084,
+            0.01499873268695791
+          ],
+          "receptors": 138,
+          "label": "improved"
+        },
+        "snorm": {
+          "delta": 0.009987073622109391,
+          "ci95": [
+            0.0038335966623476124,
+            0.01650628422100252
+          ],
+          "receptors": 138,
+          "label": "improved"
+        }
+      }
+    },
+    "ant": {
+      "receptors_common": 149,
+      "M": {
+        "no_ppi": 0.08637005607596894,
+        "raw": 0.08665998623030832,
+        "snorm": 0.09457856006022548,
+        "uniform": 0.09436151838234406,
+        "length_raw": 0.0907869519867699
+      },
+      "failed_cases": [],
+      "undetermined": false,
+      "D1_raw": {
+        "M": 0.08665998623030832,
+        "n_perm": 100,
+        "perm_mean": 0.09305885005877666,
+        "perm_sd": 0.002533866052744153,
+        "p": 0.9900990099009901,
+        "label": "no_information"
+      },
+      "D2_raw": {
+        "delta": 0.00028993015433937584,
+        "ci95": [
+          -0.004482940742610448,
+          0.005067571019838248
+        ],
+        "receptors": 149,
+        "label": "uncertain"
+      },
+      "D1_snorm": {
+        "M": 0.09457856006022548,
+        "n_perm": 100,
+        "perm_mean": 0.09414766866703267,
+        "perm_sd": 0.0016660619104915857,
+        "p": 0.4158415841584158,
+        "label": "no_information"
+      },
+      "D2_snorm": {
+        "delta": 0.008208503984256548,
+        "ci95": [
+          0.003175793529144839,
+          0.013288208218310789
+        ],
+        "receptors": 149,
+        "label": "improved"
+      },
+      "D3_raw_vs_snorm": {
+        "delta": -0.007918573829917173,
+        "ci95": [
+          -0.013702516610617384,
+          -0.003073386633202067
+        ],
+        "receptors": 149,
+        "label": "worse"
+      },
+      "descriptive": {
+        "uniform_vs_no_ppi": {
+          "delta": 0.00799146230637513,
+          "ci95": [
+            0.0033577303739981365,
+            0.01330018387565308
+          ],
+          "receptors": 149,
+          "label": "improved"
+        },
+        "length_raw_vs_no_ppi": {
+          "delta": 0.004416895910800959,
+          "ci95": [
+            -0.0009059774308462629,
+            0.010837495212244065
+          ],
+          "receptors": 149,
+          "label": "uncertain"
+        },
+        "raw_vs_length_raw": {
+          "delta": -0.004126965756461582,
+          "ci95": [
+            -0.01026199295584263,
+            0.0009458860379154278
+          ],
+          "receptors": 149,
+          "label": "uncertain"
+        },
+        "no_ppi_vs_ref_commot_B": {
+          "delta": 0.001877504525145981,
+          "ci95": [
+            -0.001462755066455893,
+            0.00557903165434211
+          ],
+          "receptors": 149,
+          "label": "uncertain"
+        },
+        "M_ref_commot_B_on_its_receptors": {
+          "M": 0.08449255155082296,
+          "M_no_ppi": 0.08637005607596894,
+          "receptors": 149
+        }
+      },
+      "top_tf_5": {
+        "raw": {
+          "delta": 0.0029028707581856355,
+          "ci95": [
+            -0.002034700430368597,
+            0.008441043896046711
+          ],
+          "receptors": 148,
+          "label": "uncertain"
+        },
+        "snorm": {
+          "delta": 0.007129127582043846,
+          "ci95": [
+            0.0024854580955537865,
+            0.012125040722220707
+          ],
+          "receptors": 148,
+          "label": "improved"
+        }
+      },
+      "top_tf_20": {
+        "raw": {
+          "delta": 0.002355135725930999,
+          "ci95": [
+            -0.0026999074768019812,
+            0.007753972350051779
+          ],
+          "receptors": 149,
+          "label": "uncertain"
+        },
+        "snorm": {
+          "delta": 0.008696582122122378,
+          "ci95": [
+            0.003198708333995127,
+            0.014388429729492084
+          ],
+          "receptors": 149,
+          "label": "improved"
+        }
+      }
+    }
+  },
+  "pooled": {
+    "deciding": {
+      "datasets": [
+        "breast",
+        "seqfish"
+      ],
+      "undetermined": false,
+      "D1_raw": {
+        "Z": -2.802690625669936,
+        "n_perm": 100,
+        "perm_Z_mean": 1.1565193247520256e-14,
+        "perm_Z_sd": 1.5509825280341833,
+        "p": 0.9702970297029703,
+        "label": "no_information"
+      },
+      "D2_raw": {
+        "delta": 0.006134879300938797,
+        "ci95": [
+          0.0038429845284222944,
+          0.008493343106897725
+        ],
+        "receptors": {
+          "breast": 164,
+          "seqfish": 174
+        },
+        "per_dataset_mean": {
+          "breast": 0.0013709244712697439,
+          "seqfish": 0.010625043623155604
+        },
+        "label": "improved"
+      },
+      "conclusion_raw": "no pairing information detectable under this evaluation",
+      "D1_snorm": {
+        "Z": 2.051777644321139,
+        "n_perm": 100,
+        "perm_Z_mean": 3.1192826099868396e-14,
+        "perm_Z_sd": 1.3754021152282843,
+        "p": 0.0891089108910891,
+        "label": "no_information"
+      },
+      "D2_snorm": {
+        "delta": 0.01342612923514836,
+        "ci95": [
+          0.010670989974906512,
+          0.016378865092427676
+        ],
+        "receptors": {
+          "breast": 164,
+          "seqfish": 174
+        },
+        "per_dataset_mean": {
+          "breast": 0.0034127638425781666,
+          "seqfish": 0.022864013858030607
+        },
+        "label": "improved"
+      },
+      "conclusion_snorm": "no pairing information detectable under this evaluation",
+      "D3_raw_vs_snorm": {
+        "delta": -0.0072912499342095635,
+        "ci95": [
+          -0.010202231209174545,
+          -0.004397108750962366
+        ],
+        "receptors": {
+          "breast": 164,
+          "seqfish": 174
+        },
+        "per_dataset_mean": {
+          "breast": -0.0020418393713084225,
+          "seqfish": -0.012238970234875005
+        },
+        "label": "snorm_better"
+      },
+      "descriptive": {
+        "uniform_vs_no_ppi": {
+          "delta": 0.009655843719171466,
+          "ci95": [
+            0.007589793082338116,
+            0.012034060778889126
+          ],
+          "receptors": {
+            "breast": 164,
+            "seqfish": 174
+          },
+          "per_dataset_mean": {
+            "breast": 0.001787132340419118,
+            "seqfish": 0.017072330306041494
+          },
+          "label": "improved"
+        },
+        "length_raw_vs_no_ppi": {
+          "delta": 0.005126532685761329,
+          "ci95": [
+            0.0029336220748365375,
+            0.007564212764348015
+          ],
+          "receptors": {
+            "breast": 164,
+            "seqfish": 174
+          },
+          "per_dataset_mean": {
+            "breast": 0.0013665330447102224,
+            "seqfish": 0.008670440393418695
+          },
+          "label": "improved"
+        },
+        "raw_vs_length_raw": {
+          "delta": 0.0010083466151774676,
+          "ci95": [
+            -0.0007263552603642556,
+            0.0027612444910702057
+          ],
+          "receptors": {
+            "breast": 164,
+            "seqfish": 174
+          },
+          "per_dataset_mean": {
+            "breast": 4.391426559521375e-06,
+            "seqfish": 0.0019546032297369114
+          },
+          "label": "uncertain"
+        }
+      }
+    },
+    "all_four": {
+      "datasets": [
+        "breast",
+        "seqfish",
+        "post",
+        "ant"
+      ],
+      "undetermined": false,
+      "D1_raw": {
+        "Z": -6.05508393023919,
+        "n_perm": 100,
+        "perm_Z_mean": 7.22977233635902e-15,
+        "perm_Z_sd": 2.223696082675038,
+        "p": 0.9900990099009901,
+        "label": "no_information"
+      },
+      "D2_raw": {
+        "delta": 0.005205906169491242,
+        "ci95": [
+          0.0030544417515793996,
+          0.007480031628649735
+        ],
+        "receptors": {
+          "breast": 164,
+          "seqfish": 174,
+          "post": 138,
+          "ant": 149
+        },
+        "per_dataset_mean": {
+          "breast": 0.0013709244712697439,
+          "seqfish": 0.010625043623155604,
+          "post": 0.008238424342160478,
+          "ant": 0.00028993015433937584
+        },
+        "label": "improved"
+      },
+      "conclusion_raw": "no pairing information detectable under this evaluation",
+      "D1_snorm": {
+        "Z": 1.5754163815642257,
+        "n_perm": 100,
+        "perm_Z_mean": 3.432365502931134e-14,
+        "perm_Z_sd": 1.9063660468015655,
+        "p": 0.2079207920792079,
+        "label": "no_information"
+      },
+      "D2_snorm": {
+        "delta": 0.011533276920241062,
+        "ci95": [
+          0.009242721742361864,
+          0.013952424106377719
+        ],
+        "receptors": {
+          "breast": 164,
+          "seqfish": 174,
+          "post": 138,
+          "ant": 149
+        },
+        "per_dataset_mean": {
+          "breast": 0.0034127638425781666,
+          "seqfish": 0.022864013858030607,
+          "post": 0.010486951449393428,
+          "ant": 0.008208503984256548
+        },
+        "label": "improved"
+      },
+      "conclusion_snorm": "no pairing information detectable under this evaluation",
+      "D3_raw_vs_snorm": {
+        "delta": -0.006327370750749821,
+        "ci95": [
+          -0.008703589118006824,
+          -0.0040078222790923684
+        ],
+        "receptors": {
+          "breast": 164,
+          "seqfish": 174,
+          "post": 138,
+          "ant": 149
+        },
+        "per_dataset_mean": {
+          "breast": -0.0020418393713084225,
+          "seqfish": -0.012238970234875005,
+          "post": -0.0022485271072329505,
+          "ant": -0.007918573829917173
+        },
+        "label": "snorm_better"
+      },
+      "descriptive": {
+        "uniform_vs_no_ppi": {
+          "delta": 0.00986974879749779,
+          "ci95": [
+            0.007760871242430872,
+            0.012192542172035973
+          ],
+          "receptors": {
+            "breast": 164,
+            "seqfish": 174,
+            "post": 138,
+            "ant": 149
+          },
+          "per_dataset_mean": {
+            "breast": 0.001787132340419118,
+            "seqfish": 0.017072330306041494,
+            "post": 0.01242166621526281,
+            "ant": 0.00799146230637513
+          },
+          "label": "improved"
+        },
+        "length_raw_vs_no_ppi": {
+          "delta": 0.006673764076329479,
+          "ci95": [
+            0.004530739516764794,
+            0.009126296321107223
+          ],
+          "receptors": {
+            "breast": 164,
+            "seqfish": 174,
+            "post": 138,
+            "ant": 149
+          },
+          "per_dataset_mean": {
+            "breast": 0.0013665330447102224,
+            "seqfish": 0.008670440393418695,
+            "post": 0.012900123255139511,
+            "ant": 0.004416895910800959
+          },
+          "label": "improved"
+        },
+        "raw_vs_length_raw": {
+          "delta": -0.0014678579068382377,
+          "ci95": [
+            -0.0035591527693256395,
+            0.0004885413387832703
+          ],
+          "receptors": {
+            "breast": 164,
+            "seqfish": 174,
+            "post": 138,
+            "ant": 149
+          },
+          "per_dataset_mean": {
+            "breast": 4.391426559521375e-06,
+            "seqfish": 0.0019546032297369114,
+            "post": -0.004661698912979034,
+            "ant": -0.004126965756461582
+          },
+          "label": "uncertain"
+        }
+      }
+    }
+  },
+  "note": "all_four is descriptive (post/ant were seen in Exp2)"
+}

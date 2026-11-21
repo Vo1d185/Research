@@ -1,0 +1,34 @@
+{
+  "created_utc": "2026-11-21T13:54:09+00:00",
+  "dataset": "seqfish",
+  "commot_rerun": {
+    "n": 519,
+    "mean": 0.23116688292521048,
+    "median": 0.23007276274936453
+  },
+  "receptor_only": {
+    "n": 519,
+    "mean": 0.2316539810700785,
+    "median": 0.23053842925224352
+  },
+  "commot_summary": {
+    "eps": 0.1,
+    "rho": 10.0,
+    "weights": "0.25 0.25 0.25 0.25",
+    "dis_thr_um": 103.0,
+    "niter": 10001,
+    "solves": 832,
+    "solves_at_cap": 5,
+    "solve_seconds": 173.9
+  },
+  "agreement": {
+    "pairs": 598,
+    "defined": 598,
+    "both_zero": 0,
+    "spearman_median": 1.0,
+    "spearman_min": 0.9752152327678715,
+    "rel_l1_median": 7.3862213377281744e-09,
+    "rel_l1_max": 1.3993246746196096e-08,
+    "reproduced": true
+  }
+}

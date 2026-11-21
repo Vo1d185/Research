@@ -1,0 +1,7 @@
+{
+  "plan": "reports/stage2_ppi_03/plan.md", "plan_commit": "541780ec64c108ff95c88d8a7b1af3d4adac825a", "head_commit": "638ac4df023d26cfb023b63ef5c0865a3160a522",
+  "smoke": 0, "resumed": 0, "runs_dir": "analysis_x_main", "scores": "reports/stage2_ppi_03/scores", "exp2_scores": "reports/stage2_ppi_01/scores",
+  "a_datasets": "breast seqfish post ant", "b_datasets": "post breast seqfish", "jobs": 8, "gpu_jobs": 4, "batch": 5,
+  "a_wall_seconds": 1239, "b_gpu_wall_seconds": 3535,
+  "run_started_utc": "2026-11-21T13:25:30Z", "run_finished_utc": "2026-11-21T15:36:53Z"
+}

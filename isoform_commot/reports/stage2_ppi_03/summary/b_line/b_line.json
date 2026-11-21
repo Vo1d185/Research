@@ -1,0 +1,486 @@
+{
+  "created_utc": "2026-11-21T15:36:53+00:00",
+  "note": "descriptive only (plan section 4)",
+  "datasets": {
+    "post": {
+      "metric": {
+        "paper_output": {
+          "n": 164,
+          "mean": 0.1968167257059053,
+          "median": 0.18036113100560108
+        },
+        "commot_rerun": {
+          "n": 164,
+          "mean": 0.19681674970145943,
+          "median": 0.18036113100560108
+        },
+        "receptor_only": {
+          "n": 164,
+          "mean": 0.18193966917595303,
+          "median": 0.1664051084437257
+        },
+        "ours_no_ppi": {
+          "n": 164,
+          "mean": 0.20336918338349125,
+          "median": 0.1863157542675904
+        },
+        "ours_raw": {
+          "n": 164,
+          "mean": 0.20389849744715433,
+          "median": 0.18631114039509084
+        },
+        "ours_snorm": {
+          "n": 164,
+          "mean": 0.2040102877170475,
+          "median": 0.18660738703435337
+        },
+        "ours_uniform": {
+          "n": 164,
+          "mean": 0.20327772014387863,
+          "median": 0.1863157542675904
+        }
+      },
+      "comparisons": {
+        "ours_raw_vs_ours_no_ppi": {
+          "delta_mean": 0.0005293140636630324,
+          "ci95": [
+            -0.0005044538039546695,
+            0.0016579972749318876
+          ],
+          "delta_median": 0.0,
+          "pairs": 164
+        },
+        "ours_snorm_vs_ours_no_ppi": {
+          "delta_mean": 0.000641104333556193,
+          "ci95": [
+            -0.00020572472743718241,
+            0.0016010854891328097
+          ],
+          "delta_median": 0.0,
+          "pairs": 164
+        },
+        "ours_uniform_vs_ours_no_ppi": {
+          "delta_mean": -9.146323961261147e-05,
+          "ci95": [
+            -0.000572863210302218,
+            0.0002888219392306879
+          ],
+          "delta_median": 0.0,
+          "pairs": 164
+        },
+        "ours_no_ppi_vs_commot_rerun": {
+          "delta_mean": 0.006552433682031817,
+          "ci95": [
+            0.004171780006520879,
+            0.009138621383913447
+          ],
+          "delta_median": 0.0020719491489138153,
+          "pairs": 164
+        },
+        "ours_raw_vs_commot_rerun": {
+          "delta_mean": 0.007081747745694852,
+          "ci95": [
+            0.004515230647080744,
+            0.009779267265492485
+          ],
+          "delta_median": 0.0020236502109948484,
+          "pairs": 164
+        },
+        "ours_snorm_vs_commot_rerun": {
+          "delta_mean": 0.00719353801558801,
+          "ci95": [
+            0.004697619162111808,
+            0.009956260330699516
+          ],
+          "delta_median": 0.002079656101393511,
+          "pairs": 164
+        },
+        "ours_uniform_vs_commot_rerun": {
+          "delta_mean": 0.006460970442419206,
+          "ci95": [
+            0.004076295795789288,
+            0.00914170078518192
+          ],
+          "delta_median": 0.002051188555283516,
+          "pairs": 164
+        },
+        "receptor_only_vs_commot_rerun": {
+          "delta_mean": -0.014877080525506414,
+          "ci95": [
+            -0.023003957768686113,
+            -0.008957930600535841
+          ],
+          "delta_median": -0.0016002844716015985,
+          "pairs": 164
+        },
+        "commot_rerun_vs_paper_output": {
+          "delta_mean": 2.3995554131590438e-08,
+          "ci95": [
+            -5.363590268999254e-09,
+            6.957364776219832e-08
+          ],
+          "delta_median": 0.0,
+          "pairs": 164
+        }
+      },
+      "reproduction": {
+        "step0a": true,
+        "step0b": true,
+        "step0a_detail": {
+          "created_utc": "2026-11-21T13:25:47+00:00",
+          "dataset": "post",
+          "ours": {
+            "n": 164,
+            "mean": 0.19681672570590536,
+            "median": 0.18036113100560114
+          },
+          "paper": {
+            "n_eval": 164,
+            "median": 0.18,
+            "mean_notebook": 0.19681672570590536,
+            "n_hvg": 2793
+          },
+          "n_hvg": 2793,
+          "tolerance": 0.001,
+          "checks": {
+            "n_eval": true,
+            "median": true,
+            "mean": true,
+            "n_hvg": true
+          },
+          "reproduced": true
+        },
+        "step0b_detail": {
+          "pairs": 250,
+          "defined": 250,
+          "both_zero": 0,
+          "spearman_median": 1.0,
+          "spearman_min": 0.9999999914174796,
+          "rel_l1_median": 2.9706871951796402e-08,
+          "rel_l1_max": 3.504478147089599e-08,
+          "reproduced": true
+        }
+      }
+    },
+    "breast": {
+      "metric": {
+        "paper_output": {
+          "n": 192,
+          "mean": 0.2319402412049311,
+          "median": 0.2374255425494779
+        },
+        "commot_rerun": {
+          "n": 192,
+          "mean": 0.2328207920965458,
+          "median": 0.23877723883384905
+        },
+        "receptor_only": {
+          "n": 192,
+          "mean": 0.2162748699117941,
+          "median": 0.2253361574538363
+        },
+        "ours_no_ppi": {
+          "n": 192,
+          "mean": 0.2416834574312452,
+          "median": 0.24693138081231375
+        },
+        "ours_raw": {
+          "n": 192,
+          "mean": 0.24206952210060803,
+          "median": 0.2457166538423001
+        },
+        "ours_snorm": {
+          "n": 192,
+          "mean": 0.24183510129333421,
+          "median": 0.2468140808536036
+        },
+        "ours_uniform": {
+          "n": 192,
+          "mean": 0.24177309614857068,
+          "median": 0.24693138081231375
+        }
+      },
+      "comparisons": {
+        "ours_raw_vs_ours_no_ppi": {
+          "delta_mean": 0.00038606466936284313,
+          "ci95": [
+            -0.0003549830663592958,
+            0.0011120152593426793
+          ],
+          "delta_median": 7.847554713558136e-07,
+          "pairs": 192
+        },
+        "ours_snorm_vs_ours_no_ppi": {
+          "delta_mean": 0.00015164386208905444,
+          "ci95": [
+            -0.0004792701043128364,
+            0.000724502453219533
+          ],
+          "delta_median": 0.0,
+          "pairs": 192
+        },
+        "ours_uniform_vs_ours_no_ppi": {
+          "delta_mean": 8.963871732549728e-05,
+          "ci95": [
+            -6.8629474913857e-05,
+            0.0003245052497922934
+          ],
+          "delta_median": 0.0,
+          "pairs": 192
+        },
+        "ours_no_ppi_vs_commot_rerun": {
+          "delta_mean": 0.008862665334699378,
+          "ci95": [
+            0.006291393153538753,
+            0.011747091863802251
+          ],
+          "delta_median": 0.0039389343558143,
+          "pairs": 192
+        },
+        "ours_raw_vs_commot_rerun": {
+          "delta_mean": 0.009248730004062223,
+          "ci95": [
+            0.006657461172861049,
+            0.012200406317126392
+          ],
+          "delta_median": 0.00411287514510629,
+          "pairs": 192
+        },
+        "ours_snorm_vs_commot_rerun": {
+          "delta_mean": 0.009014309196788433,
+          "ci95": [
+            0.006369178497069867,
+            0.011971254443310566
+          ],
+          "delta_median": 0.004082382618642258,
+          "pairs": 192
+        },
+        "ours_uniform_vs_commot_rerun": {
+          "delta_mean": 0.008952304052024877,
+          "ci95": [
+            0.006367402150078588,
+            0.011837915689251279
+          ],
+          "delta_median": 0.003906687357983107,
+          "pairs": 192
+        },
+        "receptor_only_vs_commot_rerun": {
+          "delta_mean": -0.016545922184751684,
+          "ci95": [
+            -0.0226147520990648,
+            -0.01123216338147891
+          ],
+          "delta_median": -0.0034992461810816992,
+          "pairs": 192
+        },
+        "commot_rerun_vs_paper_output": {
+          "delta_mean": 0.0008805508916146908,
+          "ci95": [
+            0.00041487122382235554,
+            0.001499964930863198
+          ],
+          "delta_median": 0.00037588795939590136,
+          "pairs": 192
+        }
+      },
+      "reproduction": {
+        "step0a": true,
+        "step0b": true,
+        "step0a_detail": {
+          "created_utc": "2026-11-21T13:25:59+00:00",
+          "dataset": "breast",
+          "ours": {
+            "n": 192,
+            "mean": 0.23194024120493117,
+            "median": 0.2374255425494779
+          },
+          "paper": {
+            "n_eval": 192,
+            "median": 0.237,
+            "mean_notebook": 0.23194032950633572,
+            "n_hvg": 3068
+          },
+          "n_hvg": 3068,
+          "tolerance": 0.001,
+          "checks": {
+            "n_eval": true,
+            "median": true,
+            "mean": true,
+            "n_hvg": true
+          },
+          "reproduced": true
+        },
+        "step0b_detail": {
+          "pairs": 300,
+          "defined": 300,
+          "both_zero": 0,
+          "spearman_median": 0.9999331818156373,
+          "spearman_min": 0.9744058571962602,
+          "rel_l1_median": 0.1646918758660732,
+          "rel_l1_max": 0.454838018171162,
+          "reproduced": true
+        }
+      }
+    },
+    "seqfish": {
+      "metric": {
+        "paper_output": {
+          "n": 519,
+          "mean": 0.23117288274904446,
+          "median": 0.2300727627493645
+        },
+        "commot_rerun": {
+          "n": 519,
+          "mean": 0.23116688292521045,
+          "median": 0.2300727627493645
+        },
+        "receptor_only": {
+          "n": 519,
+          "mean": 0.2316539810700785,
+          "median": 0.2305384292522435
+        },
+        "ours_no_ppi": {
+          "n": 519,
+          "mean": 0.2306147692403642,
+          "median": 0.2279455665176032
+        },
+        "ours_raw": {
+          "n": 519,
+          "mean": 0.23132837538664752,
+          "median": 0.2288995019127628
+        },
+        "ours_snorm": {
+          "n": 519,
+          "mean": 0.23059669207393355,
+          "median": 0.2286911368908773
+        },
+        "ours_uniform": {
+          "n": 519,
+          "mean": 0.23066522370177892,
+          "median": 0.2279455665176032
+        }
+      },
+      "comparisons": {
+        "ours_raw_vs_ours_no_ppi": {
+          "delta_mean": 0.0007136061462833422,
+          "ci95": [
+            0.00041393640038886145,
+            0.0010127517385828215
+          ],
+          "delta_median": 0.00020484190466130148,
+          "pairs": 519
+        },
+        "ours_snorm_vs_ours_no_ppi": {
+          "delta_mean": -1.8077166430637094e-05,
+          "ci95": [
+            -0.00024593482667480614,
+            0.00020764657512984996
+          ],
+          "delta_median": 5.918243989677663e-05,
+          "pairs": 519
+        },
+        "ours_uniform_vs_ours_no_ppi": {
+          "delta_mean": 5.045446141473906e-05,
+          "ci95": [
+            -6.376951067831916e-05,
+            0.00015139411861124537
+          ],
+          "delta_median": 0.0,
+          "pairs": 519
+        },
+        "ours_no_ppi_vs_commot_rerun": {
+          "delta_mean": -0.0005521136848463006,
+          "ci95": [
+            -0.0009746006843483217,
+            -0.00015618541064540463
+          ],
+          "delta_median": 0.0,
+          "pairs": 519
+        },
+        "ours_raw_vs_commot_rerun": {
+          "delta_mean": 0.0001614924614370416,
+          "ci95": [
+            -0.00033940827032662824,
+            0.0006477678166533433
+          ],
+          "delta_median": 0.00023236616915828234,
+          "pairs": 519
+        },
+        "ours_snorm_vs_commot_rerun": {
+          "delta_mean": -0.0005701908512769377,
+          "ci95": [
+            -0.0010186054880499452,
+            -0.0001431629495131535
+          ],
+          "delta_median": 0.0,
+          "pairs": 519
+        },
+        "ours_uniform_vs_commot_rerun": {
+          "delta_mean": -0.0005016592234315617,
+          "ci95": [
+            -0.0009247022943463178,
+            -0.0001151117380317256
+          ],
+          "delta_median": 0.0,
+          "pairs": 519
+        },
+        "receptor_only_vs_commot_rerun": {
+          "delta_mean": 0.0004870981448680302,
+          "ci95": [
+            0.00012161456097085446,
+            0.0008740148623207546
+          ],
+          "delta_median": 0.0006925876826764377,
+          "pairs": 519
+        },
+        "commot_rerun_vs_paper_output": {
+          "delta_mean": -5.999823833978118e-06,
+          "ci95": [
+            -4.001408285302725e-05,
+            2.9487861956881532e-05
+          ],
+          "delta_median": 0.0,
+          "pairs": 519
+        }
+      },
+      "reproduction": {
+        "step0a": true,
+        "step0b": true,
+        "step0a_detail": {
+          "created_utc": "2026-11-21T13:26:09+00:00",
+          "dataset": "seqfish",
+          "ours": {
+            "n": 519,
+            "mean": 0.23117288274904446,
+            "median": 0.23007276274936453
+          },
+          "paper": {
+            "n_eval": 519,
+            "median": 0.23,
+            "mean_notebook": 0.2312192487386623,
+            "n_hvg": 4797
+          },
+          "n_hvg": 4797,
+          "tolerance": 0.001,
+          "checks": {
+            "n_eval": true,
+            "median": true,
+            "mean": true,
+            "n_hvg": true
+          },
+          "reproduced": true
+        },
+        "step0b_detail": {
+          "pairs": 598,
+          "defined": 598,
+          "both_zero": 0,
+          "spearman_median": 1.0,
+          "spearman_min": 0.9752152327678715,
+          "rel_l1_median": 7.3862213377281744e-09,
+          "rel_l1_max": 1.3993246746196096e-08,
+          "reproduced": true
+        }
+      }
+    }
+  }
+}

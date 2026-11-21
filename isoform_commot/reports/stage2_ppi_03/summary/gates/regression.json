@@ -1,0 +1,18 @@
+{
+  "created_utc": "2026-11-21T13:26:51+00:00",
+  "reference": "/home/liu/Research/isoform_commot/reports/stage2_ppi_02/summary/post_main_receptor_partial_spearman.csv",
+  "cases": [
+    {
+      "case": "no_ppi",
+      "receptors": 138,
+      "max_abs_diff": 0.0
+    },
+    {
+      "case": "raw",
+      "receptors": 138,
+      "max_abs_diff": 0.0
+    }
+  ],
+  "tolerance": 1e-12,
+  "passed": true
+}

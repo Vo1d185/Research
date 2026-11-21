@@ -1,0 +1,24 @@
+{
+  "created_utc": "2026-11-21T13:25:47+00:00",
+  "dataset": "post",
+  "ours": {
+    "n": 164,
+    "mean": 0.19681672570590536,
+    "median": 0.18036113100560114
+  },
+  "paper": {
+    "n_eval": 164,
+    "median": 0.18,
+    "mean_notebook": 0.19681672570590536,
+    "n_hvg": 2793
+  },
+  "n_hvg": 2793,
+  "tolerance": 0.001,
+  "checks": {
+    "n_eval": true,
+    "median": true,
+    "mean": true,
+    "n_hvg": true
+  },
+  "reproduced": true
+}

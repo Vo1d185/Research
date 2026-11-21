@@ -1,0 +1,34 @@
+{
+  "created_utc": "2026-11-21T14:17:04+00:00",
+  "dataset": "breast",
+  "commot_rerun": {
+    "n": 192,
+    "mean": 0.23282079209654583,
+    "median": 0.2387772388338491
+  },
+  "receptor_only": {
+    "n": 192,
+    "mean": 0.21627486991179412,
+    "median": 0.22533615745383634
+  },
+  "commot_summary": {
+    "eps": 0.1,
+    "rho": 10.0,
+    "weights": "0.25 0.25 0.25 0.25",
+    "dis_thr_um": 366.2349378705727,
+    "niter": 10001,
+    "solves": 526,
+    "solves_at_cap": 73,
+    "solve_seconds": 1540.9
+  },
+  "agreement": {
+    "pairs": 300,
+    "defined": 300,
+    "both_zero": 0,
+    "spearman_median": 0.9999331818156373,
+    "spearman_min": 0.9744058571962602,
+    "rel_l1_median": 0.1646918758660732,
+    "rel_l1_max": 0.454838018171162,
+    "reproduced": true
+  }
+}
