@@ -12,13 +12,17 @@
 - 已提交的结果:`reports/stage2_ppi_01/`、`stage2_ppi_02/`、`stage2_ppi_03/`(分数门槛和回归门槛要用)
 - 模型:`models/plm_650m_humanV12/pytorch_model.bin`、`models/esm2_t33_650M_UR50D`;COMMOT 求解器 `vendor/`
 - 网络:cf.10xgenomics.com、zenodo.org、rest.uniprot.org
+- 命令行 `curl`(10x 文件用 curl 下载,见 [`amendment_01.md`](amendment_01.md))
+
+修订:[`amendment_01.md`](amendment_01.md)(10x 文件的下载方式;更正计划第 0 节关于 sprime_ot_01 的说明)。正式运行要求它已提交且未改动。
 
 ## 顺序
 
 ```bash
 cd /home/liu/Research/isoform_commot
-git log -1 --format=%H -- reports/plm_ot_multi_01/plan.md && \
-  git diff --quiet HEAD -- reports/plm_ot_multi_01/plan.md reports/plm_ot_multi_01/datasets.csv && echo plan-clean
+git log -1 --format=%H -- reports/plm_ot_multi_01/plan.md reports/plm_ot_multi_01/amendment_01.md && \
+  git diff --quiet HEAD -- reports/plm_ot_multi_01/plan.md reports/plm_ot_multi_01/datasets.csv \
+    reports/plm_ot_multi_01/amendment_01.md && echo plan-clean
 
 # 1. 第 1 步冒烟(3 套新数据;每个物种打 6 对;门槛只记录)
 bash reports/plm_ot_multi_01/run_multi_prepare.sh --smoke --runs analysis_multi_prep_smoke \

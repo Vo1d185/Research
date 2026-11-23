@@ -11,6 +11,7 @@
 set -euo pipefail
 
 PLAN=reports/plm_ot_multi_01/plan.md ; DATASETS=reports/plm_ot_multi_01/datasets.csv
+AMEND=reports/plm_ot_multi_01/amendment_01.md
 BENCH_ENV=commot-research ; CONDA=${CONDA_EXE:-conda}
 RUNS= ; RES= ; JOBS=8 ; SMOKE=0 ; RESUME=0 ; WALL=0
 SCORES=reports/plm_ot_multi_01/scores ; SPARSE_MIN_SPOTS=15000
@@ -30,7 +31,8 @@ else
   [[ -n "$RES" ]] || { echo "--results is required for the main run" >&2; exit 2; }
   [[ -e "$RES" ]] && { echo "$RES exists; use a new --results" >&2; exit 1; }
   git ls-files --error-unmatch "$PLAN" >/dev/null 2>&1 || { echo "$PLAN is not committed" >&2; exit 1; }
-  git diff --quiet HEAD -- "$PLAN" "$DATASETS" || { echo "$PLAN or $DATASETS has uncommitted changes" >&2; exit 1; }
+  git ls-files --error-unmatch "$AMEND" >/dev/null 2>&1 || { echo "$AMEND is not committed" >&2; exit 1; }
+  git diff --quiet HEAD -- "$PLAN" "$DATASETS" "$AMEND" || { echo "$PLAN, $DATASETS or $AMEND has uncommitted changes" >&2; exit 1; }
   git ls-files --error-unmatch "$SCORES/availability.json" >/dev/null 2>&1 || { echo "step 1 results are not committed" >&2; exit 1; }
   NITER=50000
 fi

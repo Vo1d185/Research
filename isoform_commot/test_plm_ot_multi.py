@@ -72,6 +72,40 @@ class Visium(unittest.TestCase):
         with self.assertRaises(Exception):
             md.read_visium(tmp/'v')
 
+    def test_register(self):
+        tmp = Path(tempfile.mkdtemp())
+        sample = md.VISIUM['h_heart'][0]
+        fake_visium(tmp/'v', sample=sample)
+        (tmp/'v'/'source.json').unlink()
+        a = argparse.Namespace(key='h_heart', folder=str(tmp/'v'), method='curl (test)')
+        md.register_visium(a)                                   # first time: records SHA256
+        src = json.loads((tmp/'v'/'source.json').read_text())
+        self.assertEqual(src['sample'], sample)
+        self.assertEqual(src['method'], 'curl (test)')
+        md.register_visium(a)                                   # again: verified, unchanged
+        d = md.read_visium(tmp/'v')
+        self.assertEqual(d['sample'], sample)
+        p = tmp/'v'/f'{sample}_spatial.tar.gz'
+        p.write_bytes(p.read_bytes() + b'x')
+        with self.assertRaises(Exception):
+            md.register_visium(a)                               # changed after registration
+
+    def test_register_rejects_error_page(self):
+        tmp = Path(tempfile.mkdtemp())
+        sample = md.VISIUM['m_kidney'][0]
+        fake_visium(tmp/'v', sample=sample)
+        (tmp/'v'/'source.json').unlink()
+        (tmp/'v'/f'{sample}_filtered_feature_bc_matrix.h5').write_text('<html>error code: 1010</html>')
+        with self.assertRaises(Exception):
+            md.register_visium(argparse.Namespace(key='m_kidney', folder=str(tmp/'v'), method='curl'))
+        self.assertFalse((tmp/'v'/'source.json').exists())
+
+    def test_urls(self):
+        u = md.visium_urls('h_cereb')
+        self.assertEqual([s for s, _, _ in u], list(md.SUFFIXES))
+        self.assertTrue(all(url.startswith('https://cf.10xgenomics.com/samples/spatial-exp/1.2.0/Parent_Visium_Human_Cerebellum/')
+                            for _, url, _ in u))
+
     def test_registry(self):
         self.assertEqual(len(md.VISIUM), 17)
         self.assertEqual({v[2] for v in md.VISIUM.values()}, {'mouse', 'human'})

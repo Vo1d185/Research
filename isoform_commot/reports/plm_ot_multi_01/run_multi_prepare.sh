@@ -16,6 +16,7 @@
 set -euo pipefail
 
 PLAN=reports/plm_ot_multi_01/plan.md ; DATASETS=reports/plm_ot_multi_01/datasets.csv
+AMEND=reports/plm_ot_multi_01/amendment_01.md
 BENCH_ENV=commot-research ; PLM_ENV=plminteract ; CONDA=${CONDA_EXE:-conda}
 CKPT_NAME=danliu1226/PLM-interact-650M-humanV12 ; CKPT_REV=2d0e7fb3deef94efa3f217daccc79092a6a42ceb
 RUNS= ; RES= ; CKPT= ; BASE= ; SMOKE=0 ; SMOKE_PAIRS=6
@@ -42,7 +43,8 @@ else
   [[ -n "$RES" ]] || { echo "--results is required for the main run" >&2; exit 2; }
   [[ -e "$RES" ]] && { echo "$RES exists; use a new --results" >&2; exit 1; }
   git ls-files --error-unmatch "$PLAN" >/dev/null 2>&1 || { echo "$PLAN is not committed" >&2; exit 1; }
-  git diff --quiet HEAD -- "$PLAN" "$DATASETS" || { echo "$PLAN or $DATASETS has uncommitted changes" >&2; exit 1; }
+  git ls-files --error-unmatch "$AMEND" >/dev/null 2>&1 || { echo "$AMEND is not committed" >&2; exit 1; }
+  git diff --quiet HEAD -- "$PLAN" "$DATASETS" "$AMEND" || { echo "$PLAN, $DATASETS or $AMEND has uncommitted changes" >&2; exit 1; }
   LIMIT=(); SMOKE_KEYS=""; SMOKE_FLAG=()
 fi
 PLAN_COMMIT=$(git log -1 --format=%H -- "$PLAN" 2>/dev/null || true); PLAN_COMMIT=${PLAN_COMMIT:-none}
@@ -76,9 +78,20 @@ while IFS=$'\t' read -r -u 3 key species group input genes db ref refcol old; do
          >> "$RUNS/logs/download.log" 2>&1; then echo -e "$key\t1\tdownloaded" >> "$RUNS/availability.tsv"
     else echo -e "$key\t0\tdownload failed" >> "$RUNS/availability.tsv"; fi
   else
-    if run "$BENCH_ENV" python multi_data.py fetch-visium --key "$key" --output "$VIS/$key" >> "$RUNS/logs/download.log" 2>&1; then
-      echo -e "$key\t1\tdownloaded" >> "$RUNS/availability.tsv"
-    else echo -e "$key\t0\tdownload failed" >> "$RUNS/availability.tsv"; log "   $key: download failed (see logs/download.log)"; fi
+    # amendment_01: 10x refuses Python's HTTP client; download with curl (curl's own default User-Agent), then
+    # register (format checks + SHA256 in source.json). Existing files are kept and verified, never replaced.
+    mkdir -p "$VIS/$key"; ok=1
+    while IFS=$'\t' read -r -u 4 sfx url name; do
+      f="$VIS/$key/$name"
+      [[ -f "$f" ]] && continue
+      rm -f "$f.part"
+      if curl -fsSL --retry 3 --retry-delay 10 -o "$f.part" "$url" >> "$RUNS/logs/download.log" 2>&1; then mv "$f.part" "$f"
+      else rm -f "$f.part"; ok=0; echo "$key $sfx: curl failed for $url" >> "$RUNS/logs/download.log"; fi
+    done 4< <(run "$BENCH_ENV" python multi_data.py urls --key "$key")
+    if [[ $ok == 1 ]] && run "$BENCH_ENV" python multi_data.py register-visium --key "$key" --folder "$VIS/$key" \
+         >> "$RUNS/logs/download.log" 2>&1; then
+      echo -e "$key\t1\tdownloaded (curl)" >> "$RUNS/availability.tsv"
+    else echo -e "$key\t0\tdownload or registration failed" >> "$RUNS/availability.tsv"; log "   $key: download failed (see logs/download.log)"; fi
   fi
 done 3< "$RUNS/datasets.tsv"
 

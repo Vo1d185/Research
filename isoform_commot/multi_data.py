@@ -1,7 +1,10 @@
 """PLM in the OT on many datasets (reports/plm_ot_multi_01/plan.md): data for the datasets that Exp2 and expanded
 Exp2 did not prepare. No OT, no S.
 
-  fetch-visium     10x public Visium sample (Space Ranger 1.1.0 / 1.2.0): filtered_feature_bc_matrix.h5 +
+  urls             the two 10x URLs of a sample (the run script downloads them with curl; amendment_01)
+  register-visium  register the two downloaded files: format checks, SHA256 into source.json (first time) or
+                   verified against it; files are never modified
+  fetch-visium     (not used by the run scripts; amendment_01) 10x public Visium sample (Space Ranger 1.1.0 / 1.2.0): filtered_feature_bc_matrix.h5 +
                    spatial.tar.gz -> data folder; SHA256 recorded at the first download (source.json) and verified
                    afterwards; an existing file is never replaced
   prepare-visium   Stage 2 input + full-transcriptome gene export for one sample (rules of exp2x_data.py prepare-a:
@@ -109,6 +112,51 @@ def fetch_visium(args):
     print(f'{args.key}: {sample} -> {out}')
 
 
+def visium_urls(key):
+    sample, version, _, _ = VISIUM[key]
+    return [(sfx, URL.format(version=version, sample=sample, suffix=sfx), f'{sample}_{sfx}') for sfx in SUFFIXES]
+
+
+def urls_cmd(args):
+    for sfx, url, name in visium_urls(args.key):
+        print(f'{sfx}\t{url}\t{name}')
+
+
+def check_visium_files(folder, sample):
+    """The two files must be what Space Ranger publishes: an HDF5 matrix and a spatial archive with positions and
+    scale factors (guards against an HTML error page saved under the file name)."""
+    h5 = Path(folder)/f'{sample}_filtered_feature_bc_matrix.h5'
+    tgz = Path(folder)/f'{sample}_spatial.tar.gz'
+    check(h5.is_file() and tgz.is_file(), f'{folder}: both files of {sample} are needed')
+    with open(h5, 'rb') as f:
+        check(f.read(8) == b'\x89HDF\r\n\x1a\n', f'{h5} is not an HDF5 file')
+    with tarfile.open(tgz) as tar:
+        names = set(tar.getnames())
+    check('spatial/scalefactors_json.json' in names and
+          bool({'spatial/tissue_positions_list.csv', 'spatial/tissue_positions.csv'} & names),
+          f'{tgz} lacks tissue positions or scale factors')
+
+
+def register_visium(args):
+    """Register files downloaded outside Python (plm_ot_multi_01 amendment_01: the 10x server refuses Python's
+    HTTP client, so the run script downloads with curl). First registration records SHA256 in source.json; later
+    calls verify them. Files are never modified."""
+    sample, version, species, cluster = VISIUM[args.key]
+    out = Path(args.folder)
+    check_visium_files(out, sample)
+    files = {sfx: digest(out/name) for sfx, _, name in visium_urls(args.key)}
+    src = out/'source.json'
+    if src.exists():
+        known = json.loads(src.read_text())['files']
+        check(known == files, f'{out}: files differ from source.json')
+    else:
+        write_json(src, dict(key=args.key, sample=sample, version=version, species=species, cluster=cluster,
+                             registered_utc=now(), files=files, method=args.method,
+                             urls={sfx: url for sfx, url, _ in visium_urls(args.key)},
+                             sha256_source='calculated locally at registration, not published by 10x'))
+    print(f'{args.key}: {sample} registered ({", ".join(f"{k} {v[:12]}" for k, v in files.items())})')
+
+
 def read_positions(tar):
     """Space Ranger 1.x: spatial/tissue_positions_list.csv (no header); 2.x: tissue_positions.csv (header)."""
     names = tar.getnames()
@@ -132,7 +180,7 @@ def read_visium(folder):
     sample = meta['sample']
     paths = {s: folder/f'{sample}_{s}' for s in SUFFIXES}
     for s, sha in meta['files'].items():
-        check(paths[s].is_file() and digest(paths[s]) == sha, f'{paths[s]} missing or changed; run fetch-visium')
+        check(paths[s].is_file() and digest(paths[s]) == sha, f'{paths[s]} missing or changed since registration (source.json)')
     with h5py.File(paths['filtered_feature_bc_matrix.h5'], 'r') as f:
         g = f['matrix']
         M = sparse.csc_matrix((g['data'][:], g['indices'][:], g['indptr'][:]), shape=tuple(g['shape'][:]))
@@ -282,6 +330,9 @@ def parser():
     sub = p.add_subparsers(dest='command', required=True)
     f = sub.add_parser('fetch-visium'); f.add_argument('--key', choices=list(VISIUM), required=True)
     f.add_argument('--output', required=True)
+    u = sub.add_parser('urls'); u.add_argument('--key', choices=list(VISIUM), required=True)
+    r = sub.add_parser('register-visium'); r.add_argument('--key', choices=list(VISIUM), required=True)
+    r.add_argument('--folder', required=True); r.add_argument('--method', default='curl (curl default User-Agent)')
     v = sub.add_parser('prepare-visium'); v.add_argument('--key', choices=list(VISIUM), required=True)
     for k in ('data', 'cellchat', 'output', 'genes-output'):
         v.add_argument('--' + k, required=True)
@@ -295,4 +346,5 @@ def parser():
 
 if __name__ == '__main__':
     a = parser().parse_args()
-    {'fetch-visium': fetch_visium, 'prepare-visium': prepare_visium, 'prepare-slideseq': prepare_slideseq}[a.command](a)
+    {'fetch-visium': fetch_visium, 'urls': urls_cmd, 'register-visium': register_visium,
+     'prepare-visium': prepare_visium, 'prepare-slideseq': prepare_slideseq}[a.command](a)
