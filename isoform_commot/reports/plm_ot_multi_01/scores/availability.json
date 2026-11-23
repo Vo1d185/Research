@@ -1,0 +1,90 @@
+{
+  "post": {
+    "available": true,
+    "note": "existing input of Exp2 / expanded Exp2"
+  },
+  "ant": {
+    "available": true,
+    "note": "existing input of Exp2 / expanded Exp2"
+  },
+  "breast": {
+    "available": true,
+    "note": "existing input of Exp2 / expanded Exp2"
+  },
+  "seqfish": {
+    "available": true,
+    "note": "existing input of Exp2 / expanded Exp2"
+  },
+  "slideseq": {
+    "available": true,
+    "note": "downloaded"
+  },
+  "m_post2": {
+    "available": true,
+    "note": "downloaded (curl)"
+  },
+  "m_ant2": {
+    "available": true,
+    "note": "downloaded (curl)"
+  },
+  "m_brain": {
+    "available": true,
+    "note": "downloaded (curl)"
+  },
+  "m_cor1": {
+    "available": true,
+    "note": "downloaded (curl)"
+  },
+  "m_cor2": {
+    "available": true,
+    "note": "downloaded (curl)"
+  },
+  "m_kidney": {
+    "available": true,
+    "note": "downloaded (curl)"
+  },
+  "h_breast2": {
+    "available": true,
+    "note": "downloaded (curl)"
+  },
+  "h_heart": {
+    "available": true,
+    "note": "downloaded (curl)"
+  },
+  "h_lymph": {
+    "available": true,
+    "note": "downloaded (curl)"
+  },
+  "h_brain1": {
+    "available": true,
+    "note": "downloaded (curl)"
+  },
+  "h_brain2": {
+    "available": true,
+    "note": "downloaded (curl)"
+  },
+  "h_cereb": {
+    "available": true,
+    "note": "downloaded (curl)"
+  },
+  "h_spinal": {
+    "available": true,
+    "note": "downloaded (curl)"
+  },
+  "h_gbm": {
+    "available": true,
+    "note": "downloaded (curl)"
+  },
+  "h_breast": {
+    "available": true,
+    "note": "downloaded (curl)"
+  },
+  "h_ovarian": {
+    "available": true,
+    "note": "downloaded (curl)"
+  },
+  "h_crc": {
+    "available": true,
+    "note": "downloaded (curl)"
+  }
+}

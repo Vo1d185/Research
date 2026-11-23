@@ -1,0 +1,6 @@
+{
+  "plan": "reports/plm_ot_multi_01/plan.md", "plan_commit": "613d479f72d2ce4133d9c74e4c8337956d92f6d2", "head_commit": "b6d76c53b330810ca9e139139d566d88f3a2f40a",
+  "smoke": 0, "runs_dir": "analysis_multi_prep2", "visium_dir": "data/visium_multi", "zenodo_dir": "data/zenodo_7272562", "uniprot_dir": "data/plm_ot_multi_uniprot",
+  "checkpoint_name": "danliu1226/PLM-interact-650M-humanV12", "checkpoint_revision": "2d0e7fb3deef94efa3f217daccc79092a6a42ceb",
+  "run_started_utc": "2026-11-23T10:55:36Z", "run_finished_utc": "2026-11-23T12:12:47Z"
+}

@@ -1,0 +1,354 @@
+{
+  "post": {
+    "available": true,
+    "species": "mouse",
+    "group": "seen",
+    "spots": 3355,
+    "genes": null,
+    "pairs": {
+      "contact": 271,
+      "diffusion": 269
+    },
+    "receptors": 224,
+    "spacing_um": 100.20889948278364
+  },
+  "ant": {
+    "available": true,
+    "species": "mouse",
+    "group": "seen",
+    "spots": 2695,
+    "genes": null,
+    "pairs": {
+      "contact": 293,
+      "diffusion": 283
+    },
+    "receptors": 247,
+    "spacing_um": 100.2548368900234
+  },
+  "breast": {
+    "available": true,
+    "species": "human",
+    "group": "seen",
+    "spots": 3798,
+    "genes": 36601,
+    "pairs": {
+      "diffusion": 309,
+      "contact": 214
+    },
+    "receptors": 245,
+    "spacing_um": 100.25610350964779
+  },
+  "seqfish": {
+    "available": true,
+    "species": "mouse",
+    "group": "seen",
+    "spots": 523,
+    "genes": 10000,
+    "pairs": {
+      "diffusion": 607,
+      "contact": 184
+    },
+    "receptors": 224,
+    "spacing_um": 10.620532531770706
+  },
+  "slideseq": {
+    "available": true,
+    "species": "mouse",
+    "group": "new",
+    "spots": 41786,
+    "genes": 17733,
+    "pairs": {
+      "contact": 40,
+      "diffusion": 5
+    },
+    "receptors": 31,
+    "spacing_um": 10.20520700426955
+  },
+  "m_post2": {
+    "available": true,
+    "species": "mouse",
+    "group": "new",
+    "spots": 3289,
+    "genes": 32285,
+    "pairs": {
+      "contact": 264,
+      "diffusion": 256
+    },
+    "receptors": 221,
+    "spacing_um": 100.21236453169695
+  },
+  "m_ant2": {
+    "available": true,
+    "species": "mouse",
+    "group": "new",
+    "spots": 2825,
+    "genes": 32285,
+    "pairs": {
+      "contact": 278,
+      "diffusion": 250
+    },
+    "receptors": 231,
+    "spacing_um": 100.25412997126386
+  },
+  "m_brain": {
+    "available": true,
+    "species": "mouse",
+    "group": "new",
+    "spots": 2702,
+    "genes": 32285,
+    "pairs": {
+      "diffusion": 344,
+      "contact": 280
+    },
+    "receptors": 255,
+    "spacing_um": 100.28626134040087
+  },
+  "m_cor1": {
+    "available": true,
+    "species": "mouse",
+    "group": "new",
+    "spots": 2903,
+    "genes": 32285,
+    "pairs": {
+      "contact": 253,
+      "diffusion": 246
+    },
+    "receptors": 221,
+    "spacing_um": 100.30944657707802
+  },
+  "m_cor2": {
+    "available": true,
+    "species": "mouse",
+    "group": "new",
+    "spots": 2807,
+    "genes": 32285,
+    "pairs": {
+      "contact": 257,
+      "diffusion": 225
+    },
+    "receptors": 214,
+    "spacing_um": 100.21500637111845
+  },
+  "m_kidney": {
+    "available": true,
+    "species": "mouse",
+    "group": "new",
+    "spots": 1438,
+    "genes": 32285,
+    "pairs": {
+      "diffusion": 311,
+      "contact": 224
+    },
+    "receptors": 237,
+    "spacing_um": 100.27191891663824
+  },
+  "h_breast2": {
+    "available": true,
+    "species": "human",
+    "group": "new",
+    "spots": 3987,
+    "genes": 36601,
+    "pairs": {
+      "diffusion": 287,
+      "contact": 205
+    },
+    "receptors": 232,
+    "spacing_um": 100.28477437184195
+  },
+  "h_heart": {
+    "available": true,
+    "species": "human",
+    "group": "new",
+    "spots": 4247,
+    "genes": 36601,
+    "pairs": {
+      "contact": 51,
+      "diffusion": 37
+    },
+    "receptors": 58,
+    "spacing_um": 100.3053687888414
+  },
+  "h_lymph": {
+    "available": true,
+    "species": "human",
+    "group": "new",
+    "spots": 4035,
+    "genes": 36601,
+    "pairs": {
+      "diffusion": 291,
+      "contact": 231
+    },
+    "receptors": 262,
+    "spacing_um": 100.23470068947063
+  },
+  "h_brain1": {
+    "available": true,
+    "species": "human",
+    "group": "new",
+    "spots": 4910,
+    "genes": 36601,
+    "pairs": {
+      "contact": 205,
+      "diffusion": 123
+    },
+    "receptors": 163,
+    "spacing_um": 100.1914483573947
+  },
+  "h_brain2": {
+    "available": true,
+    "species": "human",
+    "group": "new",
+    "spots": 4972,
+    "genes": 36601,
+    "pairs": {
+      "contact": 218,
+      "diffusion": 160
+    },
+    "receptors": 185,
+    "spacing_um": 100.23300696035932
+  },
+  "h_cereb": {
+    "available": true,
+    "species": "human",
+    "group": "new",
+    "spots": 4992,
+    "genes": 36601,
+    "pairs": {
+      "contact": 140,
+      "diffusion": 75
+    },
+    "receptors": 125,
+    "spacing_um": 100.16591712615619
+  },
+  "h_spinal": {
+    "available": true,
+    "species": "human",
+    "group": "new",
+    "spots": 2812,
+    "genes": 36601,
+    "pairs": {
+      "contact": 127,
+      "diffusion": 116
+    },
+    "receptors": 151,
+    "spacing_um": 100.50809222422683
+  },
+  "h_gbm": {
+    "available": true,
+    "species": "human",
+    "group": "new",
+    "spots": 3468,
+    "genes": 36601,
+    "pairs": {
+      "diffusion": 241,
+      "contact": 223
+    },
+    "receptors": 232,
+    "spacing_um": 100.45604547092722
+  },
+  "h_breast": {
+    "available": true,
+    "species": "human",
+    "group": "new",
+    "spots": 4325,
+    "genes": 36601,
+    "pairs": {
+      "diffusion": 152,
+      "contact": 130
+    },
+    "receptors": 158,
+    "spacing_um": 100.24662987571315
+  },
+  "h_ovarian": {
+    "available": true,
+    "species": "human",
+    "group": "new",
+    "spots": 3493,
+    "genes": 36601,
+    "pairs": {
+      "diffusion": 172,
+      "contact": 139
+    },
+    "receptors": 181,
+    "spacing_um": 100.25108626698187
+  },
+  "h_crc": {
+    "available": true,
+    "species": "human",
+    "group": "new",
+    "spots": 3138,
+    "genes": 36601,
+    "pairs": {
+      "diffusion": 156,
+      "contact": 124
+    },
+    "receptors": 150,
+    "spacing_um": 100.43563352696461
+  },
+  "mouse_gene": {
+    "n_pairs": 1201,
+    "n_scored": 1123,
+    "n_missing": 78,
+    "n_pairs_2plus": null,
+    "n_combos": null,
+    "n_combos_unscored": null,
+    "canonical_gate": null,
+    "pairs_2plus_max_sprime_times_n": null
+  },
+  "mouse_combo": {
+    "n_pairs": 1201,
+    "n_scored": null,
+    "n_missing": null,
+    "n_pairs_2plus": 376,
+    "n_combos": 2498,
+    "n_combos_unscored": 202,
+    "canonical_gate": {
+      "n_keys": 939,
+      "max_abs_diff": 1.1102230246251565e-16,
+      "tolerance": 0.0001,
+      "passed": true
+    },
+    "pairs_2plus_max_sprime_times_n": {
+      "q05_25_50_75_95": [
+        1.000083353691147,
+        1.0295009295825084,
+        1.3107532534373867,
+        1.8669475977918477,
+        2.9318517843141687
+      ]
+    }
+  },
+  "human_gene": {
+    "n_pairs": 997,
+    "n_scored": 961,
+    "n_missing": 36,
+    "n_pairs_2plus": null,
+    "n_combos": null,
+    "n_combos_unscored": null,
+    "canonical_gate": null,
+    "pairs_2plus_max_sprime_times_n": null
+  },
+  "human_combo": {
+    "n_pairs": 997,
+    "n_scored": null,
+    "n_missing": null,
+    "n_pairs_2plus": 469,
+    "n_combos": 3628,
+    "n_combos_unscored": 990,
+    "canonical_gate": {
+      "n_keys": 510,
+      "max_abs_diff": 1.1102230246251565e-16,
+      "tolerance": 0.0001,
+      "passed": true
+    },
+    "pairs_2plus_max_sprime_times_n": {
+      "q05_25_50_75_95": [
+        1.000084000901164,
+        1.055736521987897,
+        1.2841936907023457,
+        1.8999620220620606,
+        3.618206571146565
+      ]
+    }
+  }
+}

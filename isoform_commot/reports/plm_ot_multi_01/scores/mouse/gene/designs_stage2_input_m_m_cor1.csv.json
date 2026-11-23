@@ -1,0 +1,73 @@
+{
+  "created_utc": "2026-11-23T11:20:45+00:00",
+  "input": "/home/liu/Research/isoform_commot/stage2_input_m_m_cor1",
+  "input_sha256": {
+    "lr.csv": "88f69b0ceb7a613b78aea31acb538673ee0c329c5e6103359a4d282157c23fab",
+    "entities.csv": "8823c1f0ef6e9d60b9c37d05b8af43492d9f623a7f93c74337a78ad84eca412f"
+  },
+  "ppi": "/home/liu/Research/isoform_commot/reports/plm_ot_multi_01/scores/mouse/gene/ppi_scores.csv",
+  "ppi_sha256": "28cf950de8ace2424cc1e9710762368a3e6297389a7a9a1a6ef7a29060cfad2c",
+  "output_sha256": "98370eadcaa9b7da61cf50beadbd369e33b7025ab6c9526afbeb9ee0d0aaa897",
+  "overall": {
+    "n_pairs": 499,
+    "n_with_score": 458,
+    "n_with_s_norm_ligand": 457,
+    "n_ligands": 190,
+    "ligands_k1": 88,
+    "pairs_in_k1_ligands": 88,
+    "ligands_with_missing_score": 11,
+    "k_ligand_median": 2.0,
+    "k_ligand_max": 12,
+    "multi_receptor_ligands": 97,
+    "within_ligand_raw_spread_lt_0_01": 45,
+    "within_ligand_raw_spread_median": 0.0189168760553002,
+    "r2_neglog_snorm_vs_log_k": 0.20038185171603562,
+    "neglog_snorm_ligand_q05_50_95": [
+      -0.0,
+      1.3862943611198906,
+      5.679221929711283
+    ]
+  },
+  "by_type": {
+    "contact": {
+      "n_pairs": 253,
+      "n_with_score": 213,
+      "n_with_s_norm_ligand": 212,
+      "n_ligands": 99,
+      "ligands_k1": 48,
+      "pairs_in_k1_ligands": 48,
+      "ligands_with_missing_score": 10,
+      "k_ligand_median": 2.0,
+      "k_ligand_max": 12,
+      "multi_receptor_ligands": 46,
+      "within_ligand_raw_spread_lt_0_01": 22,
+      "within_ligand_raw_spread_median": 0.016507312080648217,
+      "r2_neglog_snorm_vs_log_k": 0.15566341706306397,
+      "neglog_snorm_ligand_q05_50_95": [
+        -0.0,
+        1.372280663045697,
+        5.9741616211495465
+      ]
+    },
+    "diffusion": {
+      "n_pairs": 246,
+      "n_with_score": 245,
+      "n_with_s_norm_ligand": 245,
+      "n_ligands": 91,
+      "ligands_k1": 40,
+      "pairs_in_k1_ligands": 40,
+      "ligands_with_missing_score": 1,
+      "k_ligand_median": 2.0,
+      "k_ligand_max": 10,
+      "multi_receptor_ligands": 51,
+      "within_ligand_raw_spread_lt_0_01": 23,
+      "within_ligand_raw_spread_median": 0.0189168760553002,
+      "r2_neglog_snorm_vs_log_k": 0.277814105117172,
+      "neglog_snorm_ligand_q05_50_95": [
+        0.0,
+        1.3873194227884988,
+        5.179115307253908
+      ]
+    }
+  }
+}

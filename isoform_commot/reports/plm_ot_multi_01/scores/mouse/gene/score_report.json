@@ -1,0 +1,149 @@
+{
+  "created_utc": "2026-11-23T11:20:22+00:00",
+  "status": "registered-checkpoint",
+  "jobs": {
+    "created_utc": "2026-11-23T11:14:04+00:00",
+    "inputs": {
+      "/home/liu/Research/isoform_commot/stage2_input_post": {
+        "lr.csv": "a832d96ffdcf6a439690142e5558ef55ba187151962067126cccb332e0008da1",
+        "entities.csv": "3263aab80e669cbebf4a49fceff39b6d4e0b33f24e5a1e096a1e4c631fd73b97"
+      },
+      "/home/liu/Research/isoform_commot/stage2_input_ant": {
+        "lr.csv": "5e4a65b2b6b1cc07ff7cef3f735834b058902898eef9b3e41737a6d14cbed5d5",
+        "entities.csv": "5f3c7878c5cb2ca1a61d3e700ed6f53d85fba5ffa183fea92f838d4845ee5ebd"
+      },
+      "/home/liu/Research/isoform_commot/stage2_input_x_seqfish": {
+        "lr.csv": "0534cba0a88db0b61f24876acfae68238c7e97a8885ffb64c8aa73b9ecc44599",
+        "entities.csv": "7c73a7e6a15b2a0a854f7db6b89d4c048ba9fa7b4510d8ec86f35026d80d4177"
+      },
+      "/home/liu/Research/isoform_commot/stage2_input_m_slideseq": {
+        "lr.csv": "b00739f8172967d19de34a9261732808d72670cac8ac0f6f3d71821a705fa2ca",
+        "entities.csv": "990ea82a8646e4b9a17c6692ce6e0e7aef335e7e96052c3faf18bd140eaa54a9"
+      },
+      "/home/liu/Research/isoform_commot/stage2_input_m_m_post2": {
+        "lr.csv": "0b0c2f83c57ff30d9e454d6ce3ee356dd2fa1fa2701b7cb32f7514ba483704cb",
+        "entities.csv": "1adb5080de202b72415edaa1d9b124dca71bc09c8f678621e8e19c84ec61b692"
+      },
+      "/home/liu/Research/isoform_commot/stage2_input_m_m_ant2": {
+        "lr.csv": "b3b1be818390a689ec8d47f28bc0a18e611de9817e8ffb8049b58251917faae9",
+        "entities.csv": "5c86d4de8306701765a4e850d78cc4f22f395310f4f13ef948fa378ea1f3e375"
+      },
+      "/home/liu/Research/isoform_commot/stage2_input_m_m_brain": {
+        "lr.csv": "daed99bd78d61e8b0a60da64ba008ac7bdb300f5883de165055aac7866ed5ac5",
+        "entities.csv": "fea238db7ae940ff938114e7749864e7c4645726d01aa8261253997a2785c807"
+      },
+      "/home/liu/Research/isoform_commot/stage2_input_m_m_cor1": {
+        "lr.csv": "88f69b0ceb7a613b78aea31acb538673ee0c329c5e6103359a4d282157c23fab",
+        "entities.csv": "8823c1f0ef6e9d60b9c37d05b8af43492d9f623a7f93c74337a78ad84eca412f"
+      },
+      "/home/liu/Research/isoform_commot/stage2_input_m_m_cor2": {
+        "lr.csv": "a8db54b2961c36fd9873efc09d2a6b5d7932be7187406198339ae49ce822899c",
+        "entities.csv": "d1231e16cc8b24f0b181f9f2dd659f247790df19e12f83231efad2199df7b279"
+      },
+      "/home/liu/Research/isoform_commot/stage2_input_m_m_kidney": {
+        "lr.csv": "dd51c6f161e743761c833d1386ebd54e5b3bc4ec6cc6d1f43ef28cf3f1803a89",
+        "entities.csv": "7b1250f8fe9e5da91341d50bb794fe0777cda3e142abed8e938ff70101857410"
+      }
+    },
+    "proteins": "/home/liu/Research/isoform_commot/analysis_multi_prep2/mouse/proteins",
+    "proteins_fasta_sha256": "84d3b0f16b72ae7cc3dcc073d485ff4416e67b457dd5524ffe9ed5f802a3eeb4",
+    "unresolved_genes": [
+      "Ccl27a",
+      "H2-D1",
+      "H2-K1",
+      "H2-M3",
+      "H2-Q2",
+      "H2-Q4",
+      "H2-Q6",
+      "H2-T22",
+      "Klk6",
+      "Nrxn1",
+      "Nrxn2",
+      "Nrxn3",
+      "Pcdhb10",
+      "Pcdhb11",
+      "Pcdhb12",
+      "Pcdhb13",
+      "Pcdhb16",
+      "Pcdhb17",
+      "Pcdhb19",
+      "Pcdhb20",
+      "Pcdhb22",
+      "Pcdhb3",
+      "Pcdhb5",
+      "Pcdhb7",
+      "Pcdhb9",
+      "Pcdhga12",
+      "Pvr",
+      "Tac2",
+      "Trhr2"
+    ],
+    "limit_pairs": 0,
+    "seed": 0,
+    "include_longest": false,
+    "n_entity_pairs": 1201,
+    "n_entity_pairs_complete": 1123,
+    "cross_ratio": 0.0,
+    "cross_seed": 1,
+    "cellchat": null,
+    "exclude_pairs": null,
+    "n_cross_pairs": 0,
+    "n_cross_candidates": null,
+    "n_cross_complete": 0,
+    "n_subunit_pairs": 1043,
+    "n_jobs": 2086,
+    "max_tokens": 5450,
+    "n_jobs_over_official_max_tokens": 580,
+    "plm_input_sha256": "47ef5183fd49bf70792bbc883887d4a623d9e1d1178141a240842fe757164631"
+  },
+  "scores_sha256": "38659901db483346806116514e99e727a7714ada5828416725b78585f2da1245",
+  "ppi_sha256": "28cf950de8ace2424cc1e9710762368a3e6297389a7a9a1a6ef7a29060cfad2c",
+  "model": {
+    "checkpoint_name": "danliu1226/PLM-interact-650M-humanV12",
+    "checkpoint_revision": "2d0e7fb3deef94efa3f217daccc79092a6a42ceb",
+    "checkpoint_sha256": "92565937d65a9b91a4e897c99653c972b99cfe37067eb42d9e783af688350547",
+    "base_model": "models/esm2_t33_650M_UR50D",
+    "torch": "2.4.1+cu121",
+    "transformers": "4.40.1",
+    "device": "cuda:0",
+    "started_utc": "2026-11-23T11:14:32+00:00",
+    "finished_utc": "2026-11-23T11:20:16+00:00"
+  },
+  "n_pairs": 1201,
+  "n_scored": 1123,
+  "n_missing": 78,
+  "n_homophilic": 52,
+  "homophilic_median": 0.9998742938041687,
+  "by_type": {
+    "contact": {
+      "n": 421,
+      "scored": 347,
+      "median": 0.3196335732936859,
+      "frac_gt_0_5": 0.45244956772334294
+    },
+    "diffusion": {
+      "n": 780,
+      "scored": 776,
+      "median": 0.46627939795143897,
+      "frac_gt_0_5": 0.47809278350515466
+    }
+  },
+  "score_distribution": {
+    "q05_25_50_75_95": [
+      0.00029248504069976,
+      0.0190705209388397,
+      0.44894001726061106,
+      0.9947985708713531,
+      0.9997974157333374
+    ],
+    "frac_gt_0_99": 0.27871772039180764,
+    "frac_lt_0_01": 0.2226179875333927,
+    "frac_gt_0_5": 0.4701691896705254
+  },
+  "order_asymmetry": {
+    "mean": 0.10305311361804423,
+    "max": 0.9917548636440189
+  },
+  "panel_vs_unannotated": null,
+  "note": "Model predictions, not measured affinities. Missing = some subunit unmapped; never imputed."
+}

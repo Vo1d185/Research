@@ -1,0 +1,4850 @@
+{
+  "status": "complete",
+  "fetched_utc": "2026-11-23T02:56:40+00:00",
+  "uniprot_release": "2026_04",
+  "user_agent": "isoform-commot-research/1.0",
+  "protein_map": "/home/liu/Research/isoform_commot/analysis_multi_prep_smoke/scores/human/gene/protein_map.csv",
+  "protein_map_sha256": "8df6513b64133acc680cf3e93509975813388755aa63b3dd29b73e737b6115e1",
+  "genes": 389,
+  "genes_with_2plus": 223,
+  "isoforms": 967,
+  "isoforms_csv_sha256": "90e31067427507f6cca7885f62ba13f957b088158db6fbbdfb2552cd108d60df",
+  "sequences_fasta_sha256": "f8666ed70038a71ef72280695b078bfc51f4291764cd87e3d4a42e3e839d3132",
+  "files": [
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q16570.json",
+      "file": "Q16570.json",
+      "sha256": "19391b2a24deda7e31c91b59b4443a95654bf5247d446b716cf2f51289dae108"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q16570-2.fasta",
+      "file": "Q16570-2.fasta",
+      "sha256": "5ef911d91e96c8c747850dcfa67ef8a91d0ec8407aef457c15fdf57fbd56e51c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P25106.json",
+      "file": "P25106.json",
+      "sha256": "3269af337b6e4f161b676d95cb1810fb6463105d21fd17d5a6e2954911dc7ec2"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q04771.json",
+      "file": "Q04771.json",
+      "sha256": "3e2757788306cdb1677a659b983e2b2147e6351ecfa3d7b958337794754701f1"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P36896.json",
+      "file": "P36896.json",
+      "sha256": "ca3fc2d8a7532b548f225f2de5255ee6897213682b3f652145e2071dcb708045"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P36896-2.fasta",
+      "file": "P36896-2.fasta",
+      "sha256": "4a8d4151326030a388271383a1b425a335dc3ff5d1a60c76e5d69a635720de9f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P36896-3.fasta",
+      "file": "P36896-3.fasta",
+      "sha256": "7d043f61436c6c999692f741b3da20989433ed6a5c3d33aa8026a0d2a33f28ab"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P36896-4.fasta",
+      "file": "P36896-4.fasta",
+      "sha256": "2c8f984a0f6405971ffbd90c6f52a0b6ca119d2cad34f77919ed2f35cfb9f5b7"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P36896-5.fasta",
+      "file": "P36896-5.fasta",
+      "sha256": "14ec9e47e48d91ad10ad3337065954d76cc935ae7542af480baab6f26d878f8c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P27037.json",
+      "file": "P27037.json",
+      "sha256": "1d29987a6ec65c69e1e698a20d873042f6f2eb24ed7ca27a4a651b17a81dd70a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P27037-2.fasta",
+      "file": "P27037-2.fasta",
+      "sha256": "6baa52b65d42b2cb9f89b4ef3e03e0acaeb0f669556a5020a526743620aaaea5"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q13705.json",
+      "file": "Q13705.json",
+      "sha256": "f29ca4352baa5bd125ec5ad12bcc8a0e94c8bab74fad254c766dfd11a4671806"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q96PE1.json",
+      "file": "Q96PE1.json",
+      "sha256": "7f902c3098f063bc1c5202d1593b4c8be6e8f69199ce141b43f32d77f0532eb7"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q96PE1-2.fasta",
+      "file": "Q96PE1-2.fasta",
+      "sha256": "93f4c91f0a72e4cf82fc29361fdf0f39988744bc7fb21ef30e83d67700e61456"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q96PE1-3.fasta",
+      "file": "Q96PE1-3.fasta",
+      "sha256": "318eed9dd9b0634d6d378574f07b1ab753188a3b22f9ff11d4ada13e340cef68"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O14514.json",
+      "file": "O14514.json",
+      "sha256": "e8452be7ffdd828d3a727fbb5f4832fea2fa1272483904f0c39b459149cf3eae"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O60241.json",
+      "file": "O60241.json",
+      "sha256": "ca91dc6ace69ec0bac344898685682f76aa5b7dc539a2c8ac3b4b867014c85ed"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O60241-2.fasta",
+      "file": "O60241-2.fasta",
+      "sha256": "a7c35ff92f6c2a5bda986580c72411a10eef99c0783b98bc32392a48c39cf4fb"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O60241-3.fasta",
+      "file": "O60241-3.fasta",
+      "sha256": "c34fd6af7ecb240da26261170a16edeb19d6ccdf2d393401f37b5fad55b4adcc"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O60241-4.fasta",
+      "file": "O60241-4.fasta",
+      "sha256": "6d28e77639abfffa2845a2798a0557747661c0b1a34fd0242826ef1da3493ed0"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9UHX3.json",
+      "file": "Q9UHX3.json",
+      "sha256": "7aeaff09292f1e4d2daf96da85436df487e80ad2760096662b5a169d525865e5"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9UHX3-2.fasta",
+      "file": "Q9UHX3-2.fasta",
+      "sha256": "ba80d3a3d62feb2798d96883e4f6abf82f6e05a075473a2a35cbed091be0f109"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9UHX3-3.fasta",
+      "file": "Q9UHX3-3.fasta",
+      "sha256": "1d336fde5762e3b39e2195e1caf169f47a053cb0b217002fa9b319ae54eb8d36"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9UHX3-4.fasta",
+      "file": "Q9UHX3-4.fasta",
+      "sha256": "7e075a48144a5281bb47fdb29f2b0ec8d90e68ca2efff2d658c8c133bb59e167"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9UHX3-5.fasta",
+      "file": "Q9UHX3-5.fasta",
+      "sha256": "852fd6101b621d8ca64a9d72ef4cbf0d7f1339cb11a3f20aaad981060779d6dd"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9UHX3-6.fasta",
+      "file": "Q9UHX3-6.fasta",
+      "sha256": "96793fdda8d0d8507e1b73809e460e7e667be407e7a39864e449269db325029d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P48960.json",
+      "file": "P48960.json",
+      "sha256": "8832233b2e49db23c6d73d0365144ad55c855f1442145bf325d81907b3002952"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P48960-2.fasta",
+      "file": "P48960-2.fasta",
+      "sha256": "88f4d8bb7ea638569102d0eefbc00a1104f87869c2233e451553b975ff22f6ac"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P48960-3.fasta",
+      "file": "P48960-3.fasta",
+      "sha256": "057b7c96ef1144f7c66479b52f9557cf1431e851050d8776f4468bfd8c8ff1eb"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9Y653.json",
+      "file": "Q9Y653.json",
+      "sha256": "676d68e35a13667326504720428b1d0b4ea8a415eb5c38f80150afb3d7379332"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9Y653-2.fasta",
+      "file": "Q9Y653-2.fasta",
+      "sha256": "57d274b0805ae3472a8371f06f8883b58de64650ea726ed50a1d1da5a4ded144"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9Y653-3.fasta",
+      "file": "Q9Y653-3.fasta",
+      "sha256": "b24db14e8be3f2c9fd7017e1df77073e8b434d701703d0ab9c34f782aa93dbd7"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9Y653-4.fasta",
+      "file": "Q9Y653-4.fasta",
+      "sha256": "c9573e41545fbfa38408acf9dda9022e013457bc762ba863212590d8c2dea01e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9Y653-5.fasta",
+      "file": "Q9Y653-5.fasta",
+      "sha256": "128b44e60484a37e1ed0b9f7d628d05405ac33b3656dcd9b8badddb420c4de98"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q86SQ4.json",
+      "file": "Q86SQ4.json",
+      "sha256": "1646e74835f3b66ef589260b31120c68bd0a5530e4af9c3cfd8f4daa883a2545"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q86SQ4-2.fasta",
+      "file": "Q86SQ4-2.fasta",
+      "sha256": "df0c5e3a1a65c9bcf6b4e88503ad1ee9754993d1a461358ad9a909e9dd82f9dc"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q86SQ4-3.fasta",
+      "file": "Q86SQ4-3.fasta",
+      "sha256": "0084463f2fd65f285ac7a825b6a57acb2c88eda7c3775098d4d7c89aec960e34"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q86SQ4-4.fasta",
+      "file": "Q86SQ4-4.fasta",
+      "sha256": "9b59b0c86be1bb6a8fdc0fa012cde3383aa49207dff1afe213c3674dbde66d58"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O94910.json",
+      "file": "O94910.json",
+      "sha256": "3ede13266f80d7c3c4a8d16cde45ba8b3c6d2e03558d1300886274d351a2ce7e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O94910-2.fasta",
+      "file": "O94910-2.fasta",
+      "sha256": "512300881d5d77d5bab035db20a399a7ee4f4d5b8ebc05df9a6fd73a83f4fb89"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O95490.json",
+      "file": "O95490.json",
+      "sha256": "72ee006826e74a508d2c135b5b126c068cab493238f7ef78586f00cd7028f0b6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O95490-2.fasta",
+      "file": "O95490-2.fasta",
+      "sha256": "a543f739270ad954bcfba0ef18cf2b2b25a573f2774022e39226ffe0862ea145"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O95490-3.fasta",
+      "file": "O95490-3.fasta",
+      "sha256": "a2ef2df390dc01622fe33419c73fc89655e6a49803549daea5b168c6be0df77a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O95490-4.fasta",
+      "file": "O95490-4.fasta",
+      "sha256": "7d724851cb00d142baf2152684c4cffd696474f7bbd08da0a72f31f55ffac034"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O95490-5.fasta",
+      "file": "O95490-5.fasta",
+      "sha256": "c4855bc84506a5bbc127f82b7b4f09c886682225b1912a0b051aa39ec8b065c9"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O95490-6.fasta",
+      "file": "O95490-6.fasta",
+      "sha256": "c82c7449d2fd7cdd29b776e2f8ecbb7298aeb3ae3abca29df08c524eb6e0a41e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O95490-7.fasta",
+      "file": "O95490-7.fasta",
+      "sha256": "86de76a45a6012bd2f4e16edd47bd555419658dd5a566267d655e6487d536f9a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P35318.json",
+      "file": "P35318.json",
+      "sha256": "038a2c6ea06f3e3943e2d141b2646eac6d104d57af227e79849f8c83f0fe22d7"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P30542.json",
+      "file": "P30542.json",
+      "sha256": "1582d294acaab591e789ed02dc9ef78a2efdea7216cf3a3333ce6eef13567e46"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P30542-2.fasta",
+      "file": "P30542-2.fasta",
+      "sha256": "9b2edd308dcb55e04937b0cf8e72a7ef0f18874f6abdcf4e4118b05ba0457e8f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P29274.json",
+      "file": "P29274.json",
+      "sha256": "efcbd1a293c9fdff9d85789dfc24fdc9b300751f38e0a81a2e52d1d49cb99b56"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P0DMS8.json",
+      "file": "P0DMS8.json",
+      "sha256": "c203f975fe64a9884e17bc6e466a5be478da55ef6790950c38c749f0f8d2371a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q13740.json",
+      "file": "Q13740.json",
+      "sha256": "694f668091589cdbde2cee7a94b50d5f3b3012a7b309fe7d951a6c152f4d25c3"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q13740-2.fasta",
+      "file": "Q13740-2.fasta",
+      "sha256": "89305c546bc18b6b3253dd3fa08916192479025b559d5a8d3ba42ab6b7004292"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q13740-3.fasta",
+      "file": "Q13740-3.fasta",
+      "sha256": "996f6ccd44eca2cba7230638574f421e8889b2b9389043f4e7a4279e4a49594c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q13740-4.fasta",
+      "file": "Q13740-4.fasta",
+      "sha256": "fd2f25d3de52e3131aeb9d072359cbcc7a33d57709356248f620805770c8c32d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O15123.json",
+      "file": "O15123.json",
+      "sha256": "7f00d1f884eef14d0570129409fa7930817afcf98b7da1d89b60650b2d63aa24"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O15123-2.fasta",
+      "file": "O15123-2.fasta",
+      "sha256": "de064ba5d701432492665b147eaea3cd4ea9de894f35d37dd9fcdbbe6833e01a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O15123-3.fasta",
+      "file": "O15123-3.fasta",
+      "sha256": "42d754457784e4267b66b132611d68fcff18f453450ad809d5c73d92b74b2334"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9UKU9.json",
+      "file": "Q9UKU9.json",
+      "sha256": "2b00e6d07099288699d81a1353d1f11c03745b5e7eb8c05f1f85725bf0e4404a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9UKU9-2.fasta",
+      "file": "Q9UKU9-2.fasta",
+      "sha256": "ea031eae20d60ebbb0fce45640f94d44ebd46ab74b0a40ac4178af86f2f21dd4"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9BY76.json",
+      "file": "Q9BY76.json",
+      "sha256": "4f906c2751fde4d4ecc6465c12a1a6864a485a6ba2da8e5252b6b0295fd2c316"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9BY76-2.fasta",
+      "file": "Q9BY76-2.fasta",
+      "sha256": "790b15477311963ffd11e0c1c5fcde73321a9512a09e970cc088b3453b08e9e6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9BY76-3.fasta",
+      "file": "Q9BY76-3.fasta",
+      "sha256": "0ea27a99ea472f60f7c686e48286de2bf41e729faba612589800d6a6ffbcd5e3"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P04083.json",
+      "file": "P04083.json",
+      "sha256": "71487d7a84d5a8734501bf92c408a85910c06285cc1691cb9ebb75e6a11ab007"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9ULZ1.json",
+      "file": "Q9ULZ1.json",
+      "sha256": "cce09c4f1e53cfa24515e227364748b23fb51d4f295399d674d98ca7475a8db6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P35414.json",
+      "file": "P35414.json",
+      "sha256": "73e9737639a3e77bb1ca295d82e32fa47f9214e0b32663d57b715294fadd07bc"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P02649.json",
+      "file": "P02649.json",
+      "sha256": "092114effe4244e54e48c0e220b17dd15e96d65ded46d384238a193a29a83203"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P05067.json",
+      "file": "P05067.json",
+      "sha256": "c34a9ce8283b289dc2d0360872e722f16b771a35b5e31cd2d10a4fce76a7f91b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P05067-2.fasta",
+      "file": "P05067-2.fasta",
+      "sha256": "6995655ad5272637680a5999bf484d53105ca668a788d0defa74e1fe2b699737"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P05067-3.fasta",
+      "file": "P05067-3.fasta",
+      "sha256": "a34a489972cd45b760409f371f6b96fc1b31d6f9f53622b14fdd9e65bcb9888a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P05067-4.fasta",
+      "file": "P05067-4.fasta",
+      "sha256": "adc08d8b83b0ac1c17870fccdb52f968961d23d797c3c72bf368345f309a970b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P05067-5.fasta",
+      "file": "P05067-5.fasta",
+      "sha256": "af913b1427304c98ba55b14a1bdd336e3dfbfbd467602d9a3f304afc54792813"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P05067-6.fasta",
+      "file": "P05067-6.fasta",
+      "sha256": "645542048352ca1ee60da1d7943121e679dce0e621e6c4e36f86d09c648090be"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P05067-7.fasta",
+      "file": "P05067-7.fasta",
+      "sha256": "adbeae0c034898ead8ec509ad469d1cbe16f97b10fd5463533ca130eeadd6855"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P05067-8.fasta",
+      "file": "P05067-8.fasta",
+      "sha256": "3d52116f04f08733647fd16f084316eabec42c19174dd64c3ea96d38522811d0"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P05067-9.fasta",
+      "file": "P05067-9.fasta",
+      "sha256": "d2b002cca7c2e22b0096d1bf302277b4d08f5c1b90fb5946d09f2649485384b0"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P05067-10.fasta",
+      "file": "P05067-10.fasta",
+      "sha256": "a4b9a3591521b9d5ff07bf3fbc5bce81615800d2c1c57f86efec2e379ccd2dee"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P05067-11.fasta",
+      "file": "P05067-11.fasta",
+      "sha256": "d642c78ac4ff7b9b8d2c9cc477a9e78006fee5db645815bf51c370d05e98e4bd"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q5T4W7.json",
+      "file": "Q5T4W7.json",
+      "sha256": "c6dc5faa4f7eb8f72891547d01df70319df00e3fdb9c0157cec1893c12626520"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q5T4W7-2.fasta",
+      "file": "Q5T4W7-2.fasta",
+      "sha256": "7fda5e81e4b03df49e22d65c9583094751d6cbe37bc3480b4e9f3acaf4d3dd05"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q5T4W7-3.fasta",
+      "file": "Q5T4W7-3.fasta",
+      "sha256": "18e809f78cc7afaf5eb923185e6a3ba165edfc279f1666875b87015c8d79a0d9"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P30530.json",
+      "file": "P30530.json",
+      "sha256": "f5c229f764e84b4f79b4758dc02c0afa07b1df38f91bd56e0ac0a4b42c2b9106"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P30530-2.fasta",
+      "file": "P30530-2.fasta",
+      "sha256": "d6fda3474cb565e55a16bcffacc62e9198211684c7988cca217164f3ef947ae3"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P11274.json",
+      "file": "P11274.json",
+      "sha256": "89dae920cba1779dcf85a3960f619f65a7f759a1ea690356641b213647ff7888"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P11274-2.fasta",
+      "file": "P11274-2.fasta",
+      "sha256": "7366fed9657b3d930d63400d99e97de30bd01f80b5f70a59bdcd21d3a6f37a28"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P12644.json",
+      "file": "P12644.json",
+      "sha256": "bd3b436424d0343bd3902d00653a561773ac04bf66009f056fe80ef678c0a4ca"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q7Z5Y6.json",
+      "file": "Q7Z5Y6.json",
+      "sha256": "2c476615c2320af66b93088056cc1a5d3ac60ef84b4af41018285dbe4d745f60"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P34820.json",
+      "file": "P34820.json",
+      "sha256": "3b5c906d3da7e692e47e485b51b1f78d2bc84da35165655277efe52dcbceb28e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P34820-2.fasta",
+      "file": "P34820-2.fasta",
+      "sha256": "37613513525b3ecf9c6acf2a492d102abd333546b4f95d19ac79ff6d5b22988b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P36894.json",
+      "file": "P36894.json",
+      "sha256": "ef81e25ea6d5608024dead03899d02f2470018dc80c8fd3fc1142551c722f893"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q13873.json",
+      "file": "Q13873.json",
+      "sha256": "8c9d445fe64355bfbe5cdc7d36cad6e1d9de88e9c9165b14153a8ccb1379945a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q13873-2.fasta",
+      "file": "Q13873-2.fasta",
+      "sha256": "c804d186826dc05e238214e534a0c7d31b71bff2df81272f4aa2a94501df2f45"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P35613.json",
+      "file": "P35613.json",
+      "sha256": "927ca765db84afd60928f3549450a82830989a9cc2954c1bd96c12f27d1d999f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P35613-2.fasta",
+      "file": "P35613-2.fasta",
+      "sha256": "fc50dd3ca3b5fafbae236d02dd84c80efbe4c63ce7d5fb8d08a1873ab5a24203"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P35613-3.fasta",
+      "file": "P35613-3.fasta",
+      "sha256": "45a5500f691c75c3decc53da5b6d4962d7b1afeda1049fa504fea1b196d39d59"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P35613-4.fasta",
+      "file": "P35613-4.fasta",
+      "sha256": "3fb1d3c1b4c02003462614bfd4af1a3e84c0168fb1efe6209195c23acac06bcf"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P01024.json",
+      "file": "P01024.json",
+      "sha256": "942da903d8d2277a6d6b05d424302bd478547fe545b2fc07d7cc4ec7c6ae575f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q16581.json",
+      "file": "Q16581.json",
+      "sha256": "762fa2d6ef717fe5beca1f53e7203261919c4f46774293abbab8320fb7b43561"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P01031.json",
+      "file": "P01031.json",
+      "sha256": "ad5480e972e93ec49d0f64e16902397922e2b663be683587a7d2661b72e9dbc3"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21730.json",
+      "file": "P21730.json",
+      "sha256": "ab34017f2422e9b9fdd0c8db05d2217862f24b9ee776f5eae0239b882e66637f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9BY67.json",
+      "file": "Q9BY67.json",
+      "sha256": "3a821f8616d0ab211023c09e480f7c35c3198b5950a1344f77a29f9f61130f1e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9BY67-2.fasta",
+      "file": "Q9BY67-2.fasta",
+      "sha256": "8e79b3a545b483f5e01ea5cd8cc1a1160290f6484b1170bbdd74a4abdd9d452d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9BY67-3.fasta",
+      "file": "Q9BY67-3.fasta",
+      "sha256": "481eadf543b269f8d948950547ea5755e88beb73dde78a29cab9159b13351ace"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9BY67-4.fasta",
+      "file": "Q9BY67-4.fasta",
+      "sha256": "c41fd7e46718b74af9bc80ce3ae1a8b12deecc9771dd537e012c4ac39ad19e7e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9BY67-5.fasta",
+      "file": "Q9BY67-5.fasta",
+      "sha256": "10d9be7dd4ebb751f9cde7c8e19f5cfa3936515de471b5081c024500a6a1fab4"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q16602.json",
+      "file": "Q16602.json",
+      "sha256": "d852e56f3733728112290c298d9f4058e6600828e178d5e4a06dc81d497d330b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P51671.json",
+      "file": "P51671.json",
+      "sha256": "4ed5af5c99e7ac1309b3072efb14c4b936afcf017b34b5bb0a6d73cf0cfeaf5a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q16627.json",
+      "file": "Q16627.json",
+      "sha256": "6ed4f2851ba3ef6e18eb811b9fd97ba483a7fb90f9ccfaa6b03185222d5effa9"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q16627-2.fasta",
+      "file": "Q16627-2.fasta",
+      "sha256": "181b576085a0e0602ae6c8ef3cbe58f4cfa50dcd73187fcab60058c6b4a26b7f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q92583.json",
+      "file": "Q92583.json",
+      "sha256": "87cff1574b6a3e700da7c81990f618889f4a08d3d16fef2d4ba5a0f3c7e8902a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P55774.json",
+      "file": "P55774.json",
+      "sha256": "16fa76aea546210d6724861160b68c4f0128acb3626f799ff93504b8ffcf9386"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q99731.json",
+      "file": "Q99731.json",
+      "sha256": "9afaa4a4de6a4d967af3e4ce23e15c4fab54d8572e1f10c3f4b973d7d99504d2"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P13500.json",
+      "file": "P13500.json",
+      "sha256": "df2c48755e38295b8e1bf06688e77c40ad4b726df7f730ed8546bc7380c0eca6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O00585.json",
+      "file": "O00585.json",
+      "sha256": "67150a6d17aa7c763fbfab4fcb6b5192c2d5813fe0be38ba49fae228d8758db2"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P10147.json",
+      "file": "P10147.json",
+      "sha256": "8ef7b0bad9d00835d0bd08f051d0f3052e4b27f0fa3788137c42009cd7630688"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16619.json",
+      "file": "P16619.json",
+      "sha256": "c694adbdb337af096037feffb35da2c2f6d7a17c34e92a111adad149ba5b6d81"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P13236.json",
+      "file": "P13236.json",
+      "sha256": "7f6087f2de24fc6807f42e491f4a7b4596741a6f6a4fa63c5cc4bc48872478d2"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P13501.json",
+      "file": "P13501.json",
+      "sha256": "214d33028810dbf8b0a7a98fe4076bffb776fec0a34c0350afb74a4a25fdc2b5"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P80075.json",
+      "file": "P80075.json",
+      "sha256": "ba827c9d14f4669bb824ca98946232c58c5380e4aae70a472f7e3c19716a2cab"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P32246.json",
+      "file": "P32246.json",
+      "sha256": "a888859390993aba189bcca72cb6fedebf43b621ef8244d9ca9c5871127ab6d4"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P41597.json",
+      "file": "P41597.json",
+      "sha256": "7a9b52bc5ae165e2df9d8b9fda5c4372187e1d4b209eb42103e1774da5fb2c6e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P41597-2.fasta",
+      "file": "P41597-2.fasta",
+      "sha256": "480c7f6768f6dec2d1f753d2705d298f2fb96464eddb9f107b5d8aab7b87d19a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P51681.json",
+      "file": "P51681.json",
+      "sha256": "a7ae36e8a786b5e0a1ab1addb918ce666909f1377593ba9c540a86ebce976a15"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P32248.json",
+      "file": "P32248.json",
+      "sha256": "ec0f78dd01e2e17b1a18beaa6a3086db82eb2ce0f0fdfcf00aec9dad593fe1aa"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NNX6.json",
+      "file": "Q9NNX6.json",
+      "sha256": "e7cffdeb8e6491e162808886d6e626221319d2a22d3cedeb1e1dbf08045d9aaf"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NNX6-2.fasta",
+      "file": "Q9NNX6-2.fasta",
+      "sha256": "b0cb0b75e2cf577617f7264fcada5407ba4d40af1801934858f28f87683147db"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NNX6-3.fasta",
+      "file": "Q9NNX6-3.fasta",
+      "sha256": "9a8a7cbbe0aecfd13819cd04317c384a6695af6c46ec08b9fc050e8317ab167b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NNX6-4.fasta",
+      "file": "Q9NNX6-4.fasta",
+      "sha256": "35f8abf784afd18d5a0ea8eaf1d7da7e4114823f1f1155bb4fb495905df38b53"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NNX6-5.fasta",
+      "file": "Q9NNX6-5.fasta",
+      "sha256": "b316b379b0f6a568804f4db921745cc5e215be6e8ba20e2d3e51bb3780f37bae"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NNX6-6.fasta",
+      "file": "Q9NNX6-6.fasta",
+      "sha256": "043eaef6468c2f77dfe7255c8dd6cf4bbd181747a0a6507d009a794972f6d1e8"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NNX6-7.fasta",
+      "file": "Q9NNX6-7.fasta",
+      "sha256": "53dd6a9bb0740156f6f9a18708ccb2f0715843b3393d35a8b667472eb8e87093"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NNX6-8.fasta",
+      "file": "Q9NNX6-8.fasta",
+      "sha256": "0b58b4c368d443ad44a54ea10bcabd7d78113f96ff4cee983f0ce0591a354ca6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NNX6-9.fasta",
+      "file": "Q9NNX6-9.fasta",
+      "sha256": "46e652655ee12af21b01bf55f3b0c02eab122c2b55aec3e22e7e16779a8b8313"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NNX6-10.fasta",
+      "file": "Q9NNX6-10.fasta",
+      "sha256": "e92ab0b9201eedd7a12fb55f792df679a474287752d81218394372cecdfdcce9"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NNX6-11.fasta",
+      "file": "Q9NNX6-11.fasta",
+      "sha256": "f78d0ebaf414a5868d0bcd51ec33719d60c9ffb86a07c4667634c6114851eac6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NNX6-12.fasta",
+      "file": "Q9NNX6-12.fasta",
+      "sha256": "fa7e2410592c99059dbae9d7906e3b17b2a84c0d2f35e051cff612af590502a1"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P20273.json",
+      "file": "P20273.json",
+      "sha256": "ce31c12d65416fc3e431aac480d5a8d629df815273ad9d0e82e6510eb9c8151c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P20273-2.fasta",
+      "file": "P20273-2.fasta",
+      "sha256": "47c3e34ef6be89399d848294e53c2db51bb302cb45ff17c3b1b2e35e31e1e380"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P20273-3.fasta",
+      "file": "P20273-3.fasta",
+      "sha256": "81a4f372e6b3818f048e37bf41f67ac654201b45463a0ef2c738afc630cc3d8b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P20273-4.fasta",
+      "file": "P20273-4.fasta",
+      "sha256": "f08df0d775a22379aff9184ad3606af5d613bc448b8de85e946d92b6322bf80f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P20273-5.fasta",
+      "file": "P20273-5.fasta",
+      "sha256": "6022bb0c56c97f37eef39c75df4916bae69a440b44cccec6832a1093ccfb8706"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q15762.json",
+      "file": "Q15762.json",
+      "sha256": "a472d2c5c2ee7fe074b1d3d93820b35e5a6c7096f75f4afa8b75589533d9f596"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NZQ7.json",
+      "file": "Q9NZQ7.json",
+      "sha256": "75019fe5003b2c12772d477c33df881cc46d1d18b1ccd3b0d06fca0d009ec921"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NZQ7-2.fasta",
+      "file": "Q9NZQ7-2.fasta",
+      "sha256": "dad021980189d909016aeab8907f4587e52ab305eaae3547b0e2a0c173e845a8"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NZQ7-3.fasta",
+      "file": "Q9NZQ7-3.fasta",
+      "sha256": "092ef99935d1827867655ea82421913c61519130c3b602a2d3225c033fefc73b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NZQ7-4.fasta",
+      "file": "Q9NZQ7-4.fasta",
+      "sha256": "3c7b979862e562b4476686b8196a12c00845d2bd0d1f934198dbde8902e42301"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P28906.json",
+      "file": "P28906.json",
+      "sha256": "2961f95e84f00af6799d802f36dd4faf78150002c14b7b2c512e52461c8f2087"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P28906-2.fasta",
+      "file": "P28906-2.fasta",
+      "sha256": "8ea00c5c1839fd008beb2880315df642f6fcd2865c81dc66e618785b904179cc"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P28907.json",
+      "file": "P28907.json",
+      "sha256": "9ed1ed64756e54e409a52f8e058788530905903c777c190ed58a3ba5d94d565d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P28907-2.fasta",
+      "file": "P28907-2.fasta",
+      "sha256": "2592f42b6f002e23350f63f7f32473a6777241c1fd0a9ef15040e6773a7dcd3a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P01730.json",
+      "file": "P01730.json",
+      "sha256": "2c9c4aab7561d99f2ca98c7f04f084b8c336fdfd4be76e479b7d1649223af9fe"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16070.json",
+      "file": "P16070.json",
+      "sha256": "517ded513b544252148a079ddef6f66322ad7a4bffce2454f5d26bbb135c11c3"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16070-2.fasta",
+      "file": "P16070-2.fasta",
+      "sha256": "25f49b042909cd4cd970625037b980bf07c5b9cf7c557c98ec4867a0b18889bc"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16070-3.fasta",
+      "file": "P16070-3.fasta",
+      "sha256": "9812d875719057ceab8d3c47802f3e594f6b97bf456c2ab1b7a09c809f87fd5e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16070-4.fasta",
+      "file": "P16070-4.fasta",
+      "sha256": "2007324129c0d6ae083f9ebc4b1d037020f21ae60c066d683ee2edef52fcf31c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16070-5.fasta",
+      "file": "P16070-5.fasta",
+      "sha256": "10b12d70e3d4ba5ac9dcbaff331ae19ca5ba90ea8d9b788c46316ec4dc2cfefd"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16070-6.fasta",
+      "file": "P16070-6.fasta",
+      "sha256": "322402021f28457ae9f3583efbb5726d225e5f6ac95a6c4be46ecea0281fdbe0"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16070-7.fasta",
+      "file": "P16070-7.fasta",
+      "sha256": "18bdd15259e0466a1f336828760234ea0fb6abe0b26f7b5aa044cdedd0614218"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16070-8.fasta",
+      "file": "P16070-8.fasta",
+      "sha256": "3c6baf4aafaf8f1b4cb8f65bbecdaa9884c36c170986077a45b0802c2846653d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16070-9.fasta",
+      "file": "P16070-9.fasta",
+      "sha256": "2358566c9819fdf0777954af7dc36f9aa57f129cd6dd80bbb90fd1d3b8594914"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16070-10.fasta",
+      "file": "P16070-10.fasta",
+      "sha256": "7f0aa37e42593f808e86cd3d52c823a1121425c1d78fd14e0d18bc1d30aaf633"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16070-11.fasta",
+      "file": "P16070-11.fasta",
+      "sha256": "9e52699b4f89da84abc19fd8073dcb374cee35d6491f4e52716a9eea43bee4dc"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16070-12.fasta",
+      "file": "P16070-12.fasta",
+      "sha256": "317780b58476fa606cb77a11b6f46d3c9243d5cd4bf80e49f714a6b0a1af0b10"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16070-13.fasta",
+      "file": "P16070-13.fasta",
+      "sha256": "aa8790e2c942354c634b284bdf6766bf305428e4954baee18be19e70ac063018"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16070-14.fasta",
+      "file": "P16070-14.fasta",
+      "sha256": "e994b1845110e89f16d86fd7f6b72c3308b597adb965365f2bfd5ae98ed60431"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16070-15.fasta",
+      "file": "P16070-15.fasta",
+      "sha256": "4d5854c13f583faf952b4937322e260095a93236963ad8114d8e6023881d53c8"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16070-16.fasta",
+      "file": "P16070-16.fasta",
+      "sha256": "3332863b5c5d68748c42c0497842e2994db75524adc7b7321896050f7c4bd942"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16070-17.fasta",
+      "file": "P16070-17.fasta",
+      "sha256": "335f10da34d7e201242c2b3af4cb94d1328afcf742b5e5d87fe0a8d86a04ccac"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16070-18.fasta",
+      "file": "P16070-18.fasta",
+      "sha256": "8e5934671f22aeb030e0aed28758a997309ce59f7e1fa7c673c86545e3e5d86e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16070-19.fasta",
+      "file": "P16070-19.fasta",
+      "sha256": "3b84d4d54b4fc4aa2f9b4388f3aa4dd3a335f4984bdf3abc31b3acc450572478"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15529.json",
+      "file": "P15529.json",
+      "sha256": "e32c7f825c8c5ea18ab758955a1d8b26f7aa0a5009129916f0df81eadcc6173a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15529-2.fasta",
+      "file": "P15529-2.fasta",
+      "sha256": "a91f2927ece7bcfdbc08993f576a6dbd6911844c717fbed492fd487cad113e74"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15529-11.fasta",
+      "file": "P15529-11.fasta",
+      "sha256": "03303a8fc6bf97248f834ea2ce58a131cf14d545fce657a35679b6b965cbb511"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15529-3.fasta",
+      "file": "P15529-3.fasta",
+      "sha256": "91e42b6fa70ee4cc9ebf958a902c25ebb936e98eef690115d489bae10b74c85b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15529-12.fasta",
+      "file": "P15529-12.fasta",
+      "sha256": "ef693b505e69d0fe373c5f8462e73bc8247bfad31da4fb726e6852ff6a373369"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15529-4.fasta",
+      "file": "P15529-4.fasta",
+      "sha256": "48adb118e604cda444829ba0e21dd54a26db954b8b6b76885f24d0c4a5ffda00"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15529-13.fasta",
+      "file": "P15529-13.fasta",
+      "sha256": "c057e3c690a724754fce485facf82648ad64e8f8520db4147da2dd98fbff6c05"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15529-5.fasta",
+      "file": "P15529-5.fasta",
+      "sha256": "fce7179d56738ffab49b27c95e1a327b8d959227579be626b03c2e8a7ddd9e27"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15529-14.fasta",
+      "file": "P15529-14.fasta",
+      "sha256": "b6e41d2110744e16b6c0131afdc361183533d6fb166039ed6123e18a9364ec06"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15529-6.fasta",
+      "file": "P15529-6.fasta",
+      "sha256": "e2900e30ad8053899433d732b87ba9b3f7fe1057036fab526b2a004b09e3203b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15529-15.fasta",
+      "file": "P15529-15.fasta",
+      "sha256": "ed312f0137db43c80d57a72fb89ad5163733185b0b4bcff2bc952628e3aace9b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15529-7.fasta",
+      "file": "P15529-7.fasta",
+      "sha256": "8b19aad2887a2b116df096595e61969d3a72964822ea46e7313d5836d601f37d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15529-8.fasta",
+      "file": "P15529-8.fasta",
+      "sha256": "6af1b0a451e7028a00f646f392e293c8397b70b8b0ecfa4624e2ba928033669b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15529-9.fasta",
+      "file": "P15529-9.fasta",
+      "sha256": "88206474160f31db8b755ec64e6947b34b8c38044c749a486ad3cd8d51f3c6d4"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15529-10.fasta",
+      "file": "P15529-10.fasta",
+      "sha256": "9a363fec837f3ca1b2c8925a568b0c9e85378594c8ffb42219d132b3654778b5"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15529-16.fasta",
+      "file": "P15529-16.fasta",
+      "sha256": "1c6878391c0cc901e09058c5fa552f5e655cc224170d2622db809efec9f5047e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q08722.json",
+      "file": "Q08722.json",
+      "sha256": "dd14c4046cfe98cce7c5a28ac9268885b8cf00f0bee4689bf905b6e73848cd84"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q08722-2.fasta",
+      "file": "Q08722-2.fasta",
+      "sha256": "66a2866980a37903d4c393a29f9759a319066bff96be6ae678b36aaefce25069"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q08722-3.fasta",
+      "file": "Q08722-3.fasta",
+      "sha256": "17ba53dba79d33db1e7f7efb98fee8c234ad1e14bea961c17a37324a04a278ef"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q08722-4.fasta",
+      "file": "Q08722-4.fasta",
+      "sha256": "f9bc5d666b3c0226b4fd88650df18e0c146829b1abe483c698f0128572c0996c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P08174.json",
+      "file": "P08174.json",
+      "sha256": "f0d429fdfb1f7934901cd132284bde9c7d80ad4c67f4f5730b790276af08cbc7"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P08174-2.fasta",
+      "file": "P08174-2.fasta",
+      "sha256": "4af443c9b4d71ae4af3dfd0fe10bb5aab9319129793244af6630bfca1116da96"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P08174-3.fasta",
+      "file": "P08174-3.fasta",
+      "sha256": "af062c76db477d17cc025d514dbe05e607879cbb0b79b63fafe179c721247da3"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P08174-4.fasta",
+      "file": "P08174-4.fasta",
+      "sha256": "f55d577106d85c1118e3af67aa70b5d1742e3c1fcb918df127e293abab6cc26b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P08174-5.fasta",
+      "file": "P08174-5.fasta",
+      "sha256": "9e0e71b37347690f6cd5f63808a5a9039d9daad4a23502c049e7f9e61ab7b0ae"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P08174-6.fasta",
+      "file": "P08174-6.fasta",
+      "sha256": "5e97311e1ba63ecf49d29e5674d805d0db30bcccca8f4881eb70347e1a2d5fab"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P08174-7.fasta",
+      "file": "P08174-7.fasta",
+      "sha256": "d544e57b7661699649bf1dc3cb7c918a173cc3fe961c7a63b7db5ca494e946e4"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P30203.json",
+      "file": "P30203.json",
+      "sha256": "239fddf595da4c391f870d2c421f0fe4bfd56b0ccfa1d171614383fef48b007a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P30203-2.fasta",
+      "file": "P30203-2.fasta",
+      "sha256": "00c8880c988be2f7717d833555af50cc6be1deb1b144029e2ed53e205c5fd8a0"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P30203-3.fasta",
+      "file": "P30203-3.fasta",
+      "sha256": "a1aa2d17488e5c24b7603d6f2d1efb871827aeff49da235c37403f2ad27b3b54"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P30203-4.fasta",
+      "file": "P30203-4.fasta",
+      "sha256": "8f9c9127f4ffd78974df92e5cc8219ccd326a323b7dab9cb7e58cc2f0c504d99"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P30203-5.fasta",
+      "file": "P30203-5.fasta",
+      "sha256": "47f76dd0569e9870a1f12ae1ca978e9fde9393eca1d15359e10eddaa78f91ab9"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P30203-6.fasta",
+      "file": "P30203-6.fasta",
+      "sha256": "a38ece73c39de71c7cce3281bf4886ffdb93dbe1581d145d063ca2a9d03448d9"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P30203-7.fasta",
+      "file": "P30203-7.fasta",
+      "sha256": "a16226c076888cb8a5882932f3a52013abd2f4b536b43d49f3e556eff0858418"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q07108.json",
+      "file": "Q07108.json",
+      "sha256": "7bc9b296647b64c3ed080de080764f9720956eabfc6fe5f9d84aa234711b6f1e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21854.json",
+      "file": "P21854.json",
+      "sha256": "d0ee57dacb4255a36d1f23014e0ca54fa74fbc8e5316e2be27fa13eea6193740"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P04233.json",
+      "file": "P04233.json",
+      "sha256": "bdfcf10d9bef0d65d9d59b720c14334cf471e633a8a1ab957e4354ba6e772c4d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P04233-2.fasta",
+      "file": "P04233-2.fasta",
+      "sha256": "6ed28f6fbe05d3ea347bbdad4e42f0b1a0b593e20e329a1623fa7d4495cf6709"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P04233-3.fasta",
+      "file": "P04233-3.fasta",
+      "sha256": "268086f99c5df04244bcae34cc72af877e9a2c9bc7c07d051398d9b133ea6122"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P04233-4.fasta",
+      "file": "P04233-4.fasta",
+      "sha256": "900be6ff9e3350a1ad8b870f6da3eccc346bf5260880b2b02c31827dc1cf29c6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P04233-5.fasta",
+      "file": "P04233-5.fasta",
+      "sha256": "3f7ef39d488a871fd1754bce46c747e62fe20f145206058614632cc4bf6602c5"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P42081.json",
+      "file": "P42081.json",
+      "sha256": "773a15c07037dfff4394de417a4306f9dd6147f74e1a1833736d79b5465dd4a9"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P42081-3.fasta",
+      "file": "P42081-3.fasta",
+      "sha256": "12f1a88398067266321c6be76ae251233abc3ea4c66e3f01e32e0d2bcaf15f36"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P42081-2.fasta",
+      "file": "P42081-2.fasta",
+      "sha256": "858c282642164caf11df8de941eeeab4545dfe531fb911e6a64c2982813cfe65"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P42081-4.fasta",
+      "file": "P42081-4.fasta",
+      "sha256": "1c86a0f8a745ef6b8214bfe1f1c4296fe5017c1cb17810c391f98459d6b87fa5"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P42081-5.fasta",
+      "file": "P42081-5.fasta",
+      "sha256": "cdc322c08fa433cea4f532a7e004f60ab64db7a32a6a095820c310ec75f52975"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P42081-6.fasta",
+      "file": "P42081-6.fasta",
+      "sha256": "48085db01de77ee93f12261dc7fa7ebf38ce9dbec754966bb6e757afa259c847"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P01732.json",
+      "file": "P01732.json",
+      "sha256": "9421c04d35e5dce80102acb3524bb3c7e72b6db858328fbbda1b0a100f6bc262"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P01732-2.fasta",
+      "file": "P01732-2.fasta",
+      "sha256": "9e2d08b0daa455cfb45fe143736f77cd59243c2c78df8916c1161804cf51e636"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P01732-3.fasta",
+      "file": "P01732-3.fasta",
+      "sha256": "e1a04b98e23e9ba94fc6130a2dfb7363180356efbe0050c81e30e9e37e268b25"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P10966.json",
+      "file": "P10966.json",
+      "sha256": "f08fe6ffd973289b4e09a025a4609880283924ffc1d8fbecd2fb1724ed821f1f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P10966-2.fasta",
+      "file": "P10966-2.fasta",
+      "sha256": "7040d0d0c146b5edef59de4dbe5f73c5f1764bccd6b582d4669f178f3ccfb26b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P10966-3.fasta",
+      "file": "P10966-3.fasta",
+      "sha256": "f066081f23050f445f798b1407bf114df3c2d10959879eae2e97180c5c8af915"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P10966-4.fasta",
+      "file": "P10966-4.fasta",
+      "sha256": "208ba3cef364753cc94fe5d516f9bb0e4dbdb5f6ec0446c89694f03b9cd90002"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P10966-6.fasta",
+      "file": "P10966-6.fasta",
+      "sha256": "5543bad3dc89e3579132096b3fda81e7d2ea1494fdaaf3d3a7fbbdfcc574fbe2"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P10966-7.fasta",
+      "file": "P10966-7.fasta",
+      "sha256": "9420dfcd934e3f45eb8c384c3ae425c4ec22cefd4ca9f8ba2060df05b1481add"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P10966-8.fasta",
+      "file": "P10966-8.fasta",
+      "sha256": "2d487394e8a345782c0ea94c35e0f94b8a9d2da7c4dca7d3417f188814136c23"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P10966-9.fasta",
+      "file": "P10966-9.fasta",
+      "sha256": "24d60e519171dad2a182e2365a4c940f22388365c45d77851eeb28c8f9cf443f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P40200.json",
+      "file": "P40200.json",
+      "sha256": "b52ff09d070451298168165885e36979d841ae018002bf926e68be93075cf360"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P40200-2.fasta",
+      "file": "P40200-2.fasta",
+      "sha256": "b56672f2bcdcc383a4b7db5ab294c9a9f277cde18817787016b57490b38441fe"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P14209.json",
+      "file": "P14209.json",
+      "sha256": "1528c2bd1587600f1942eddc47a2210357135d3f6ed82ac934dbbb3cba35c5e3"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P14209-2.fasta",
+      "file": "P14209-2.fasta",
+      "sha256": "0298217ed2180075dfa97ab62f953a1d083bff1107a36d971680466d16886b53"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P14209-3.fasta",
+      "file": "P14209-3.fasta",
+      "sha256": "4bce3ee67732b74ffff5aff6a34f35e6f2f4081d017c7aee4d368415aec3d5aa"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q8TCZ2.json",
+      "file": "Q8TCZ2.json",
+      "sha256": "3e55834987333f3cb1b4545e855c4e609a9195048639ebe2c6c428e388816aa7"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q8TCZ2-2.fasta",
+      "file": "Q8TCZ2-2.fasta",
+      "sha256": "eac0b5680ade2740803ca86c7a9d7111b645878f53a2fcb28ed768627b8f4536"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q8TCZ2-3.fasta",
+      "file": "Q8TCZ2-3.fasta",
+      "sha256": "cb2c62ca58f40095af5308b0252cc2bebac17ac3c7d117b84eb056eb3a9e8b62"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q8TCZ2-4.fasta",
+      "file": "Q8TCZ2-4.fasta",
+      "sha256": "ae26a126235f830ef519a7011de3ffce4d23cf5f05e1492906c844b85caa18de"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q8TCZ2-5.fasta",
+      "file": "Q8TCZ2-5.fasta",
+      "sha256": "bb5b4fc8c1316895afff1732d7f59561be1da658a16fdaebde0eb001482f3816"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q8TCZ2-6.fasta",
+      "file": "Q8TCZ2-6.fasta",
+      "sha256": "ee1d15381f58cc04b49cca55606e7cab474a19955ba478d1acf82474113f21eb"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P12830.json",
+      "file": "P12830.json",
+      "sha256": "24e95e026920140008de5dd29c9c45fe056b88761db47ca250db6c5bf030791f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P12830-2.fasta",
+      "file": "P12830-2.fasta",
+      "sha256": "ff9d928aef2f34843d05d3953139eb8a750d85e3d934742a1c47d585c7c08161"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P55287.json",
+      "file": "P55287.json",
+      "sha256": "6334d79938eb5736212507da16b172d706b924a621b923012a28e6b8f933ba5c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P55287-2.fasta",
+      "file": "P55287-2.fasta",
+      "sha256": "75eed3b259c272241206bbbb4b966413f0ea3a3f90a29a6c20c03639869d7a18"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P22223.json",
+      "file": "P22223.json",
+      "sha256": "b755630604597b572fa52835901372e91954b31cd3e84c5cb480aac6756c5a26"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P22223-2.fasta",
+      "file": "P22223-2.fasta",
+      "sha256": "30ffb1b5cbcebf51f05b62ba2a3afef2fd763ad1773e28c52b1af685a5e914ef"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P33151.json",
+      "file": "P33151.json",
+      "sha256": "94f1459733c915c6f3bea0f20da28d4777db0ce4f8a859aeea2bd071f8550f17"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P33151-2.fasta",
+      "file": "P33151-2.fasta",
+      "sha256": "62cc6d1c39a9835db519610324e21f0f5679cacc9c94670e4dfcc5c5783a94b4"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P13688.json",
+      "file": "P13688.json",
+      "sha256": "6cdf65c9b9a36153519838ea2570772962ca7b77b1b66ac16b25fe5c3023de16"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P13688-2.fasta",
+      "file": "P13688-2.fasta",
+      "sha256": "c979ea30aaad62aad2e67dadc9b9278eaa369c13e25185a9dd1ae5d70f67e756"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P13688-3.fasta",
+      "file": "P13688-3.fasta",
+      "sha256": "da937d0bab4277e6ddc78bc5482e23de76673e585a4a4d8f6028192d0c1bbfee"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P13688-4.fasta",
+      "file": "P13688-4.fasta",
+      "sha256": "74822397069ca569138db4b3dc9bddef50c4d29939a685b37ca4fbf627e01c92"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P13688-5.fasta",
+      "file": "P13688-5.fasta",
+      "sha256": "ee816cd6afb657aafc264372a752a5aeb2e82262bf7fa00bd68a79a0a7e35018"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P13688-6.fasta",
+      "file": "P13688-6.fasta",
+      "sha256": "a5cdd70a0c6cb6a81bf0c995596c70530d6648f9f70e9e0c7100e79bd10031d1"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P13688-7.fasta",
+      "file": "P13688-7.fasta",
+      "sha256": "516429b3c1a1ef8e219611cfc8b2d8ef6ebab35522db593873816bc7c0ca6977"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P13688-8.fasta",
+      "file": "P13688-8.fasta",
+      "sha256": "3d401bc584c9e3fcc44ad4ff9bcc339a5e4013748f2d3abc9b45712e60669102"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P13688-9.fasta",
+      "file": "P13688-9.fasta",
+      "sha256": "7f565a10443ac13fb5f8c234dcd7734124c1364a11fce409a3be680574961d09"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P13688-10.fasta",
+      "file": "P13688-10.fasta",
+      "sha256": "8f4ce5641b1e3494fd92f9675f600ccebf8d7eb13943907400fb60b4bac2a261"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P13688-11.fasta",
+      "file": "P13688-11.fasta",
+      "sha256": "89a052747ba51838d1ab0fb2765e4bbc8c6271bba2079c6e39e44845ae53cbea"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P40199.json",
+      "file": "P40199.json",
+      "sha256": "878f82fbd464060b0027b441ffb36eb32851f098ce4f6ce14324747833c2b0b1"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P11230.json",
+      "file": "P11230.json",
+      "sha256": "2eb0ed0731946e29003c196aebcbc2cbc60203996d1485fb50352d3ad387a545"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P11230-2.fasta",
+      "file": "P11230-2.fasta",
+      "sha256": "d21a426a295a18c4d9b0f5a2293a1dfdf7a4d47621facd6e42209e2e9f507276"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O75508.json",
+      "file": "O75508.json",
+      "sha256": "32d132bf604f4ca45dcb7f3e75d3f94e1f7facb6666a2cb31f02587fe9bf5ba2"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O15551.json",
+      "file": "O15551.json",
+      "sha256": "c616a53e6b635352f1fe80e7577141bcc0af6ad1df831d09fd24cfa36148c415"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q92478.json",
+      "file": "Q92478.json",
+      "sha256": "3beefce2fa500cbe15c08f9b64c4803518120e441b36fc5ce85c756100ca2a1c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9UHP7.json",
+      "file": "Q9UHP7.json",
+      "sha256": "a17d488f40a21ca59d7ea2b4f0f0e392deea1390a4a4ed595a5f4b015047801e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9UHP7-2.fasta",
+      "file": "Q9UHP7-2.fasta",
+      "sha256": "93a5f19804853da9ec5b97137b64791c43646ec6601c2d8153bc7d1ee9d4fa3c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9UHP7-3.fasta",
+      "file": "Q9UHP7-3.fasta",
+      "sha256": "3dc6f38b3b688396c3071b43221dee34fe04d66a952c2e742b93048335417a71"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9UHP7-5.fasta",
+      "file": "Q9UHP7-5.fasta",
+      "sha256": "c55ebfbc7f84c4598faf4e791e30cd4083265f7c376b09608feb80476a8ebbbc"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9UHP7-6.fasta",
+      "file": "Q9UHP7-6.fasta",
+      "sha256": "89ba76399de77895ac137ccafa6305f5e4badcd8e9b117917631e8ce80f9a71a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9UHP7-7.fasta",
+      "file": "Q9UHP7-7.fasta",
+      "sha256": "81e93cfba9f4103e37e9aed1a93c227dffa1b2bd9405ee5ecb8f1e190763781c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O94985.json",
+      "file": "O94985.json",
+      "sha256": "40b707d1c7951ba0936e51eeb72a744b7f21a2ad3b76929a4df9a29eb01188f9"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O94985-2.fasta",
+      "file": "O94985-2.fasta",
+      "sha256": "74044324ca75466e4d54ada4e2edbd71352d2df797c73a3e97fac73f5e12ef58"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9H4D0.json",
+      "file": "Q9H4D0.json",
+      "sha256": "ceca5a65b476dc5fbd853bcc55c42b9fbed853ad90590c56cea2562026698c0f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9BQT9.json",
+      "file": "Q9BQT9.json",
+      "sha256": "f68d8c84c2aec25bacbeff00931805d9086f46711b60ae8fb990106c7ea2d840"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9BQT9-2.fasta",
+      "file": "Q9BQT9-2.fasta",
+      "sha256": "95175e881058a9f8d6d87db2909273d82959b58e50c0764242095a03e8e4603f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9BQT9-3.fasta",
+      "file": "Q9BQT9-3.fasta",
+      "sha256": "24dfce5bd9b19aee496658a9f35205ca745fe8495018cea8f44e59208ecbf0df"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q99788.json",
+      "file": "Q99788.json",
+      "sha256": "2ce7ff8ef8aa55a32ed059d2a7419711b80ccd2d6ba35609f1c6747dd3dd0019"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q99788-2.fasta",
+      "file": "Q99788-2.fasta",
+      "sha256": "3f849bdcb49608471e0dafc4c3c881a293a6fd387c845fcd618676f37cd3617b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P02461.json",
+      "file": "P02461.json",
+      "sha256": "f736579f95837b02f46ec7e4413fe2870775f28581bbf21f3bf7cc2be54a032d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P02461-2.fasta",
+      "file": "P02461-2.fasta",
+      "sha256": "95013763ef9793f9250520ba29d0e8cbe68d8d0245ed923368ae038482697be9"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P02462.json",
+      "file": "P02462.json",
+      "sha256": "ba8e2f9e49f802d920e66818d7d1cb342e673225de056aecd8d2145c6ebcd17c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P02462-2.fasta",
+      "file": "P02462-2.fasta",
+      "sha256": "1b7a4b21cdaf74fda144d7411daca84b132ae0e9148e7223e7aa8e9c2d65abb6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P08572.json",
+      "file": "P08572.json",
+      "sha256": "691df764cd29c2a13efb10ea1413fcbc391efff9537599a7a8983f0338ddfd2a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P29400.json",
+      "file": "P29400.json",
+      "sha256": "bd0df26132c873fcee77403f2fbff5997130cbdb07091e13dd13c6324162bd87"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P29400-2.fasta",
+      "file": "P29400-2.fasta",
+      "sha256": "cfa441be88c7276feb8d3b51f09a38e141b7bdadf70cce1c4c0d6c3ef622d62c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P09603.json",
+      "file": "P09603.json",
+      "sha256": "d62e5084e109e620ebea5ca2d6bf03caf9edd4f816d3957f7948254b265c1bb3"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P09603-2.fasta",
+      "file": "P09603-2.fasta",
+      "sha256": "2fddae5e8e44022bfbb7c79cb66ae5994b4d539eb39070d45fabaf355fcdfc1f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P09603-3.fasta",
+      "file": "P09603-3.fasta",
+      "sha256": "fa10a6ed3e92b414a191c6f354dbc908935bc8f0a279441732e56320719e7736"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P07333.json",
+      "file": "P07333.json",
+      "sha256": "45dcd8e13513ce4b4d8a89c23e606f07168614a046c5a4eea933cb678e24d7f7"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P07333-2.fasta",
+      "file": "P07333-2.fasta",
+      "sha256": "f8fc6aa69a6380a6be70f360ff979d36e8ea6504a7189c2ca8536e44889b3da3"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q6UVK1.json",
+      "file": "Q6UVK1.json",
+      "sha256": "49cc852c0091840e3f3ba4a684559db405b6d9b66da61bc6ea05cc4afb840c8c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16410.json",
+      "file": "P16410.json",
+      "sha256": "a6a4d0ebe44332f4bd8af6443bbd2989d49cf0ee1b196dff7bd3a03387cca44f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16410-2.fasta",
+      "file": "P16410-2.fasta",
+      "sha256": "3fa4036235753208f2e1deed1ff7ec1eeceec7a3cd54246e0af578805d357945"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16410-3.fasta",
+      "file": "P16410-3.fasta",
+      "sha256": "3d0b685e0d25e36f7da9021ac011004c5a916f0f5eab66453361bfd487e60aa4"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16410-4.fasta",
+      "file": "P16410-4.fasta",
+      "sha256": "28e5b5e942fb95a2bc42c40f5ef840d499f090fc15e3fe22d3dee696b31451af"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16410-5.fasta",
+      "file": "P16410-5.fasta",
+      "sha256": "6ce2863c826daf457c79385c6a1273b42034ae69aa4d7a0b5c692a59063eb95f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P78423.json",
+      "file": "P78423.json",
+      "sha256": "55900baac4d08701ee9d24623d9be23a7c05f3c47d7a80b34f9d78101b7321db"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P49238.json",
+      "file": "P49238.json",
+      "sha256": "fe63fe001b165d695801bd2041764aa37f04b16525048bd8842fa08810ea9680"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P49238-2.fasta",
+      "file": "P49238-2.fasta",
+      "sha256": "868fb86c9876cc58b5a661a305bb49eb49ef55ed790089fba66020e002e52ed2"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P49238-3.fasta",
+      "file": "P49238-3.fasta",
+      "sha256": "033e7d98ebadbd6ba9ef301461b1e643437af258fcf694b3a1dbd3892468e06e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P49238-4.fasta",
+      "file": "P49238-4.fasta",
+      "sha256": "e9934cfd89ae8778e14d245bd1e5cf3adb0ca9fa05dd246e7d900cee8dd7a72a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P02778.json",
+      "file": "P02778.json",
+      "sha256": "ca6a6bbdf85e3c5fbab7fcca5a2d396c80a53466b9eb3e4a273258fa438216fa"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O14625.json",
+      "file": "O14625.json",
+      "sha256": "393256196a7cec9c595d7c8ee7e909279d3739aeb153bddbbb9395333fb401f5"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P48061.json",
+      "file": "P48061.json",
+      "sha256": "5c909dbe79edd8b7e292bbf05c503041f18a22a19a35b4ca1a142bf289aff4ec"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P48061-2.fasta",
+      "file": "P48061-2.fasta",
+      "sha256": "81ec8d820a62ed822cd573d3fc042074520a4a2a46374134f7bfa1ef9c9368b3"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P48061-3.fasta",
+      "file": "P48061-3.fasta",
+      "sha256": "c0583d404371614317649fd7b774b86dabd18a8320509468230951f94a005b8c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P48061-4.fasta",
+      "file": "P48061-4.fasta",
+      "sha256": "6f2db3c513fe4231923aec8969d622582460f53db743ed4dc0f80e7ce3a33684"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P48061-5.fasta",
+      "file": "P48061-5.fasta",
+      "sha256": "9cfe0cc79d4d913d087df935437722a2635e59f28f4e2279f493f8754a825a2c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P48061-6.fasta",
+      "file": "P48061-6.fasta",
+      "sha256": "33c2035e6af8d08ba260daca88d23b97ed27234e1838925cc0f066d3d63ebd57"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P48061-7.fasta",
+      "file": "P48061-7.fasta",
+      "sha256": "0808c354d7ad645a37149c9c42a3874c0b06a3317bfce0a8fdaf794155d642f5"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O43927.json",
+      "file": "O43927.json",
+      "sha256": "4f3767c49033b8285ea93c5a352aa282b22dbfa94254ac430a3acf8a7861dc3c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9H2A7.json",
+      "file": "Q9H2A7.json",
+      "sha256": "d2cfcfea29efd85431fea116bb217222323ae73bde1833c9df64e7dd501db03b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P10145.json",
+      "file": "P10145.json",
+      "sha256": "8ded5cf858858dc8bd718170da219eadc825a67e0d04b4f6f2558bcb1d04625b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q07325.json",
+      "file": "Q07325.json",
+      "sha256": "47f15a64449e5a331b3b397057fcea95c984b5292bfcf4ee2a852b7ee2910aee"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P49682.json",
+      "file": "P49682.json",
+      "sha256": "3e5fc389741d951c5c237c2dd194946645cb085a8221ffd833791fd2d74b4afa"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P49682-2.fasta",
+      "file": "P49682-2.fasta",
+      "sha256": "5cb37da92a028de48c2bf889ec1015f33ff137d5f449211bc0ddc13d9b0adc79"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P49682-3.fasta",
+      "file": "P49682-3.fasta",
+      "sha256": "04f3f69a7781502c557b0611ed0dcc9aa9c2b41e14fc09246068d4d709f9498c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P61073.json",
+      "file": "P61073.json",
+      "sha256": "5c42bacba41dbd44bb6fb124b4a7a75890ad6e3f82ac9ebd62b6837e2fd2fc0d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P61073-2.fasta",
+      "file": "P61073-2.fasta",
+      "sha256": "d9d27159f0561d9ac65d98dd18a353c8bdff39884e225722b5ed2e87cd43224f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O00574.json",
+      "file": "O00574.json",
+      "sha256": "4eb9f9728d4809158b8ad8587dedddf95383ec39681a261763af71623d99e1e5"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q14118.json",
+      "file": "Q14118.json",
+      "sha256": "2ff97a85900bdfb2c18d40b390c6f0d9b71e804e1940489bdbfcc188d91e5390"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O00548.json",
+      "file": "O00548.json",
+      "sha256": "ba46b31ec28f8c6536ee552f0e3380b97c267f276e4297b23da8f0c6b6bdc391"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O00548-2.fasta",
+      "file": "O00548-2.fasta",
+      "sha256": "ffe0fe8bdb5c833cf44d117b1b71770c9c0043318c6a2b12ae0ce864782eb63c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NYJ7.json",
+      "file": "Q9NYJ7.json",
+      "sha256": "8a60d862ab8037d67f3d80cf3a8c8c3ea0dfde73b8ced8fe015b385391f11b42"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NYJ7-2.fasta",
+      "file": "Q9NYJ7-2.fasta",
+      "sha256": "9cff52b8bf1e8e75029d7197d644e2790499afe4f7c0e64bb16a1e74ffdb8305"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NR61.json",
+      "file": "Q9NR61.json",
+      "sha256": "e0e72b445550c3af5609f11042cdd78260fe79c515e96172e946ca378a969499"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q02487.json",
+      "file": "Q02487.json",
+      "sha256": "b8755af9b1c51f86aa774ed50b2687c5181066f588ae28899288eb7384945f14"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q02487-2.fasta",
+      "file": "Q02487-2.fasta",
+      "sha256": "0ad3cc470f579778c04cafe65632ca763ad7f3850fb4a94ae5478412fb626996"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q14126.json",
+      "file": "Q14126.json",
+      "sha256": "43b86470dbc260f2716a37b54c33ae0ad7a1bcfcd18a67b9bd9f314f30c54ad2"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P05305.json",
+      "file": "P05305.json",
+      "sha256": "37fd4fd8bec18fb499a453a8c9ebe26671dc73a486dc44760d89b92e53cb76aa"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P20800.json",
+      "file": "P20800.json",
+      "sha256": "accd28ed8115b37a723b30145b14c01eb269de776c4dc5df975e8bf8443bf749"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P25101.json",
+      "file": "P25101.json",
+      "sha256": "b4c70fe982eeb25f27ad9b4cc12af991b2c038eec75da6cdab03bc35e649757a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P25101-2.fasta",
+      "file": "P25101-2.fasta",
+      "sha256": "aac2893f7d47ca7b4d5d359262041c2b7877b6a55e4f005ef1acf2a53b54a4fc"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P25101-3.fasta",
+      "file": "P25101-3.fasta",
+      "sha256": "e250d13798b45e7d871b5e176ce938814ed3e4989e2a0a91b926abdc225bd292"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P25101-4.fasta",
+      "file": "P25101-4.fasta",
+      "sha256": "922617c3ff2e23343bd7abe10b63b765a67cea2dc92b5ac05b34fbc9c0302bc5"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P25101-5.fasta",
+      "file": "P25101-5.fasta",
+      "sha256": "8781ebf62c9b094fb7546ca411a8baf86f3579dbb40950057dc9a4b012bc0de8"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P24530.json",
+      "file": "P24530.json",
+      "sha256": "7756a125a2322b0811c9dcaf85d4422fa23b29c2e9bd0048796291085ddd78d6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P24530-2.fasta",
+      "file": "P24530-2.fasta",
+      "sha256": "4ffc18549d90fc6b1886ddbf0c8a216a573684df2b4cccbbd8c7cf0e52c4cd19"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P24530-3.fasta",
+      "file": "P24530-3.fasta",
+      "sha256": "13b99ddc50738dce16767f8003c2fb0cae7f825fc8f69ede25370a8e67cd9866"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P20827.json",
+      "file": "P20827.json",
+      "sha256": "730f69fc2c81083f1ed0aeaacfba49e5884272108a07851cb4fa58165cf3289e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P20827-2.fasta",
+      "file": "P20827-2.fasta",
+      "sha256": "beaaff858cfb8aaabd1d781edc34081d20e5979420f81f06b766d4c209ba9e99"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P52797.json",
+      "file": "P52797.json",
+      "sha256": "ef3a66599e01f66499da9ee7467669de5813c641b945525982e28c7645291d4f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P52797-2.fasta",
+      "file": "P52797-2.fasta",
+      "sha256": "b79b6b5cfed44e6e29fb4257cf9035915e2669204e8b0144261030b5f22f427d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P52798.json",
+      "file": "P52798.json",
+      "sha256": "19244650d9e2b7fe3efd46d507206074efa24c75ef8662d698c15f4d83cef990"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P52798-2.fasta",
+      "file": "P52798-2.fasta",
+      "sha256": "9ecd1dddd00213180ba8d8f0192a520bee51aef90454c7e4053ad43d59d04865"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P52798-3.fasta",
+      "file": "P52798-3.fasta",
+      "sha256": "f07a4e105d1a32570d03d559d7fc68062a668dcf5f6bd8fc055f43a5292ef82e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P52803.json",
+      "file": "P52803.json",
+      "sha256": "bffbdb84ca4e72c66f734ae90ee1e7e8729b5ee662b4b776c80679c64f8ec9f9"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P98172.json",
+      "file": "P98172.json",
+      "sha256": "24729112501f48d57e789d260096acf5fba853558776cf9423ffd794ccca8231"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P52799.json",
+      "file": "P52799.json",
+      "sha256": "34878e623fef3b3fab26bb7a7f8941cb8c8931a9e0696d068aafcf2688e327d4"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q15768.json",
+      "file": "Q15768.json",
+      "sha256": "e78ecedf94341c18b33642751677593dee7f0c8c74089313f8ddab945cca6c35"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P00533.json",
+      "file": "P00533.json",
+      "sha256": "c7d320b0eed723b77b2fe2e023a5ee4bf0265f8c9deeb03a249703ffbea443dc"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P00533-2.fasta",
+      "file": "P00533-2.fasta",
+      "sha256": "10a39d01c59a47b481879d16da847d940484310fe509049e50b8050920113f8b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P00533-3.fasta",
+      "file": "P00533-3.fasta",
+      "sha256": "dfa9bf3908ad3d2813591b6e06ccdd255b3cd72f56b49bd55dda236734cd9fe6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P00533-4.fasta",
+      "file": "P00533-4.fasta",
+      "sha256": "96cd62cf41621d589e4324f3ca87396b219c2026ba999d13833c611e495f9475"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P49961.json",
+      "file": "P49961.json",
+      "sha256": "a1f5033e16ab7783dc9f0fa542c0a6ed87bef9062e0c34eabaf37b2fb6ff2c0a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P49961-2.fasta",
+      "file": "P49961-2.fasta",
+      "sha256": "d325fdb842e97ae91d061de93dbbba1337c85488fd3cf6198063619ca3fc0221"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P49961-3.fasta",
+      "file": "P49961-3.fasta",
+      "sha256": "5f31935d7c2875b75e78ca6abd31b5efab39c65cedb6e511deff8795830dd3ea"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P49961-4.fasta",
+      "file": "P49961-4.fasta",
+      "sha256": "ab87a75f1faac21854fb5dca5f702f80248bd1a3ac643ba3d967029509da02cb"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P49961-5.fasta",
+      "file": "P49961-5.fasta",
+      "sha256": "6b9c7af1fbe8318e7eecd486df503bfbd3a25c745815f6242db70ff994e599dd"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P49961-6.fasta",
+      "file": "P49961-6.fasta",
+      "sha256": "ebfe0e2285e605743c3baecbfd3990c5a3dd61262c9ac1cec7b4124dd8b17d7b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21709.json",
+      "file": "P21709.json",
+      "sha256": "9cd1d79cdfd87a672a1632bd13bb850204de4809f60395f409bcb59368762ea8"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21709-2.fasta",
+      "file": "P21709-2.fasta",
+      "sha256": "ec0a253063f624f8b17c25b8060de9a8247f50865e3f467a386922f176bf9853"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21709-3.fasta",
+      "file": "P21709-3.fasta",
+      "sha256": "fcc6ce8a4b6db4bfb0b20d00090f0a6f97c0560174e26673d21e7955a50b30b5"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P29317.json",
+      "file": "P29317.json",
+      "sha256": "ccd2c68f50c44717164e9dbd92a7a1698e1cdc97fce498ef58e8243e3099ddf8"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P29317-2.fasta",
+      "file": "P29317-2.fasta",
+      "sha256": "a66a6fc08b454a9d02766e43554296fcfc58005723844e47a499ea0e30fbcc85"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P29323.json",
+      "file": "P29323.json",
+      "sha256": "19b962b9d2e58dc322b6089410511be02108531c8541b12d817019b7a34afea1"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P29323-2.fasta",
+      "file": "P29323-2.fasta",
+      "sha256": "e8b1b6daafdcfd96863022248b68b42b34f4ed796e5072e689f3bad6ba83ed53"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P29323-3.fasta",
+      "file": "P29323-3.fasta",
+      "sha256": "7929d6f0e28dd14fdf0e357bad36b17846a1840ff22089c6c860dd64ab5c6924"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P54753.json",
+      "file": "P54753.json",
+      "sha256": "8740ee33ca679ab08388f4aeac0937cb0583b17edb8b6deff332479b21c2fc2f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P54760.json",
+      "file": "P54760.json",
+      "sha256": "4fef5bcf82442f9e031ba5baf7a281a924c3b5f2193d5d1a856398338e3b317d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P54760-2.fasta",
+      "file": "P54760-2.fasta",
+      "sha256": "687c293be78932fa971fa40463336444f2158e251a933e9cbdd3dd02a3542590"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P54760-3.fasta",
+      "file": "P54760-3.fasta",
+      "sha256": "520fb16ca0407564941dcfa8d92625806031a18b5fd25368946207fd4b4cf071"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P54760-4.fasta",
+      "file": "P54760-4.fasta",
+      "sha256": "d831e309bf0a66759d64b22ad834427637f959b7c53c0a27b29d24c5090dd391"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P04626.json",
+      "file": "P04626.json",
+      "sha256": "f89f8eb0558dc1b6e6292f61d229e38bc3e2c77cf0e4d3a3b5d8862f3d02927c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P04626-2.fasta",
+      "file": "P04626-2.fasta",
+      "sha256": "b5080fa7f274e72df125c0911810b8fcc96f1516115a4ac2d71648c833f9577d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P04626-3.fasta",
+      "file": "P04626-3.fasta",
+      "sha256": "b6cabf0126500e049766910b8579d590c7a1fb127e22557286ac3db79e413719"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P04626-4.fasta",
+      "file": "P04626-4.fasta",
+      "sha256": "0921c0b2525d9156b95c9edebe879e84339570354aca23c7e4a2068961bfb273"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P04626-5.fasta",
+      "file": "P04626-5.fasta",
+      "sha256": "052c449d31eafa54e96e4d374a38482f1e00acb00055c9a88d4844628dc25dce"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P04626-6.fasta",
+      "file": "P04626-6.fasta",
+      "sha256": "363176cd9f8bfddb6d6d849ae02c1377238b5d982cc8e0a237600b1955ce42e1"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q15303.json",
+      "file": "Q15303.json",
+      "sha256": "767d5d1db9ebbdf77b0a61e7cbc28d10c802b78b56c050af43933abaedc1ebca"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q15303-2.fasta",
+      "file": "Q15303-2.fasta",
+      "sha256": "a4013f1f0a147ea328198ffa1aaaf23a8cc88ede653951d933673c13323153b1"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q15303-3.fasta",
+      "file": "Q15303-3.fasta",
+      "sha256": "d52f324d6ef3dda70a20b5a01beb7c33e388b2fcbc5434658e95c7c11331ded0"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q15303-4.fasta",
+      "file": "Q15303-4.fasta",
+      "sha256": "05b009eaf643ccf743b18c7fe60604f894fd67f12f942f5c65b419c0ad229966"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q96AP7.json",
+      "file": "Q96AP7.json",
+      "sha256": "7dd8b52d9c9789fe159247b0a439d1211e5dc4cde6c41274324d6c9048ae3ce6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q96AP7-2.fasta",
+      "file": "Q96AP7-2.fasta",
+      "sha256": "caf74cd7207b1e9e74c17a5bd9bdd328f0f0990f345b43b6ff118aaa4626a902"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9Y624.json",
+      "file": "Q9Y624.json",
+      "sha256": "0d1b476bd7e3f954c3afe291b50a482b4cb59428c21a6267db4f13ca1282f247"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9Y624-2.fasta",
+      "file": "Q9Y624-2.fasta",
+      "sha256": "c995f8b6700015fd0711363581726c8e2a077c90519111912e8a76299c5ba871"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P25116.json",
+      "file": "P25116.json",
+      "sha256": "149eaa03939111cfa8c084049260c6849a8f8c836979ccacfbb9bf92c26ea341"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P55085.json",
+      "file": "P55085.json",
+      "sha256": "c6cb0fa95157069f6dac9ad78b2f5389f8ae9f78b9c9c49678d6a808441f64fd"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O00254.json",
+      "file": "O00254.json",
+      "sha256": "43d4d2b2d15d42cf8959ab85c79bb3a0bd80d6cb8967e50cadc274a505102ac0"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O00254-2.fasta",
+      "file": "O00254-2.fasta",
+      "sha256": "c2d58cc5e29b7a14e86ae8d9f17e940afed648287e78cda161af6c33b25c3a3d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21781.json",
+      "file": "P21781.json",
+      "sha256": "6bc3b77ef6d7d827e25e88de2028efabf576938d3c4681cba18a2d7d332902a3"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21781-2.fasta",
+      "file": "P21781-2.fasta",
+      "sha256": "539fbbbbef05ec5d8ef98717e0aade67a568ee9c16e65bbb94a5227e96020c09"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P11362.json",
+      "file": "P11362.json",
+      "sha256": "ffb8d83eac6023a9239208e883d4110a443f6c8822338121604abf3a50379d54"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P11362-8.fasta",
+      "file": "P11362-8.fasta",
+      "sha256": "66f6393c9a537bd6cfdbf9c2af57de7148d600fbdb6ac8b1a87e18a9bade97d4"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P11362-17.fasta",
+      "file": "P11362-17.fasta",
+      "sha256": "e8d4c74bffcb62f7c1b6d3b87f06b3ec77d8c186f0294ec6c29644eb4b8578bb"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P11362-2.fasta",
+      "file": "P11362-2.fasta",
+      "sha256": "33d3e79a5f7d65cd820d8cabb072552292fb47814269869cd05edba544543366"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P11362-9.fasta",
+      "file": "P11362-9.fasta",
+      "sha256": "32902c824fc3ab4c062e203c71b596e6b24f71d579a9723499582fd5ef83815e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P11362-3.fasta",
+      "file": "P11362-3.fasta",
+      "sha256": "db0929239bd903a60266cf840e4b534f881bcdeab0665772b9f3cf871dbe66e1"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P11362-10.fasta",
+      "file": "P11362-10.fasta",
+      "sha256": "5267213dfdb01c61066af77a342cb72d0d88dec52b970c670927e603fdad12c0"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P11362-4.fasta",
+      "file": "P11362-4.fasta",
+      "sha256": "0c5419fffad78777b40bb45e29cc023b34f0a01e8882d9d3d206ccedca93ae9a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P11362-11.fasta",
+      "file": "P11362-11.fasta",
+      "sha256": "75c3ec41c44baf109a6a6b8558ae909850f1a7c566d18a6ea5fbefce4458f0f0"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P11362-5.fasta",
+      "file": "P11362-5.fasta",
+      "sha256": "ca4f5e3278c9f3f9cfd5c863465de888f919cdce873949fd16d8e130f77e3470"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P11362-12.fasta",
+      "file": "P11362-12.fasta",
+      "sha256": "262b1bbf67554251e85b035d411694420234114ac4df040b726f1087010bd9f8"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P11362-6.fasta",
+      "file": "P11362-6.fasta",
+      "sha256": "7f775b776b91076315799346013ad47edde2bdfe889afd66e6958742f585a2fb"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P11362-13.fasta",
+      "file": "P11362-13.fasta",
+      "sha256": "4f4ae0a94f0c441093f4543bcd46f6e3fa9928a817665a17dc23728de75a07eb"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P11362-7.fasta",
+      "file": "P11362-7.fasta",
+      "sha256": "4528db8ea567da10c76477aab6e745d972fa510bcd87f320d84efa3f384f8128"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P11362-14.fasta",
+      "file": "P11362-14.fasta",
+      "sha256": "34d2fb246d7cd0ddedbc038643b00b022c6a88a5210db7a0606b182ed9e79a54"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P11362-15.fasta",
+      "file": "P11362-15.fasta",
+      "sha256": "6dcf393918cf478d8229d8e8b079c4be06f64a754c5a77a5428527c246025577"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P11362-16.fasta",
+      "file": "P11362-16.fasta",
+      "sha256": "6356d9dd39cfeea3f8a8e9e63659e63d19d8f9ca97a23a22c31154215930f603"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P11362-18.fasta",
+      "file": "P11362-18.fasta",
+      "sha256": "523751eec18453b8b2477ae6b8914ac11c885bff3307eef5eefca3a6fb228e5d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P11362-19.fasta",
+      "file": "P11362-19.fasta",
+      "sha256": "240e838779bb4e89ae785942b582f38f54b3eaf22b16616fea2c8f63240ace41"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P11362-20.fasta",
+      "file": "P11362-20.fasta",
+      "sha256": "db79206e55ad2b0b4552d9fe7ac552d30a6d737234343929f8f6f01e22b0ed5c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P11362-21.fasta",
+      "file": "P11362-21.fasta",
+      "sha256": "66b9f6e21885c868405699b31741cb284f0ed44aea4052bf0a5bc24d1f938886"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21802.json",
+      "file": "P21802.json",
+      "sha256": "d3e5429916325f208b6ab4b6d99bc05c0eab54a9a442eda774be4db1f8224ad2"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21802-2.fasta",
+      "file": "P21802-2.fasta",
+      "sha256": "d64fa48ef99371f499b4d98adf6a35ac0dd9c26880ebdc861d5f050d724dc7fd"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21802-3.fasta",
+      "file": "P21802-3.fasta",
+      "sha256": "9c94474d3c7cce0827c33b68a9209f30b52fd2ceb93fe4eaebaa117688a595d3"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21802-4.fasta",
+      "file": "P21802-4.fasta",
+      "sha256": "f028ca3bb40e2848dc52c6f01d36e9492f25adde0d75e529a3f48223ec73630d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21802-5.fasta",
+      "file": "P21802-5.fasta",
+      "sha256": "f67a751b9401a71cf70e937c9ffacc60999d0580130d5e282e3619a04d6c7993"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21802-6.fasta",
+      "file": "P21802-6.fasta",
+      "sha256": "5486a7933436d89869cd530248dfe5737585d5768186c87b17d0e616c117748f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21802-8.fasta",
+      "file": "P21802-8.fasta",
+      "sha256": "35cfac5e02c178f9d45e16b7002c1acc7547a391f461020dd1ec49d1725ae7e6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21802-14.fasta",
+      "file": "P21802-14.fasta",
+      "sha256": "ed2bc3de3b803e4f7bddbac0c1e591d58d8faf19566425ba039f6fe9491af91d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21802-15.fasta",
+      "file": "P21802-15.fasta",
+      "sha256": "23fff61c0bf81122892f202e16611cb470edbee7fd1e2474cbfca03ed8602707"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21802-16.fasta",
+      "file": "P21802-16.fasta",
+      "sha256": "1d3431db8e9f1c6de3c411c8a2d5ea122e3cf1f71c7d6afeff9a0f68f679707b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21802-17.fasta",
+      "file": "P21802-17.fasta",
+      "sha256": "9afb0bea3b1844a4fe0a96bcdb85c0c06fe25b805005aac4553530091ab50238"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21802-18.fasta",
+      "file": "P21802-18.fasta",
+      "sha256": "5fb73128d4c3d1c343e5c248e757c66b820039bb2c1842ed37e60475e4def816"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21802-19.fasta",
+      "file": "P21802-19.fasta",
+      "sha256": "b22aeb8d2cafdac4d106eabbbde37c062cb2b3fae5ec74cc11c236ad8bc191e1"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21802-20.fasta",
+      "file": "P21802-20.fasta",
+      "sha256": "6e2e47f609932ff7ece613cf6d9244d3a450f337b24d509866c0d490dfde274c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21802-21.fasta",
+      "file": "P21802-21.fasta",
+      "sha256": "5a0dabdf30d7639d3dd528c7869eb8a1e32d0766f9bf8ef5f4c243e286a031c1"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21802-22.fasta",
+      "file": "P21802-22.fasta",
+      "sha256": "cb3f0f93328ea6a909f813ebd69f355c8a9f0acdec6d7f7b808e3a97f6c85cf0"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21802-23.fasta",
+      "file": "P21802-23.fasta",
+      "sha256": "180b508f8e5fb0ca1e7d942847be5b120d93eb545afb10beb93e3933406aa6e2"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O43155.json",
+      "file": "O43155.json",
+      "sha256": "a9628fbe1c78278debe3cb64554e1b44723e3477534223d3aeffd5102a2dc8cf"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P17948.json",
+      "file": "P17948.json",
+      "sha256": "9fe75f56316751f9618125c329aeffedd41fe7cd307afa88588401994e2a9b03"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P17948-2.fasta",
+      "file": "P17948-2.fasta",
+      "sha256": "41f4f34e60608d1fa6935a43e059a0c281662b539ab3327533e944a54c9d042c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P17948-3.fasta",
+      "file": "P17948-3.fasta",
+      "sha256": "9c445e420d65411fe5821f3585960fad4038fc9d4962b4bbd51ce1bf80ed2afe"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P17948-4.fasta",
+      "file": "P17948-4.fasta",
+      "sha256": "f6eab300e17f29ce34ab5289e4ba30892c9a29be420f314344558b87c086208b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P17948-5.fasta",
+      "file": "P17948-5.fasta",
+      "sha256": "a6b9da4cddd70e69ef1af1fbae447b7375ed84b4e30ef1d0eda562a9fbfd8124"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P17948-6.fasta",
+      "file": "P17948-6.fasta",
+      "sha256": "2c80f400470a55fd4001abcce45fc84180f465ecdca9b6c485fec8f232fc0c11"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P17948-7.fasta",
+      "file": "P17948-7.fasta",
+      "sha256": "1d478904d991ac338a40b4acfee2b14e1888ac0081ccb7c79089249b4a124384"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P17948-8.fasta",
+      "file": "P17948-8.fasta",
+      "sha256": "e3e2472a7dd6b9cdad3afca80992862d1b5403b164c166474d0840bee8ae4a71"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P35916.json",
+      "file": "P35916.json",
+      "sha256": "0d4c225b73a0c77741a0d64748df2043374c47f09157dcd9ca94fabd041d611f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P35916-1.fasta",
+      "file": "P35916-1.fasta",
+      "sha256": "219cd781ba2f235f0201677d3b426636f6c9b799052e3ad91d4c38ed6c8129e9"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P35916-3.fasta",
+      "file": "P35916-3.fasta",
+      "sha256": "dc73e04439f8192d420da27e9bce45e8b3a9dbdd4c0f217b42751dad5a719d29"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21462.json",
+      "file": "P21462.json",
+      "sha256": "1e69586227e35ff4229d661604aaa503e84c8d2c841ce44c60473cbfcde4b95f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P25089.json",
+      "file": "P25089.json",
+      "sha256": "62bc906d3c1a73fce90d4afdc6ad85565deb669d7741cc094da04f952911ba3f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9UP38.json",
+      "file": "Q9UP38.json",
+      "sha256": "0334e3738fa28dabbdbcb6a17265233082d6bcc9feb580153e692a73ded87d87"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q14332.json",
+      "file": "Q14332.json",
+      "sha256": "349494093d7713721978207e9eedfd64824d853896600f455167922ce410fb21"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NPG1.json",
+      "file": "Q9NPG1.json",
+      "sha256": "0218521adfcc19eadcfd21d117672e116be60ee165327965ea926ee8c52a0f47"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9ULV1.json",
+      "file": "Q9ULV1.json",
+      "sha256": "b29d04223d2ed89fba73da15b2a65f98848343291837b19421237eb17e9d79ce"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q13467.json",
+      "file": "Q13467.json",
+      "sha256": "3e14384208d863fd3e8672c0415eb5bab1bcf130031645021e0643bd8fef5be2"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O60353.json",
+      "file": "O60353.json",
+      "sha256": "0072a93ccbd908cc63d439d537c929a027b6501b225a75c015b6ffeeb7205b40"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O60353-2.fasta",
+      "file": "O60353-2.fasta",
+      "sha256": "84ba69894cbef32221b2c816edeafe43368d14ae98d80e37282ae582587f1776"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O75084.json",
+      "file": "O75084.json",
+      "sha256": "4ad9d013216ac9dc4f93519a5884aff9103338cc38a34925bc88fc5afe028a19"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9H461.json",
+      "file": "Q9H461.json",
+      "sha256": "bc6c30eb656e57b847a8125aad2a328d3f9bc045c863f5cf7b1c67b7da2ef42e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q14393.json",
+      "file": "Q14393.json",
+      "sha256": "3973db36f77d0f49d7bd45e13e8edf162bc056c4b14a402fb118e404aa2c094c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q14393-1.fasta",
+      "file": "Q14393-1.fasta",
+      "sha256": "75d50c5938cb23d093e3ee985c5bb80ff8126a17fbdf7b2dc90c1701efcf3c4e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q14393-3.fasta",
+      "file": "Q14393-3.fasta",
+      "sha256": "99f8a14ba561f2fb4e061d042ba1c0af57c0ea7ba656ce626ce8a0f1fd3af996"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q14393-4.fasta",
+      "file": "Q14393-4.fasta",
+      "sha256": "96c79d622ab77e89897575f52ef9639b41c440865def1e9f2a9b834dec2860ef"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q14393-5.fasta",
+      "file": "Q14393-5.fasta",
+      "sha256": "62f3682e580489cf20ec17f018dea11eeeda29834f89a7cd16b0df39d3ce22cf"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O95390.json",
+      "file": "O95390.json",
+      "sha256": "9c648abc13d14b24dc1ece5cbee0bef47c75c47ae98a052cb9a1b38e570f23b7"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q99988.json",
+      "file": "Q99988.json",
+      "sha256": "3ffa020014d2440cd6498354ed5850f192723ce5f331f1e5789b3b1e8b84b894"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P56159.json",
+      "file": "P56159.json",
+      "sha256": "3dc4a8302b3730774bb44979af46c1b4877994dca34c9aaa750e8e7c8e11b5d8"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P56159-2.fasta",
+      "file": "P56159-2.fasta",
+      "sha256": "f0e6163df2d1e3e4ac9011179f1c9d7ea691c5aa07aada8750555259146b597e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P17302.json",
+      "file": "P17302.json",
+      "sha256": "6e4264a52374dd0345f1458110c42e99778b987d62652bf59adc44e8d3e09efb"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P36382.json",
+      "file": "P36382.json",
+      "sha256": "935b036e4dd7d80cd4e7a8c0610bfa1db246639f3135ec0e5c7f251d2d85e518"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P36383.json",
+      "file": "P36383.json",
+      "sha256": "bf29701e78cf49c564a0c2da279febdd054a39e033e4e805cab797406e5bd7f6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q92896.json",
+      "file": "Q92896.json",
+      "sha256": "b0dd484d1c445b85bb1da8bdbffa6ddc97f4d16fee9a86ee2f3dca831cc772af"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q92896-2.fasta",
+      "file": "Q92896-2.fasta",
+      "sha256": "d4b78b3a6d29b41ccc4b6dbf7d17fa49191599eb695c9f0e93fcb1b3f1fa997a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q92896-3.fasta",
+      "file": "Q92896-3.fasta",
+      "sha256": "077cd0231ed35fff0b9f402bc6af726d45e36f705faa44a8e2ad6931682e40b6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P28799.json",
+      "file": "P28799.json",
+      "sha256": "c8ede1d61cb9b17ed47d09b7a676f25358272b7c5a32326396c39a2d54812ea1"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P28799-2.fasta",
+      "file": "P28799-2.fasta",
+      "sha256": "1a560c9fd08edff24d5865192fd7c646347c6ee03db11fcfecca652cf89844cb"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P28799-3.fasta",
+      "file": "P28799-3.fasta",
+      "sha256": "457bfd55eaf8168c737b1f9f6fa8ccd5e425a4aab0b10c354babd1a295bdd853"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P12544.json",
+      "file": "P12544.json",
+      "sha256": "93c79a157e082c3e3a41d832a21033c451d5ad7620116c07a5df67ad6ccffb48"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P12544-2.fasta",
+      "file": "P12544-2.fasta",
+      "sha256": "e0f02ead32b9fcbcc2fbcaf1c46e96c06bc6ddab09ce31f1544cc9cd7a743769"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q8TDQ0.json",
+      "file": "Q8TDQ0.json",
+      "sha256": "91117515ef63848b75813e140c3170f75e3f3bc1d60fe5db9cfa8fffc09ac6f6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q8TDQ0-2.fasta",
+      "file": "Q8TDQ0-2.fasta",
+      "sha256": "a8ec677a9f858aa97fa1a039b2b81521d2eaf259832a56c35ad312b646f84a11"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q99075.json",
+      "file": "Q99075.json",
+      "sha256": "38c963bad4a1914214092a3133c388858015db5cc5a3e560b5984cfbbaee31de"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9UBK5.json",
+      "file": "Q9UBK5.json",
+      "sha256": "8d5086f22d1f1a1fbb20ff514ee9aa824e68facd9dff4eaf019e2d5dc01c500d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9UBK5-2.fasta",
+      "file": "Q9UBK5-2.fasta",
+      "sha256": "bca0c631249393cff5a592a5a0677678904fdbabefdba19aa49bdd1c0eb8c58e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P14210.json",
+      "file": "P14210.json",
+      "sha256": "317e26b32640a0b7c9691f011248499e6772e787e5ae5fe2971f63ef9eee76ba"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P14210-2.fasta",
+      "file": "P14210-2.fasta",
+      "sha256": "614736b21ea8336fe90533d376596f9f92e910ea5292102b1fba9ecbf4b09546"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P14210-3.fasta",
+      "file": "P14210-3.fasta",
+      "sha256": "f91f0447ea7248aa158f55d6e33f04330d2034220fa0aa4be53397989b8b4a35"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P14210-4.fasta",
+      "file": "P14210-4.fasta",
+      "sha256": "d5e391b957ddfebcf4199750575f5983384602481901ecd10f018ff8e78e2979"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P14210-5.fasta",
+      "file": "P14210-5.fasta",
+      "sha256": "7684c21849deae29879b00adbea8b22bfb6374601a754931e0eb122afa4ec4fa"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P14210-6.fasta",
+      "file": "P14210-6.fasta",
+      "sha256": "267f6615720fa9a55ada072e762d79ebb7eee55422a90bdee82859fa425217ff"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P04439.json",
+      "file": "P04439.json",
+      "sha256": "59e5d8bd260db40e784b99df7e967a6d821221ff12c6517c856f70cde3d49afd"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P04439-2.fasta",
+      "file": "P04439-2.fasta",
+      "sha256": "ab4fad2d37f91a1dfbf4ebe56d4e8ff29fe7748437d6750f481e0e619db1940c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P01889.json",
+      "file": "P01889.json",
+      "sha256": "d30aa4e2e8455938e8a14049b61e52cd20b9c4fd6ce4c0b5b14eec743c0c8a08"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P10321.json",
+      "file": "P10321.json",
+      "sha256": "29e2c805066f8e6c8ae6f4deaa00e9711710fbe6b40523a3e25e0207d67bba19"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P10321-2.fasta",
+      "file": "P10321-2.fasta",
+      "sha256": "88355e23a2f2ec391a7bbc7de3bdc38fd29bd20b41ee899ef956ee59eedb6928"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P28067.json",
+      "file": "P28067.json",
+      "sha256": "3d734ed607398d458d2508d699b470a46b1b1f07576d236799adae3cd181bc1b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P28068.json",
+      "file": "P28068.json",
+      "sha256": "aa739a18451aa2c7ad145b0a01ef3179a3818616b9798c4a136310ed409a696b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P06340.json",
+      "file": "P06340.json",
+      "sha256": "f440d538813d1b8f453c66442768eb05bf14224a0325b5df117b3385a54881da"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P13765.json",
+      "file": "P13765.json",
+      "sha256": "bd565584eea55ba48d5374864a65d0e55ed1219c2804149add5a3fae66cda25a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P20036.json",
+      "file": "P20036.json",
+      "sha256": "b1e2d4bf5a57bcfe2040506ad79827766896b45fce8ff14d9442d7671f30116e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P04440.json",
+      "file": "P04440.json",
+      "sha256": "506311d8bf92e27e5e28022a882b801250f7f101aa84c03420017fb37cef5757"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P01909.json",
+      "file": "P01909.json",
+      "sha256": "e079fe6b660ddf4d774afccc89792984d591d8c1cbaa444ef46beb73ebc81def"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P01906.json",
+      "file": "P01906.json",
+      "sha256": "af7cde150004c2b721e97abe75e9838e5bc9a43299785c2848129b8e468ddc18"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P01920.json",
+      "file": "P01920.json",
+      "sha256": "78022aabe90aa548b5c2567ebf043289e5416bdbc4a77f635e9c69b6f331f2fb"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P01903.json",
+      "file": "P01903.json",
+      "sha256": "e56f0007e432cdf5d6d116410db5c735eb3cce9a03afd390d2c627de5f917946"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P01911.json",
+      "file": "P01911.json",
+      "sha256": "32dc0af757601c865992ef33af6edbc44283238f6fb235df9adfe941484af37f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q30154.json",
+      "file": "Q30154.json",
+      "sha256": "ce8452d1baed749ff275ec5728a72d845c3d04cca1a231b8a881a91dbc988438"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P13747.json",
+      "file": "P13747.json",
+      "sha256": "4699ddd91b3ef9077633dab71b4e3def37d5fc20711d9d60ce01322c5bba2c47"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P30511.json",
+      "file": "P30511.json",
+      "sha256": "964140ebc9aa5df802e30863a52eba351800a5467f1655f9d8ac2d82c0e3b6e9"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P30511-2.fasta",
+      "file": "P30511-2.fasta",
+      "sha256": "901a1528412dc5c26db12c1977058a58a698aba37c38788bc07072fa3d7a6a3c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P30511-3.fasta",
+      "file": "P30511-3.fasta",
+      "sha256": "012dbbee4562fbaf32200969ca375ce9a0faf4cade0dd0b9daf07d745b223cb9"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P05362.json",
+      "file": "P05362.json",
+      "sha256": "caa4554e7d33d7938742b97cd5749808038728adc00152324ca9fbef686940a5"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P13598.json",
+      "file": "P13598.json",
+      "sha256": "4e671edb87dc13337cf6c5da893c75ab4d4ff961747ed1279cf3c422f64958c5"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9Y6W8.json",
+      "file": "Q9Y6W8.json",
+      "sha256": "67de22c7b2c909c1cd465bea19eb92b903fb0b0ba4ddaa244e6ec0a91e07c313"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9Y6W8-2.fasta",
+      "file": "Q9Y6W8-2.fasta",
+      "sha256": "b4ba0af2237b96e2bc475e363e8068294a79d7468e997fb9587bc38af22d1a4f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O75144.json",
+      "file": "O75144.json",
+      "sha256": "f9136c6611a5ff90465c9c2128d63a0436d78eb5a049390750714005c1de8de2"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O75144-2.fasta",
+      "file": "O75144-2.fasta",
+      "sha256": "276888ddd1665b1764972783c42f2b108256fffb9f4532d380b9b076a9cb678c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O75144-3.fasta",
+      "file": "O75144-3.fasta",
+      "sha256": "e08bb4db2bfa0774f2e6b4d00ef33dfbc6b757f0a0e72bbb280425c14b6047d3"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P05019.json",
+      "file": "P05019.json",
+      "sha256": "e40195bd7f0a9f048a96eb8e8fe9b070427b4612ef90b22351672accc7cb2e1e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P05019-2.fasta",
+      "file": "P05019-2.fasta",
+      "sha256": "82ade9e4dd8e85cf49a5aef3a41bd8f1363380a400c49ab4bedfdee5ef03948b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P05019-3.fasta",
+      "file": "P05019-3.fasta",
+      "sha256": "79762e23dad5de69a4ed5e03b87dfac94e58372009eeb1cf10be588c2fba8efa"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P05019-4.fasta",
+      "file": "P05019-4.fasta",
+      "sha256": "6702c19dd46bd93fee3a53a6484c801e3e07e1d042124a89e1b7845ef0a381dd"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P08069.json",
+      "file": "P08069.json",
+      "sha256": "4ddb0c59a1cfad2d2f92c31d9473ad48e2795f621899c9557a00e37dbe859ffa"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P17936.json",
+      "file": "P17936.json",
+      "sha256": "bd695742b6b0935b0fa6243954b907a4704f886c747dc790197ae70825920319"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P17936-2.fasta",
+      "file": "P17936-2.fasta",
+      "sha256": "c5b33cc34921fa3b84e5d44787820ec5634f17a57474bae87c716435dfe4f798"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P40933.json",
+      "file": "P40933.json",
+      "sha256": "97f2d89b598da5ceead0c7a228ad98576d4511ec36f5391e195c222f3d4e14e4"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P40933-2.fasta",
+      "file": "P40933-2.fasta",
+      "sha256": "5bc2d3b376547707a95734a5cee83986b1e95996695e2ed8ad4a6514ee0eaa48"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q13261.json",
+      "file": "Q13261.json",
+      "sha256": "9f3212fba9a9828322d93073650ec8711fcbaf3576a2a255c1b02801d2c7eea3"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q13261-3.fasta",
+      "file": "Q13261-3.fasta",
+      "sha256": "b32f87601cf1ef5dc474630a2be6b65e3a1049b64249a3f4cec30df0b904c6db"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q13261-4.fasta",
+      "file": "Q13261-4.fasta",
+      "sha256": "34523fdf665d8309a699e2b779de05f40f2d32ed20ee73f8780ede87d05e9237"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q13261-5.fasta",
+      "file": "Q13261-5.fasta",
+      "sha256": "12fde568d02ab121f90f9cac0b8f88237f3d6add7bb6072941c0b4b979442ba2"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q13261-6.fasta",
+      "file": "Q13261-6.fasta",
+      "sha256": "2c48d45b06b2046c08a8ed2184cc388bd2ffd831948ad2ba4692233fd8a29db1"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q13261-7.fasta",
+      "file": "Q13261-7.fasta",
+      "sha256": "e9c5f60fb7d9b8606b097dacd28cef1d7f40ec0d998b1f0499ec1b6509cd2cc4"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q13261-8.fasta",
+      "file": "Q13261-8.fasta",
+      "sha256": "c564be4a19c37f51b26cacef89cb9c5c32004faa5804c7428442ab3965391a41"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q13261-9.fasta",
+      "file": "Q13261-9.fasta",
+      "sha256": "cb545ed25f2ed97360663ac16737744a42af6c9908880aa638bdf52fa249c493"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q13261-10.fasta",
+      "file": "Q13261-10.fasta",
+      "sha256": "c9c7071414d5d4bbfb2e6500c1a4b3dfda3ff5ef8626c54f21d8f3dcb2de0a6a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q14005.json",
+      "file": "Q14005.json",
+      "sha256": "33a69cb693214c58feac1884876f32d83a7497ffabd1821752d3cc02dcfc7d95"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q14005-2.fasta",
+      "file": "Q14005-2.fasta",
+      "sha256": "a523923a1442a9204f03c2ba6c78c8353f8e72891ce024ad9354a2579f011e27"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q14005-3.fasta",
+      "file": "Q14005-3.fasta",
+      "sha256": "85318bc3f60c416a26ea60e7cf2575fd2bbf786022cee27b4346383530f0192d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q14005-4.fasta",
+      "file": "Q14005-4.fasta",
+      "sha256": "37eafbe6458887adbf1cb00ef5de6f4d4652cfd306083fb94cbf4b53a62c4f1e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P14784.json",
+      "file": "P14784.json",
+      "sha256": "5fee065d93f537f6766ad1f6272f3c69b26be9d44e871304e01258cc87e3635d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P31785.json",
+      "file": "P31785.json",
+      "sha256": "9c59826b109c14fd135155cfa730192400f99b2d09baa9e07b6f2a7d275c85ba"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P31785-2.fasta",
+      "file": "P31785-2.fasta",
+      "sha256": "3be5c5a9b423d23275b34a1877edb51917f440310a5998c7662470a0e1de0ca9"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q6ZMJ4.json",
+      "file": "Q6ZMJ4.json",
+      "sha256": "f1b541191ab3810dd278c35227c3c05b1e13b9beff5d584e778ac91957806fb4"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q6ZMJ4-2.fasta",
+      "file": "Q6ZMJ4-2.fasta",
+      "sha256": "ea4c102fe0cb0ec5169dc3b11dc7fbd3e8f51ae6f2612175081e0d9fbb1b2834"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P40189.json",
+      "file": "P40189.json",
+      "sha256": "acadd7634d2a6e3ad8e5232fdbd0296a9f1108054db678e88928777c0a366eac"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P40189-2.fasta",
+      "file": "P40189-2.fasta",
+      "sha256": "2d719afc700f4369a13aa1d75673a91fd8199c4d9db3cd2303d909e646102de5"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P40189-3.fasta",
+      "file": "P40189-3.fasta",
+      "sha256": "80e77ff4959971ec099136063c900cd268e1fa0e41b421f98c79ce44620bc96f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P05111.json",
+      "file": "P05111.json",
+      "sha256": "13cf2cb060f2af5a3b001fd61f50a229d8d60e54e676faf575253199d0e24ccf"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P08476.json",
+      "file": "P08476.json",
+      "sha256": "765d783c1308266c42a3934fe89699f2cfd531cff15221110678ba93d74b6cb6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P09529.json",
+      "file": "P09529.json",
+      "sha256": "8ee928dee2ead53f417a166a94e33e60f7fb7173532bca310b883646595db8ce"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P56199.json",
+      "file": "P56199.json",
+      "sha256": "b1c305c01db6cef5c5780145725f9096b225fb278ab1d748a97e1e5f58e5a8a0"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P17301.json",
+      "file": "P17301.json",
+      "sha256": "e1755457c0984ee7e93871c680673499a70bc8707a1ba5a48555cd8e9bf893ff"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P26006.json",
+      "file": "P26006.json",
+      "sha256": "11df6651ab6e024480df5ef4ca8686d77ee581db486d73071333445705429dbf"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P26006-1.fasta",
+      "file": "P26006-1.fasta",
+      "sha256": "b43cc86db394fea970d33196d62a6b02c9433c9344d6e58738c92695604b1a9f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P13612.json",
+      "file": "P13612.json",
+      "sha256": "56c49b3e72bdfb632fa61ff3a1e70484b07e5b21bf56783c2e8e0167bcce38b6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P13612-2.fasta",
+      "file": "P13612-2.fasta",
+      "sha256": "2e4eff811ac6234cec12946da5d509d935bdd96711b0442566b38e56aeb02f9d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P08648.json",
+      "file": "P08648.json",
+      "sha256": "af3dce707fec0ef035845bd74cb6e907885dbedd104191d02aa4f3f7b3a6ce43"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P23229.json",
+      "file": "P23229.json",
+      "sha256": "8cd77db33d8f1d5994595e43924bf10ec216ab500370519411a21a3851843981"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P23229-2.fasta",
+      "file": "P23229-2.fasta",
+      "sha256": "39ecd6cbc2ba6bc603fbb7c55aced8ee1b686bb5700629152a44425142d3af39"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P23229-3.fasta",
+      "file": "P23229-3.fasta",
+      "sha256": "10df70cd4ba2a3a5824b4d32d45834ec8f3457a44c0134fc107bd404ed3f2363"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P23229-4.fasta",
+      "file": "P23229-4.fasta",
+      "sha256": "290053815536aa37d5af2cc3f0b97c92ba9f80d3f2bd39194782e7e75d6f74c0"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P23229-5.fasta",
+      "file": "P23229-5.fasta",
+      "sha256": "a23a0f359a19b3b20864f340deda7bfc86d2be9d9427c18bf6796a3214c2f795"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P23229-6.fasta",
+      "file": "P23229-6.fasta",
+      "sha256": "67c2fec41294d144245f1737b93a443753fdf7be0b576e7a9dc3efaeadd77442"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P23229-7.fasta",
+      "file": "P23229-7.fasta",
+      "sha256": "18fc2a73dad1ca8e65881dc7d5743b0a70d02a4fffa650f1a6532dfc6d5c0a76"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P23229-9.fasta",
+      "file": "P23229-9.fasta",
+      "sha256": "11dc2a081ba25320bfac50a16b126db0f8920bf69d53a456c028197eac877321"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q13797.json",
+      "file": "Q13797.json",
+      "sha256": "163290294bc6e52b58ac447fefb9d246420327f09b29701430e84cc829aa2817"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P38570.json",
+      "file": "P38570.json",
+      "sha256": "e246d0232749bf506eb20e677c13f0b20b4bf21ff9fc8271e4224abea3c2f97b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P20701.json",
+      "file": "P20701.json",
+      "sha256": "cc1066994cacbbf58dca677f77c2737d8d7b0bba045a112c19e1ad952417d598"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P20701-2.fasta",
+      "file": "P20701-2.fasta",
+      "sha256": "2a9d530456cb47657ff39d10d319c509b73fc31287871814abdf2ac1bb71c411"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P20701-3.fasta",
+      "file": "P20701-3.fasta",
+      "sha256": "097824aa67947200f91358d6fb0f52f2c3064d85b7bee1b01ba1eb030907fc42"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P11215.json",
+      "file": "P11215.json",
+      "sha256": "4da4affa6e9f0bdf7791d0bf482d9cf1b7a30e9e5949748bb2e7126ef4b9175e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P11215-2.fasta",
+      "file": "P11215-2.fasta",
+      "sha256": "0c27fba40a06dd968eed5233348220fca5a11403baaf3959415a4c7ee8c55bfb"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P06756.json",
+      "file": "P06756.json",
+      "sha256": "d0b81f8194fd39f670a73b5280aa50f19077064bdc660cbf9fa921619d8f4afb"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P06756-2.fasta",
+      "file": "P06756-2.fasta",
+      "sha256": "05faed70b1ef9496823c0422a6118f6946d73231a0166e70d6f3928879e15145"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P06756-3.fasta",
+      "file": "P06756-3.fasta",
+      "sha256": "c830ea8d1c1f68311f29c13440f8893fb75a0a1ab3d1a04d9f3224384bb1f698"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P20702.json",
+      "file": "P20702.json",
+      "sha256": "25a5af6e611d9c56398b8dbf8933c11ae1705dde64d3b3a8115e72decd97ce35"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P05556.json",
+      "file": "P05556.json",
+      "sha256": "df3a5b1c3f84b9b6c08ca22099f53886fbcaddb3ab4ddf45efa1628fb76b830b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P05556-2.fasta",
+      "file": "P05556-2.fasta",
+      "sha256": "d5c9d7d4b8076f83f5a659c0c7d638a69f01b14b3ac31e465f90f293d1350564"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P05556-3.fasta",
+      "file": "P05556-3.fasta",
+      "sha256": "c875e6bc039c679b5387759e3404cbc371a575944142d5bbc74f3c01c30a5d1e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P05556-4.fasta",
+      "file": "P05556-4.fasta",
+      "sha256": "32525eadbcb46e8dfd03a2b7ef0e6a596a8f541b0c2596e0522846e11a238bbc"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P05556-5.fasta",
+      "file": "P05556-5.fasta",
+      "sha256": "98d2d4b50d740c743236b3ffa1728ee8dd6fec830f72fe226b8892097a7baf8a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P05107.json",
+      "file": "P05107.json",
+      "sha256": "c39e3d555b336a43926f0bc9ab9212d863d55b832acff5fbe12a82bf6d08c3c9"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16144.json",
+      "file": "P16144.json",
+      "sha256": "916d73793f8a48bc194fa91592814dad64c6bea037c88e2397d752772066394f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16144-2.fasta",
+      "file": "P16144-2.fasta",
+      "sha256": "b4fa3bc20f30633a64b41f0e1da1b320149faa45ac7a122c11ed7ea218e5a4b6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16144-3.fasta",
+      "file": "P16144-3.fasta",
+      "sha256": "bd5a226cf53f372c4b2a4eb14ee2c3548b9b86a4754c1615833be9ae6684d8bb"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16144-4.fasta",
+      "file": "P16144-4.fasta",
+      "sha256": "c63e359b9e1a5ac677a620f7bdc87e5fa7169b8de385ef8dfb3c26ebca5cbf9c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16144-5.fasta",
+      "file": "P16144-5.fasta",
+      "sha256": "5b4834ffbcc83630348cc68dbe6cfdc37e163e648da710f8968ab2e23103cf9a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P18084.json",
+      "file": "P18084.json",
+      "sha256": "f30136418cdb2ccb13539a1fd258eacb0531ef5824b4d5ee1fa99ae0aa0e751c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P18564.json",
+      "file": "P18564.json",
+      "sha256": "9a91b78e2353b5b5bcc2e403a7f8cb655f78c1d6587839409c76bab5718a0701"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P18564-2.fasta",
+      "file": "P18564-2.fasta",
+      "sha256": "5444d046ae1e61cf83f79ada058b4d5a94df6471ba10cdf05287ffab4b65bae9"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P26010.json",
+      "file": "P26010.json",
+      "sha256": "6c3c5b9c1d96907bd71cf3ad9866bae17957a2b213504c787187c88a4357c2cd"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P26010-2.fasta",
+      "file": "P26010-2.fasta",
+      "sha256": "10130cffa76fd93a1bfbb3d090a5668e22dad111275f612a740a7039f225ee27"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P78504.json",
+      "file": "P78504.json",
+      "sha256": "4f12c26992bbabae2ddc58d599d38f0888a1d64b1a5ef2ccae681951e3c46b66"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P78504-2.fasta",
+      "file": "P78504-2.fasta",
+      "sha256": "2aed9c0d0a70b4cca8de1c967f1ef740d2952657e37aa59aec54b30f068c8d79"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9Y219.json",
+      "file": "Q9Y219.json",
+      "sha256": "2fc89df6976491d02b9a3c79171f228c76b8859b31828aefa4681df3b6b85a8f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9Y219-2.fasta",
+      "file": "Q9Y219-2.fasta",
+      "sha256": "d5783b673c932e0eb37d2216145299e4009b08d080aa6e9cb12d936e37bcbded"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P57087.json",
+      "file": "P57087.json",
+      "sha256": "1c906e2ff11a2ce3aab48254fb0f2469740bf08f9cbf7a7bd471bbe179c5518d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P57087-2.fasta",
+      "file": "P57087-2.fasta",
+      "sha256": "706c15b21e627e31ac5f0a07938c6c59dc68cdcfc6a607d6ada6f4dd5821a0db"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P57087-3.fasta",
+      "file": "P57087-3.fasta",
+      "sha256": "b3137ad2d4c1c5c17bdfc6aed6e37c3557c96be17fe77b3fae4e58e70e4f468b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9BX67.json",
+      "file": "Q9BX67.json",
+      "sha256": "0453031fe8720892ebe58a2b7cfbca52857bffa186c4c5f5c75c7cdde1ae57ea"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9BX67-2.fasta",
+      "file": "Q9BX67-2.fasta",
+      "sha256": "4a6c5336d69cb3113674196a7f0baffbb624e558638914aacb991104388d0597"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P35968.json",
+      "file": "P35968.json",
+      "sha256": "37cb022f151272b1ac299299aaea8b5a7f2744c06773b895d761b636167edb5c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P35968-2.fasta",
+      "file": "P35968-2.fasta",
+      "sha256": "8f71f719be423cc8e5a06e2e65b3c9c7bdc85daf05710c30cb600b2c6b1b4004"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P35968-3.fasta",
+      "file": "P35968-3.fasta",
+      "sha256": "3aa9890afc39bbd837e261cc5845387727114d6204b3c1c7147c1a64997a6c27"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q12918.json",
+      "file": "Q12918.json",
+      "sha256": "fcb3386c8749da7ae07bcdef30b86b996503065f4e236be5f22439b78dfea53f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P26718.json",
+      "file": "P26718.json",
+      "sha256": "f795c318a70293ce0e0e61ca03a17af54c0a0dbb4089ab322628b6e1429293f4"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q6GTX8.json",
+      "file": "Q6GTX8.json",
+      "sha256": "e12bda2d85c81ab158390ef5a0ea676aa7b6d97ae66b250a38e1075f6409629d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q6GTX8-2.fasta",
+      "file": "Q6GTX8-2.fasta",
+      "sha256": "b966515f79f87ab82ad6f86b8e5aaf66660d710478bbbe847f146dd0f68c279c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q6GTX8-3.fasta",
+      "file": "Q6GTX8-3.fasta",
+      "sha256": "5f8b5ded32de4f43819967436ac38655200bcb46b5e8c90369678122fc84d2c1"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q6GTX8-4.fasta",
+      "file": "Q6GTX8-4.fasta",
+      "sha256": "cf0b025da95a0d08e945a0b08fe85fca5a60148ebab3bb57d0005b08a4105220"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P24043.json",
+      "file": "P24043.json",
+      "sha256": "6169e553d17a091060578069547d764dcd020aeb48a10feedbaedd0e40486d86"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P06239.json",
+      "file": "P06239.json",
+      "sha256": "fbe327a87a97a3dddb3152d0419d5e319bfd8cef23ff7c31b98daf0218539392"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P06239-2.fasta",
+      "file": "P06239-2.fasta",
+      "sha256": "30e7dca18ffd8d16eb2cf36c6ff0e95ac9d2b582595d1d6b6d59b77bb6edc61d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P06239-3.fasta",
+      "file": "P06239-3.fasta",
+      "sha256": "905faea5543151065752e89eb74ebdccb4f3ce2a94dd364b50f79c11d9d44149"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O00182.json",
+      "file": "O00182.json",
+      "sha256": "3b1d5648e8afca5acb07778697848093d0756f7ebaa0df249a30be45aa461279"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O00182-2.fasta",
+      "file": "O00182-2.fasta",
+      "sha256": "2b5a7901b03e0d39d31288e314506dae13c1f447ed13a3ea96e29c3dc4ba0b67"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O00182-3.fasta",
+      "file": "O00182-3.fasta",
+      "sha256": "0a153169ecb74b449e269e5ee8c069f0bec2d1f9908283b9871cf07adcadce38"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O00182-4.fasta",
+      "file": "O00182-4.fasta",
+      "sha256": "c25109bac9e96730d0e3525e161825c2934817d84971ddf31929e1b276f03441"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O00182-5.fasta",
+      "file": "O00182-5.fasta",
+      "sha256": "ea8047650945b5c63947d5d6160c6495386c4de4c747f00c3557d3ec10e59118"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O00182-6.fasta",
+      "file": "O00182-6.fasta",
+      "sha256": "db0bff03f84ecf3164017352bd326defe6559e45eef1e72f332000b9b5c1f225"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P42702.json",
+      "file": "P42702.json",
+      "sha256": "6ffb98c4110f27cd74fd0152edcf8e8c213e7e8781fe35af2ed509480c54bb43"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O75022.json",
+      "file": "O75022.json",
+      "sha256": "b5aabd88b2194c7d2906b8314120978c45ea18a9189ec2d14eeae4a185887f1a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O75022-2.fasta",
+      "file": "O75022-2.fasta",
+      "sha256": "8f48bed366051b875d9b208e123fd79ec3114f07e33498dd688f8a4ceb768f36"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O75022-3.fasta",
+      "file": "O75022-3.fasta",
+      "sha256": "711e6b18ee02e6dbdaebdb225afdcbf11efdf7b6334fddb4026dee992d592611"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q8NHJ6.json",
+      "file": "Q8NHJ6.json",
+      "sha256": "48c29224b824ebe7742449a1bbe965e65bc327c041e9367b41d2d2c44620cbaf"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q8NHJ6-2.fasta",
+      "file": "Q8NHJ6-2.fasta",
+      "sha256": "0749cf389f94465edd6563dd06a84b207521a36830e85ceef1ade93a7a9f8e7e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q8NHJ6-3.fasta",
+      "file": "Q8NHJ6-3.fasta",
+      "sha256": "b12b13579c9dea706297497294b1dea722c0e80fce1edefea3872c1fc7c06ff2"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q92633.json",
+      "file": "Q92633.json",
+      "sha256": "b0df9c068d66aa96e30daa210b4ea15adf4f2e53327f694faa8d9253f855b92e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q92633-2.fasta",
+      "file": "Q92633-2.fasta",
+      "sha256": "323a6c4455358d449d6b8ad9b05e1bbbb9057da3cc44fc5fc3617962bc767348"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9HBW0.json",
+      "file": "Q9HBW0.json",
+      "sha256": "62306b10d8de871e4508c8356a3db15aff99daaf5ef1e40a088d66559d97847f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q6PJG9.json",
+      "file": "Q6PJG9.json",
+      "sha256": "87d8124cf001b2881ace4ba660dc735352852df2353c5b557abd6ffaafe03e92"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q07954.json",
+      "file": "Q07954.json",
+      "sha256": "1cc2d267ffc4a3e02e49afd3d743c46cc56a54762cc18159934d662a62e15069"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q07954-2.fasta",
+      "file": "Q07954-2.fasta",
+      "sha256": "de61bee55192e6c84aa620b3751dfd20847ed34ccfdb79a057ebf514fc3ae633"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O75197.json",
+      "file": "O75197.json",
+      "sha256": "b5c4483aa342e7ef390365d60e2b27a9d21a9d770d841c57c16d9f74de35a009"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O75581.json",
+      "file": "O75581.json",
+      "sha256": "a792cc7b32338b0ea5df9a1b8117e099dc34ea8d2c94eaf7908f3f9f0715b027"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P20916.json",
+      "file": "P20916.json",
+      "sha256": "471a0dd920b71143eca12c13244b0cafd7241d743c99d19ce97e270e54953554"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P20916-2.fasta",
+      "file": "P20916-2.fasta",
+      "sha256": "e671a7957013fdea26ff64c96e335b8bc0125708eb432e229705736e8097b4fe"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P20916-3.fasta",
+      "file": "P20916-3.fasta",
+      "sha256": "1cd0d02eb84e6bedc42b0399b31f1c6bc23dfa06802e4eb59dfaf145e7158639"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P43121.json",
+      "file": "P43121.json",
+      "sha256": "31a4c14980c81e277cc192f6467546c7fc3aef338f0425f5a82cf33b0fc02bd8"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P43121-2.fasta",
+      "file": "P43121-2.fasta",
+      "sha256": "50ab5a04ca3d06bfc237c9b6cd7bbede03ecfaf2c9e9a30718645e4e43645596"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21741.json",
+      "file": "P21741.json",
+      "sha256": "1d6e1b264c61ae959df53cb46deb6fb17a5daf37188ed2a70efd05b2ff09994a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21741-2.fasta",
+      "file": "P21741-2.fasta",
+      "sha256": "22308365bab729a9d92457314317edc74ab7e10f1833dcca8f59f4e5d63ed829"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q12866.json",
+      "file": "Q12866.json",
+      "sha256": "6cc736052efb73781648be4278ff7b750a6612bd1fc6729353d6656ff68aaeac"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P08581.json",
+      "file": "P08581.json",
+      "sha256": "f8f588cc95326b86cf19b1384ffbd9dec56dcb4f543133808f26a2202f862116"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P08581-2.fasta",
+      "file": "P08581-2.fasta",
+      "sha256": "03776f40b7a016ae5a29cd0eee2f06ac93e659afe18edfd846b7716c08a0687d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P08581-3.fasta",
+      "file": "P08581-3.fasta",
+      "sha256": "77915f36011941f9224d34ef2f79b79d533358d75b8b1b3884685b7797174644"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q29983.json",
+      "file": "Q29983.json",
+      "sha256": "5dc97c01c9a302b71d04da5dcd633aedaaae71735e1e50865e5b26bddf9408a3"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q29983-2.fasta",
+      "file": "Q29983-2.fasta",
+      "sha256": "fdafca9239aecaf2d14a9f37fb47f4df2acb3f9474b29329e210a3043c09594a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q29980.json",
+      "file": "Q29980.json",
+      "sha256": "562ebe54ce21b53fc65140e10321f46892f5de355894bf462aa4af4e0a523c50"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q29980-2.fasta",
+      "file": "Q29980-2.fasta",
+      "sha256": "580e2c22d3f12cacf54b7c6c352f0aa57d1ac6814e368eb7faf1d5b130b4144d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q29980-3.fasta",
+      "file": "Q29980-3.fasta",
+      "sha256": "d95f05b9013f156b1260771a59d0a6d3100961c7f773af240f32f471a8a6c2b0"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P14174.json",
+      "file": "P14174.json",
+      "sha256": "b7b5e16e7a8e0d9158aeb6679c06888205ebdfefa939be7ee6748a8c8b2d303e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O95297.json",
+      "file": "O95297.json",
+      "sha256": "52e54f965c5ccc3ad24de7035cecedb46647eb407898e301d2efe25df4f74b6d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O95297-2.fasta",
+      "file": "O95297-2.fasta",
+      "sha256": "e5869e639b9c70618d9728c3035144416a7d226f27bb2c7cbbca1755032a49a9"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O95297-3.fasta",
+      "file": "O95297-3.fasta",
+      "sha256": "13f8c5efd861dbf54d13a42ea4807551a1006cbd54a482f0449d440da8a559fa"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O95297-4.fasta",
+      "file": "O95297-4.fasta",
+      "sha256": "b33e392945ac9b4e6bbe41873f2d7374c8a5f54b04e430ad964d5efed96926e7"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O95297-5.fasta",
+      "file": "O95297-5.fasta",
+      "sha256": "e9a4dd743a0e2d6fdbd85784bbdebf83bcd6382e19561931fa837a8f67297599"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P22897.json",
+      "file": "P22897.json",
+      "sha256": "d42ed2603a01166bcd95285fb59b4a72269cdffc0ef66088e50d7180c2ce7d94"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P22897-2.fasta",
+      "file": "P22897-2.fasta",
+      "sha256": "875a542be400cce9d3e93d7fffd299d9f6b81c451ee801df97592c140c333780"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P43490.json",
+      "file": "P43490.json",
+      "sha256": "9aad68666331df5cc5a7eada19e6ebe3ccde934a790fdaee5cf38698b8b73b3b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P19338.json",
+      "file": "P19338.json",
+      "sha256": "18bfaeb6c47c3b8188bd66469d88b83a6c2154fd0a5b4dde0c5c72ab3b1f0dfd"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q15223.json",
+      "file": "Q15223.json",
+      "sha256": "e0b5578078ce9e459c61d49a25ac84f3ec8892b37bf11516d074d141cd681cce"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q15223-2.fasta",
+      "file": "Q15223-2.fasta",
+      "sha256": "2a821e091abc65943dd1f46ffa5a3ca9209a5328a8532516905542ca1db88904"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q15223-3.fasta",
+      "file": "Q15223-3.fasta",
+      "sha256": "33310526c4b9a24977401a0c4d69332953004c1f9cd1c76e15b7498206de68be"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q92692.json",
+      "file": "Q92692.json",
+      "sha256": "54ac9bb1fa0779abb1199a5829d1fef7a5b73536bcfa64211b0400956d795235"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q92692-2.fasta",
+      "file": "Q92692-2.fasta",
+      "sha256": "e7c28d43d0835dca5f4f0ebc8bfe2158d0aef6a7149a2a9a2bca5376a240e833"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q96NY8.json",
+      "file": "Q96NY8.json",
+      "sha256": "de4935cdca1855d9bfbb080e68cfc605bff33998da8b551d41c6c4358314cb62"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q96NY8-2.fasta",
+      "file": "Q96NY8-2.fasta",
+      "sha256": "6c3507fcce2d8e2ac51e91f1f5432ec2ad4603f421eba2b944604549ab253db1"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q7Z3B1.json",
+      "file": "Q7Z3B1.json",
+      "sha256": "1dba4123bad480a8f49ffb9f6b4163799a9af4312dd406e575f2a03e168184dd"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q7Z3B1-2.fasta",
+      "file": "Q7Z3B1-2.fasta",
+      "sha256": "6ba261adfec740c91f4bee64e1355946e88a5492ad41a5b26945a84d65573d56"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q8NFZ4.json",
+      "file": "Q8NFZ4.json",
+      "sha256": "9e48a1c3706f863cd0a5f893d2277faf60d2f253c6a4cfb41887b70e20c0379d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P46531.json",
+      "file": "P46531.json",
+      "sha256": "9f9dbca17c14eca4a59ee6fb5dc1c856e1db1fa1fc93fb781a61c574ff59d0ea"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q04721.json",
+      "file": "Q04721.json",
+      "sha256": "382f0aef0e60917d0376b789f5ecf40776c2a06f216bd264521f31ea89bf6b47"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9UM47.json",
+      "file": "Q9UM47.json",
+      "sha256": "c111f2bdf3e8440b128a172732b71d49e33e0a923eacd5693ba9ad78dde081cb"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q99466.json",
+      "file": "Q99466.json",
+      "sha256": "4fd9e4e4e6a58fa1f37f6e14f913fdcd24e16c3bd45c7471e3b1e8ad10b6f3e8"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q99466-2.fasta",
+      "file": "Q99466-2.fasta",
+      "sha256": "4b7a5d3f30988110f966aed46e7883a7d718229a3dbd2338616ae863689fac2b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q99466-3.fasta",
+      "file": "Q99466-3.fasta",
+      "sha256": "074af928fe7696aacb165111da541d938a93f38c97d288593bc30226052048d8"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P25929.json",
+      "file": "P25929.json",
+      "sha256": "2cc2e7a4fdf1764c68e4f94fffe526edce77826cf6fa2253782c3198c40ff60c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O14786.json",
+      "file": "O14786.json",
+      "sha256": "ce408ccde486030e8f899dd16e2a3cfb57d730389056fe38591fac6465687941"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O14786-2.fasta",
+      "file": "O14786-2.fasta",
+      "sha256": "d2c3b21c3536a6b60fe7fd1982779743db883918ed3998419e2efc1410731e7c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O14786-3.fasta",
+      "file": "O14786-3.fasta",
+      "sha256": "2b1c49dda358e0c7c19cbb9a061aa7a1a009e8f08d72ab781a71f0c0d362bd3e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O60462.json",
+      "file": "O60462.json",
+      "sha256": "95155e68113a6f7266769d5edfa83300bae50513a73615058ca8331aaddc9654"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O60462-2.fasta",
+      "file": "O60462-2.fasta",
+      "sha256": "6207c57733f6a1355320abbcc2f3416c15ee2c880762f766b5f38395f6fc2de8"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O60462-3.fasta",
+      "file": "O60462-3.fasta",
+      "sha256": "2364744c926efc2044fbcd536650ee1d0014bd2414254f1c2d0f12da4b2ba671"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O60462-4.fasta",
+      "file": "O60462-4.fasta",
+      "sha256": "3f0d2cb4561c14160969de38905b8a102fb52a0c62d66b431c981ab80830a4e4"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O60462-5.fasta",
+      "file": "O60462-5.fasta",
+      "sha256": "1bf419a9f3d161f4887f0ae03de7f1308b04a6f18b041911095cfb620cad832d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O60462-6.fasta",
+      "file": "O60462-6.fasta",
+      "sha256": "5b25284023c58c69b8f537b8fb0945a4ca1f540da58055479f2b7232c582dda2"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O95631.json",
+      "file": "O95631.json",
+      "sha256": "8207bb8a79f2e25076871b35fcbc69c798ddaf2e772a451d6b90297db7cf7481"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9HB63.json",
+      "file": "Q9HB63.json",
+      "sha256": "a60723eb9520e1a4ac8b863274aebe7f0fef7beee37e0934f638dbb5b1611540"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9HB63-2.fasta",
+      "file": "Q9HB63-2.fasta",
+      "sha256": "afa9799a4b96f4dc8646736aa2bcb2c21262fba4bbd2023d7fb6725acb0b29ed"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9HB63-3.fasta",
+      "file": "Q9HB63-3.fasta",
+      "sha256": "ee28927635cab443c593ff431b0d0f142d3f368afe80a56e1a12cd921da3f96a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q16625.json",
+      "file": "Q16625.json",
+      "sha256": "888b8a529166237ed67f9e981e2a186a544dedbe13e4579b67e592d055c1f2a7"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q16625-2.fasta",
+      "file": "Q16625-2.fasta",
+      "sha256": "2fda090b51e08adeba58f9ebb540f85dd9827c741edb656541a410c3438f8136"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q16625-3.fasta",
+      "file": "Q16625-3.fasta",
+      "sha256": "176f9d5dc4d91fd77bd7f1e5a820e1c94d29edf5a84f7b696d59aca168abda14"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q16625-4.fasta",
+      "file": "Q16625-4.fasta",
+      "sha256": "4df885d0948c285957803972efade3e76389ef06a6d9c3e2879b0b04abc7aaed"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q16625-5.fasta",
+      "file": "Q16625-5.fasta",
+      "sha256": "3057a9eac208c004ee9ab3fd901b0303b0fdc048114634f697f4b953de75eed4"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q16625-6.fasta",
+      "file": "Q16625-6.fasta",
+      "sha256": "96319837a895445170b4057158409dc41f1539d089cb1f86412a78068c0749f8"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q16625-7.fasta",
+      "file": "Q16625-7.fasta",
+      "sha256": "bf15e02d8728b0256fb07fa3d1f89242da3bd01207a2be51bdfe9ea4b931d87d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P13725.json",
+      "file": "P13725.json",
+      "sha256": "b1aafdeb41f93f64106805bd9681c66916aed655fce4dcda368ab4dd790f89d6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q99650.json",
+      "file": "Q99650.json",
+      "sha256": "4d9adb332140685ccae68cb3766240d868c26e4954349600c5e15486d4ea058e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q99650-2.fasta",
+      "file": "Q99650-2.fasta",
+      "sha256": "9b38c5477378ba591740cc60202993eeb5542beed1fee986d2b4ce43dc1b449d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P07237.json",
+      "file": "P07237.json",
+      "sha256": "cd697dcdfbf39bf66332fd221b95654bdc5735137dd3762de457fcae283188cd"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q8TEW0.json",
+      "file": "Q8TEW0.json",
+      "sha256": "13068d7924b1a62330f8048799e1b71c4ec526f09f7d92eb6c449705e532fc4c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q8TEW0-2.fasta",
+      "file": "Q8TEW0-2.fasta",
+      "sha256": "01db38549e7b484a072ea6719a4d39b843a8f2957077b1d005ac64cd997fd651"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q8TEW0-3.fasta",
+      "file": "Q8TEW0-3.fasta",
+      "sha256": "a42baa7b1d311700d69b5abf2c9286708d4ebf6981f66c5f43d37f371f01ce36"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q8TEW0-4.fasta",
+      "file": "Q8TEW0-4.fasta",
+      "sha256": "a4dde57acb59b649e0e40b4a9a8864228ad148f2160ba4f2d0cfb662a0b6f94e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q8TEW0-5.fasta",
+      "file": "Q8TEW0-5.fasta",
+      "sha256": "c160bc78e41c6c55a4efcc8d7093e10be024879f648931587ead85c78a873401"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q8TEW0-6.fasta",
+      "file": "Q8TEW0-6.fasta",
+      "sha256": "87794ad26950cbd3e14278657a3b185f6f0011ac70ed38c028fefb939baa95bf"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q8TEW0-7.fasta",
+      "file": "Q8TEW0-7.fasta",
+      "sha256": "3f81ddc8470e42f7a6cd9f51965a27202383d29f33a07583dc819fd874333136"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q8TEW0-8.fasta",
+      "file": "Q8TEW0-8.fasta",
+      "sha256": "cc8cf87fc383c26745889f6386095353e24f5b8dce356954a1b0fcc35b1f685b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q8TEW0-9.fasta",
+      "file": "Q8TEW0-9.fasta",
+      "sha256": "4434dffd361ec7e1b885848bca4f0931d552d54793a9a4ea52dcc71095e66cc6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q8TEW0-10.fasta",
+      "file": "Q8TEW0-10.fasta",
+      "sha256": "21b965f0bbccd8e8700a86dd5475897e621eaa6155e6415e8617be6d14f9cf24"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q8TEW0-11.fasta",
+      "file": "Q8TEW0-11.fasta",
+      "sha256": "f86c6c6f10661f4a0805935fcd464cf6d3f95b4f238bfb51881e5694974e3bc6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9Y5E9.json",
+      "file": "Q9Y5E9.json",
+      "sha256": "5d4eb550daa8bcccfd3496d19c95b2b345dad34e291202daadbdd36340139ffb"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9Y5E9-2.fasta",
+      "file": "Q9Y5E9-2.fasta",
+      "sha256": "750bbd0cddc1d68c3fed2ba664257dc8b92dc717d529f553bcd43b3e92eda41f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NRJ7.json",
+      "file": "Q9NRJ7.json",
+      "sha256": "dfe2fd138f7a35b8a464eb7bd76fda10918a9c5a940ae9c33380394527fb41fc"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q15116.json",
+      "file": "Q15116.json",
+      "sha256": "0215db0f4dec13c9b6d719d08d9c6562181859e25438c45695d3e3e3e58481ed"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9BQ51.json",
+      "file": "Q9BQ51.json",
+      "sha256": "756ce1ed825c03eb30e2219968fa9e5e97bf28f118e5b190a30e0d18b535b6e5"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9BQ51-2.fasta",
+      "file": "Q9BQ51-2.fasta",
+      "sha256": "69c910a16b9daa62e886ab6d56cafed85caab75efaaedd0f99976a08f392cf9d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9BQ51-3.fasta",
+      "file": "Q9BQ51-3.fasta",
+      "sha256": "47c02b39cbb9958fbd880e0d33b60a1b7a0b2e1a1f51d3d0927cd099fd3fb4d1"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P04085.json",
+      "file": "P04085.json",
+      "sha256": "ec94f4f0ab8f14ac9ae7c753418f72a97d867e67471770135c1ca49b1d6dafd0"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P04085-2.fasta",
+      "file": "P04085-2.fasta",
+      "sha256": "799a8cf9aea50846e08fdd9683b115a1dbcbc63ec673198deff35c3d15fdf07d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P01127.json",
+      "file": "P01127.json",
+      "sha256": "827f6c045af8cd7fd7f49b959f9e83a600b357f2eaedf47561a059c74e3747ba"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P01127-2.fasta",
+      "file": "P01127-2.fasta",
+      "sha256": "83c76cb09a88d4f99c839c27e6db803199005d1f5bcb0b9fd357a20f6f59012d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NRA1.json",
+      "file": "Q9NRA1.json",
+      "sha256": "871e1b5bb4e68c0371df37fb86d6844332cc4f9ef60c5fa7d7cc97a84d6c16d9"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NRA1-2.fasta",
+      "file": "Q9NRA1-2.fasta",
+      "sha256": "2eeb96e3596b4fc9a37181c3d6eacb9c85716ab176de4c8effd5f9b3ae3f978d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NRA1-3.fasta",
+      "file": "Q9NRA1-3.fasta",
+      "sha256": "0b5ef0963f7d3849c4fb57cec5323a65801d8ed6f8e47131c329029bcc19ae76"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NRA1-4.fasta",
+      "file": "Q9NRA1-4.fasta",
+      "sha256": "e7b35f3fd909a6da2a6a8d1a14ee4ab80ab626cd9730e3476fc2562b6c7b82ce"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9GZP0.json",
+      "file": "Q9GZP0.json",
+      "sha256": "504e7d1362fadd1c942a1919602313187a4bfe13e5247cae85fb95b929bb989b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9GZP0-2.fasta",
+      "file": "Q9GZP0-2.fasta",
+      "sha256": "5db340b9fe2ea26ec3ee5e12c907bd38916376358c8439afd739d372be865af9"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16234.json",
+      "file": "P16234.json",
+      "sha256": "5feece5127042d6fb96b5d0e0646bab67b7b0345de9fc023f88cd6ad10d9e766"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16234-2.fasta",
+      "file": "P16234-2.fasta",
+      "sha256": "9393a05ec86d370d9c3a38c9325a396a8cee813816187f99ab888468e36ebc40"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16234-3.fasta",
+      "file": "P16234-3.fasta",
+      "sha256": "bbb6e5db4e6f3e894a5ff603a7e9f4acde93f6056c5e78dcbd5131a3becb3bed"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P09619.json",
+      "file": "P09619.json",
+      "sha256": "077e50363103a7c1f9e398acbb78eb748dbbac2fa205372899758c2ced39f4f5"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P09619-2.fasta",
+      "file": "P09619-2.fasta",
+      "sha256": "3cec28078c9fba549b7b282b4f8370eabed367bc54c6f01c96e538ded5ea6f26"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16284.json",
+      "file": "P16284.json",
+      "sha256": "028cce7e4151db6366d4905f5d07e349d1d62b1d229d5a379289a7623809312d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16284-2.fasta",
+      "file": "P16284-2.fasta",
+      "sha256": "cd74c915e7c43cd42cbbcf77dbc73dfbf24fc468d05d261964932564b049a902"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16284-3.fasta",
+      "file": "P16284-3.fasta",
+      "sha256": "bb914a732bf35dddedc1724c85dff0a5ebe035e3245042ff3901845f8ae12836"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16284-4.fasta",
+      "file": "P16284-4.fasta",
+      "sha256": "02b3e8c77f50af828dbc51eaad96c13c69dbaa1a3975f85e1fb01feca0fc199b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16284-5.fasta",
+      "file": "P16284-5.fasta",
+      "sha256": "440c01bc17ee407314a39d9cc682a34decfbcc945f64c5d72110a9f19d4d359f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16284-6.fasta",
+      "file": "P16284-6.fasta",
+      "sha256": "c2091777c62ce1da55ced0c813dd3338ed84eee8dea220e3f5b5d2d4e8c36033"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P49763.json",
+      "file": "P49763.json",
+      "sha256": "113c68f2971fa6c6664c732fa7624e0837a33d09bf37d6b97017d6dcd77a0063"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P49763-2.fasta",
+      "file": "P49763-2.fasta",
+      "sha256": "d0627849e3c121f3c1a5fc311ce43ba8bc689aef28ce32b771f71623b8c340e6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P49763-3.fasta",
+      "file": "P49763-3.fasta",
+      "sha256": "16c2afcf9bbd1d5d900adc2bb9a1ca81b40de2d56d9d3a3508b6cd3105ca098d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P49763-4.fasta",
+      "file": "P49763-4.fasta",
+      "sha256": "cde7ebb45bdc0420c4fb1eb826425d11f789aacdcf294f8fd346cb734aa698a2"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9UKJ1.json",
+      "file": "Q9UKJ1.json",
+      "sha256": "cfe5679d290dbb73c0484cac96e6f73ba2ab58abeffc43c59ad0dd690d7e6f0b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9UKJ1-2.fasta",
+      "file": "Q9UKJ1-2.fasta",
+      "sha256": "1a48e54b7468c18d74b334f9bcd173dc2846a899a153c24fbc0d49c9b3d7c29d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9UKJ1-3.fasta",
+      "file": "Q9UKJ1-3.fasta",
+      "sha256": "c0056ba0ef31cac790aac8c8432314b6d4e9f2bdf41eba03dd776259433369a6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9UKJ1-4.fasta",
+      "file": "Q9UKJ1-4.fasta",
+      "sha256": "fa109da7c109b95abfe607be2587fca202f948c169cc2ee05a3608457463a2d1"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9UKJ0.json",
+      "file": "Q9UKJ0.json",
+      "sha256": "b5339a073711a99e8c2fcdc390900538cf04d037435585fb00e53cde040ba57f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9UKJ0-2.fasta",
+      "file": "Q9UKJ0-2.fasta",
+      "sha256": "11f54422f481c5621680df428643cc178f001a85647614b672ff1d2da3909bab"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9UKJ0-3.fasta",
+      "file": "Q9UKJ0-3.fasta",
+      "sha256": "b806e83c441478fa8885b183cbaa4ae91b9a3664938577b95bf6330e6a34db8d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P00749.json",
+      "file": "P00749.json",
+      "sha256": "94ae673bc9c136a4d73b1da3112f6d5a86e1a8b479b41bb36933d7a3caa79117"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P00749-2.fasta",
+      "file": "P00749-2.fasta",
+      "sha256": "a3b4835cd97e92fb926cbb3795ea968b88a8a568f01c4fe794fd50a94984e1c5"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q03405.json",
+      "file": "Q03405.json",
+      "sha256": "01cbb1d424ad08536b82aa2803e924df03a708c5b36dbb1b4f506d3f3a8c529c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q03405-2.fasta",
+      "file": "Q03405-2.fasta",
+      "sha256": "e9dfca8745995291d73c003499450f2d6b72d8df4e40d232d37bd9a9236f3a42"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q03405-3.fasta",
+      "file": "Q03405-3.fasta",
+      "sha256": "1e29d6ee4edbe6f212d07bdc020d36b8021830e5bddb6d74febeb3b2bb4a870c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9UIW2.json",
+      "file": "Q9UIW2.json",
+      "sha256": "ba3c8cc912029abf105806630b21f4652e825132de991f6b45166ec28d942c2b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O75051.json",
+      "file": "O75051.json",
+      "sha256": "b57c96e5ebac77ceff979fcab59edbbbe2c720d4bb1cbc258ec2c3214d35e12e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O75051-2.fasta",
+      "file": "O75051-2.fasta",
+      "sha256": "f90b1beb19854263c876c09dc5d238d1cf202b235912126fca8257560625f923"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P51805.json",
+      "file": "P51805.json",
+      "sha256": "a8282869433bfc2a922ebfbe7e3d00cad8d5fb7c5dafa891380ad0f545664bd8"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9HCM2.json",
+      "file": "Q9HCM2.json",
+      "sha256": "8d86c30316bf2cc3b43c6a037b44667320f5afd73bf0cce2dbf650fd8a3b0095"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9HCM2-2.fasta",
+      "file": "Q9HCM2-2.fasta",
+      "sha256": "c8264d72a350df25d3ac755fbed4b4aa4adcf0efe33c6fcb8efbfc16a7d1ef7f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9HCM2-3.fasta",
+      "file": "Q9HCM2-3.fasta",
+      "sha256": "d534f2afbff0b98a0c50536e640b0df65779dec39d280ba9d89b6e3a8c4bcf4e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9HCM2-4.fasta",
+      "file": "Q9HCM2-4.fasta",
+      "sha256": "3002410b5aea0f603e5e1efcaf7238f53435b6917ddfe3a4f3191117999f53b2"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O43157.json",
+      "file": "O43157.json",
+      "sha256": "6e4193b3632208cb80c6d57d9b83486c6d2994ad944a8fc9a6e62505ad108180"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O43157-2.fasta",
+      "file": "O43157-2.fasta",
+      "sha256": "f6c1b874e814521870f0ce2035ad1f1fe32c02662720ff1bc651c39fa60d47d2"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O43157-3.fasta",
+      "file": "O43157-3.fasta",
+      "sha256": "1dc92498e976237bbd91e9230ec41ceb7e52e88be779d3529b50e96267eb26da"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O15031.json",
+      "file": "O15031.json",
+      "sha256": "47599729f406b7fac509ab3b41b6e0bbc7d2988a4e3508bd657185ee69abf5e5"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O60486.json",
+      "file": "O60486.json",
+      "sha256": "7139aaaf6470dbdaecfe3500c20172bd10ec47bece181a13136db3ec41eee4d4"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9Y4D7.json",
+      "file": "Q9Y4D7.json",
+      "sha256": "26ff0af80bf0539f0366eccc1684b26b77ee47c621858150698d5d90058ddd86"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9Y4D7-2.fasta",
+      "file": "Q9Y4D7-2.fasta",
+      "sha256": "5450f8ca504a16e2dfd257ff912c4f024947078653978bfcc996ad61a4774bb2"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O00592.json",
+      "file": "O00592.json",
+      "sha256": "a6806f7124b5a054bbc7f171de9c7b76009282319f5ef371dc215e7c0ce8b166"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O00592-2.fasta",
+      "file": "O00592-2.fasta",
+      "sha256": "9fe265ab4c932e2c2c648bd9f84accd09ca8f046c978664f8e8f6491494405b7"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q15063.json",
+      "file": "Q15063.json",
+      "sha256": "22245bd0a03197ef2f181ee6583801280b754645fee4137897bb381309e0a52f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q15063-2.fasta",
+      "file": "Q15063-2.fasta",
+      "sha256": "9ad0a4f6c490989b81adc3bca58614c1fa621518bd410df02a8e3f281744df8d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q15063-3.fasta",
+      "file": "Q15063-3.fasta",
+      "sha256": "2756cd226739d17154f55c5deef8ec85fbf3e90c43af40be5471cfd680cfa50b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q15063-4.fasta",
+      "file": "Q15063-4.fasta",
+      "sha256": "9dd3ad7ee3cac1a69fc9adddea2a9346f686845b491a8f51b5c99f08dce18462"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q15063-5.fasta",
+      "file": "Q15063-5.fasta",
+      "sha256": "0e11bc488f1ca8c53576bab0dd384da4088a0de7cd6a222cf5e2f6d244f6c39f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q15063-6.fasta",
+      "file": "Q15063-6.fasta",
+      "sha256": "de8516af99dee220eba353b2146cbe6136344ef998fefaf25f5b69a9c7c6b26c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q15063-7.fasta",
+      "file": "Q15063-7.fasta",
+      "sha256": "cb5e2d3f6df260640b8b49c758b4db8f0a0303e6c2a6cca9a2ee2608cfac2b30"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q15063-8.fasta",
+      "file": "Q15063-8.fasta",
+      "sha256": "f102cb6156a3780d4f3a8b8524141a1fedd36d46a2cdbeaaeeb1b4346ee0282a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q15063-9.fasta",
+      "file": "Q15063-9.fasta",
+      "sha256": "58460297fd9f6a36791ac0181462b60d6b5f9597e70002969af1ad8cd5a287da"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q15063-10.fasta",
+      "file": "Q15063-10.fasta",
+      "sha256": "d4b45fdf5745df264215adeb81b152a82d9997ed855324dcf89dfb911e78534f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P62937.json",
+      "file": "P62937.json",
+      "sha256": "1df087c287899b8844580d565e1a36e092b02f9e6b5b4422871b3e157312f616"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P62937-2.fasta",
+      "file": "P62937-2.fasta",
+      "sha256": "d7ea3228738b91ef5537635552bd6e7802bf606058f07b813a7a892d68bd7b9a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P07225.json",
+      "file": "P07225.json",
+      "sha256": "2c7c818c7fabc077c8c295c13859e467b0f2f3e00788177bdef5b438ad9d4c3f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21246.json",
+      "file": "P21246.json",
+      "sha256": "41013a5c0caf82b851d36f5577d8fb460a2686a2ba3ba195a9c0ddb5f9d3691c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P08575.json",
+      "file": "P08575.json",
+      "sha256": "700e6af4634e62b345dbe128677f458a25e26c269a9056d0797790972b715119"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P08575-4.fasta",
+      "file": "P08575-4.fasta",
+      "sha256": "0fb6eb1266dc4397fc92e1299c2ae0f7ee2c3d81da862ede6c64d0fb565b2541"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P08575-5.fasta",
+      "file": "P08575-5.fasta",
+      "sha256": "7d00e13294bac3f3973203797c7a5356b4497d78f036a3be59b2ac80ddc2b598"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P08575-6.fasta",
+      "file": "P08575-6.fasta",
+      "sha256": "c08d8bcf06ca828c4e0d098291734fb09bc745a6db103bfb9fd1403227061933"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P08575-7.fasta",
+      "file": "P08575-7.fasta",
+      "sha256": "35534b7170bc04375d10fb5210fa44015fcdcda8ee0356df1797ec9ffd91637d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P08575-8.fasta",
+      "file": "P08575-8.fasta",
+      "sha256": "a243e61a1c729cb992f14ca636be2a2e34b79fb2a13186ce1f43f29ab8a8de20"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P08575-9.fasta",
+      "file": "P08575-9.fasta",
+      "sha256": "6024d9c66d43e9ad407d0d70dec3b97be08b3d544e751a354c22fd32d296667e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P08575-10.fasta",
+      "file": "P08575-10.fasta",
+      "sha256": "e8fc3d958e1673631c7e761e090d094caeb65d1ff8aa162eac7d5c9a233d4f2b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P10586.json",
+      "file": "P10586.json",
+      "sha256": "0fcdf0064ced40f55d5505f0f5133cd3927d03da1589a476df99c4e8504c9685"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P10586-2.fasta",
+      "file": "P10586-2.fasta",
+      "sha256": "72c741a98420786f6f69114022d1726dc6b80f3c9522cfa5ee41ead1264177b2"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P28827.json",
+      "file": "P28827.json",
+      "sha256": "892068bacee377fc476fdf74c24d4a19c5c90f79c8c1bdda662f9ecd8850800d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P28827-2.fasta",
+      "file": "P28827-2.fasta",
+      "sha256": "fe0b41b6a2eb6c5d773afea6c01d8f3e764766d13d17df93ab2388edb5ff1583"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15151.json",
+      "file": "P15151.json",
+      "sha256": "f5c8551d7205ac5a73c72490a3af1ac77c9b86c77dd2aaae5e46f4db728c6181"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15151-2.fasta",
+      "file": "P15151-2.fasta",
+      "sha256": "f9a9e314795c64686426567c12b28a7bd5383888ec0325db2cfa9159f1a12607"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15151-3.fasta",
+      "file": "P15151-3.fasta",
+      "sha256": "cd139baa56b04629735c0ef47f350ffbef1c3bac53987ceee59f82ccffbd55fb"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15151-4.fasta",
+      "file": "P15151-4.fasta",
+      "sha256": "08ce20787d256e7d47233bc42a91d9ad232b369f1a52808bdf34bdca9d388fe1"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P10082.json",
+      "file": "P10082.json",
+      "sha256": "0ee835c3929f245265da933eb0786a7ab64a2f8aec98d92dd9a5524877c6d969"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P10082-2.fasta",
+      "file": "P10082-2.fasta",
+      "sha256": "695643739b2020f3b9f5d08b8079c9ba5e71ee48932a360b4c570d3d2d86049f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q99969.json",
+      "file": "Q99969.json",
+      "sha256": "2276d02fd1480b3c24f4cb9d94c4bc4cbee328421cae20a72b3571855855a380"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P07949.json",
+      "file": "P07949.json",
+      "sha256": "7e39d358f0381236f747ba501ad713ca706ae891c21420c38ffec9f9143eba2e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P07949-2.fasta",
+      "file": "P07949-2.fasta",
+      "sha256": "4cdc69482ae99a1ceb27305db662c3cd07766e408467c6532d707c63fb967027"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9Y6N7.json",
+      "file": "Q9Y6N7.json",
+      "sha256": "276c81dd9c348877e5495df6499209bd379136ec19a7c8ef35764fbae2ba3af3"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9Y6N7-2.fasta",
+      "file": "Q9Y6N7-2.fasta",
+      "sha256": "30d930730d94fe2c26a75282992a20c81007363aa5b33a22d9adc35afcf2465c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9Y6N7-3.fasta",
+      "file": "Q9Y6N7-3.fasta",
+      "sha256": "95cec7f58810f899f258927a680d2961b18496a544052dcde51b53ecfd7e8477"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9Y6N7-4.fasta",
+      "file": "Q9Y6N7-4.fasta",
+      "sha256": "aa01e504d17b4b243e005a62a875fd031952cfdba4dc9669d7d5b9a4f1f22518"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9Y6N7-5.fasta",
+      "file": "Q9Y6N7-5.fasta",
+      "sha256": "90aae583a6aa3cf433f551da9db848e8b7258a2f3ef2fa1ab7903b7ebc82581f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9Y6N7-6.fasta",
+      "file": "Q9Y6N7-6.fasta",
+      "sha256": "605de558997a051783d5a93e636b83cf6cf82a48eb8cb2337947fa9f6dab6cfe"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9BZR6.json",
+      "file": "Q9BZR6.json",
+      "sha256": "878f17080cde03e204c2892ad55bef7684fa0d3c3f6916f704c7cfac07db56c6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P18827.json",
+      "file": "P18827.json",
+      "sha256": "3adee24ca9b1546a5ed1958836d5872aa0f83f0d2996d79b9e64fc43bc69d1b7"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P34741.json",
+      "file": "P34741.json",
+      "sha256": "b672976428cd99f062ece38fe975e8f39cbd2687e833884918e713e2836bff75"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O75056.json",
+      "file": "O75056.json",
+      "sha256": "0ed48a47737187e686944918a4440df38191b744c9e5f11c457c9e0bcc27cc64"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P31431.json",
+      "file": "P31431.json",
+      "sha256": "252bd1a19e6317c5807a569ff3ecdb7342a100d1734f226cf6b5247c1ab0db9d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P31431-2.fasta",
+      "file": "P31431-2.fasta",
+      "sha256": "621fe5ffe4efff3330b8ee1a4ae51dff24518c7e10c29982da771f29cb44bbaf"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16581.json",
+      "file": "P16581.json",
+      "sha256": "4fa5e651880fcde90f57adbea4d88ea0d4d3b5593665a558f2fde962772fd3bf"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P14151.json",
+      "file": "P14151.json",
+      "sha256": "3a2e84c4d75775e659f666919fbef75ced474060b731da2f97f4db9beeb6d59c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P14151-2.fasta",
+      "file": "P14151-2.fasta",
+      "sha256": "7c749d56bc6aecd427a59318c9eb956e104c43e266a8cfe6ed9ac3c8d20e463c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16109.json",
+      "file": "P16109.json",
+      "sha256": "8252a7d3d0e519c53cf105581ee295ab8970dea9357c1b534bc09d24593c268a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q14242.json",
+      "file": "Q14242.json",
+      "sha256": "cdf18d28477ea2876b1bf30978d8cf6c250d7862b03e46939499b09c28fd4052"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q14242-2.fasta",
+      "file": "Q14242-2.fasta",
+      "sha256": "243a2c2027cc580e5c68bb71c6da15a792cdf6d7c9a46aebba78714370226e47"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q13214.json",
+      "file": "Q13214.json",
+      "sha256": "7db99199a68e094c97b8cea4be3b738a5b622b6ffa0c033b6c4cd40680aff682"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q13214-2.fasta",
+      "file": "Q13214-2.fasta",
+      "sha256": "a81ce4c5ad6469add0626433a0234b34f09b73095a5f95c79dbb3a5124cf1f9d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q99985.json",
+      "file": "Q99985.json",
+      "sha256": "e81b85b9f42fc468385749ff55c6fddab621963956c5832df63b14a242468611"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q99985-2.fasta",
+      "file": "Q99985-2.fasta",
+      "sha256": "e0960a53efdd4e9f1e556c82d215461784348de48ba07c9c1580ffe6c77e8412"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q13275.json",
+      "file": "Q13275.json",
+      "sha256": "89a775546cccc9c1f2f7e9e8530fac039a1ae5e7000effc3c561e7c1e0dd5408"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q13275-2.fasta",
+      "file": "Q13275-2.fasta",
+      "sha256": "d6f715eb37fcc461e4a5a337f755727cfe3d10b3e8ebfedcdf63f4815ec9198a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NS98.json",
+      "file": "Q9NS98.json",
+      "sha256": "5b9427c30e8558e7c89bc5371dc7f08993ac313d944f2f3a0c07fc74176e58ad"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9H3S1.json",
+      "file": "Q9H3S1.json",
+      "sha256": "e5ac6ab82539eefa14c2a616984493d94c16cf5096c402375177bf5b67e68a7d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9H3S1-2.fasta",
+      "file": "Q9H3S1-2.fasta",
+      "sha256": "11e930a7ce76638a96a07f6c23f2a7971c84f917a409581b333b6950bb1a7fed"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9C0C4.json",
+      "file": "Q9C0C4.json",
+      "sha256": "536e3395c8f1f6c49aa0ce9555fe8223c59adfaeb539ab6feb18866ea615390a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q92854.json",
+      "file": "Q92854.json",
+      "sha256": "a7b19d5d5ed3bbfb83e412e13116b0a4b5b6d7d3f9c8797f1828a9561afde854"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q92854-2.fasta",
+      "file": "Q92854-2.fasta",
+      "sha256": "24ed5d66393335554fb04dc018555f07bcbe74ca19c1604d8e18243cf5873c5e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q13591.json",
+      "file": "Q13591.json",
+      "sha256": "6950daed5fc4f5e544960d9b673fb25b92e184675461c1369f708690b70e7708"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9H3T3.json",
+      "file": "Q9H3T3.json",
+      "sha256": "85a3227cd3bb3a006a5b178047596f0fd509fea886ef347519bfb7ec2e1951af"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9H3T3-3.fasta",
+      "file": "Q9H3T3-3.fasta",
+      "sha256": "bbd101a7321109a3e398fb7b0372e840fbadb3a79f471ca21a779a412a6ff856"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O75326.json",
+      "file": "O75326.json",
+      "sha256": "f79728e3ea92f0b3b5ab34dd881703a14df9c010bdd20949bc685781467c2851"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O75326-2.fasta",
+      "file": "O75326-2.fasta",
+      "sha256": "3c801d21891beafb0729e2262a596f553155303045627a614d42008193a06ff4"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9BZZ2.json",
+      "file": "Q9BZZ2.json",
+      "sha256": "5913b92c694cd8b565a0bb47246811eab23c0269032b122b9ed0b4f577a2cb7e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9BZZ2-2.fasta",
+      "file": "Q9BZZ2-2.fasta",
+      "sha256": "d21c98cafe4bd514bc2c6fdb191515334cb1cdf2a6f7db9b1216369782883e49"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9BZZ2-3.fasta",
+      "file": "Q9BZZ2-3.fasta",
+      "sha256": "2709eb47d60b7f7a6bfbccb59eb670b66d217f3657aec5121d60d224a9f2db2c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9P1W8.json",
+      "file": "Q9P1W8.json",
+      "sha256": "6421f9255018338d510ed9499ae9d15a2a2a829253b4b6053c3ed47fca67c56d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9P1W8-2.fasta",
+      "file": "Q9P1W8-2.fasta",
+      "sha256": "c98d49d7fa0f10abf63f2e9a63a95d406f38a9248f64034691420b34ccade56c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9P1W8-3.fasta",
+      "file": "Q9P1W8-3.fasta",
+      "sha256": "2494e3009ad8484fb4f63c40829620722d87684f1b1be042039645d341e191ea"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9P1W8-4.fasta",
+      "file": "Q9P1W8-4.fasta",
+      "sha256": "851c54e66fbf15728c319374a6a177d33e618d762568f1d0530fb341e2fecb94"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O75093.json",
+      "file": "O75093.json",
+      "sha256": "a54da5594f73e025c57adae4128f1f21b2073e2f9ef9cc66f35b46fa8c10bcbe"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O75093-2.fasta",
+      "file": "O75093-2.fasta",
+      "sha256": "917b2a1e2f4164f3960c5897e620b026e0ae6d6f9d1fff3d2d3d5838685d1598"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O94813.json",
+      "file": "O94813.json",
+      "sha256": "843f21d82914a86f681c8f5343795516e951cc3fc0b4f593e1a558ed350a5b57"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O94813-2.fasta",
+      "file": "O94813-2.fasta",
+      "sha256": "001ff7fe4f3e1f6c03f569a93484d3926a9ccb5a760eb6118d4d4749075cc6c1"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O94813-3.fasta",
+      "file": "O94813-3.fasta",
+      "sha256": "ccd4a44687c9a0d9e2c3c9d3dda63392ab4609efbc4854f3cae0a1d11c9944a0"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P55000.json",
+      "file": "P55000.json",
+      "sha256": "1795175b1948055c67cd5da89ef9cb449f244a0d7d909c7b352070f82bf398d6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P0DP57.json",
+      "file": "P0DP57.json",
+      "sha256": "1d5a5aa13a2c51456b9ea66c5eaeebc655090e65d9634f0d962ab7620b2a6546"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q92673.json",
+      "file": "Q92673.json",
+      "sha256": "b92159fa1203079884ef77a1265fff7444f5c5f72a289131120441588bc64d03"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q99523.json",
+      "file": "Q99523.json",
+      "sha256": "3c0b75a1658bfdebd623967fcf920e13905b73aa80cea7eb98c76306c2bc4f61"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q99523-2.fasta",
+      "file": "Q99523-2.fasta",
+      "sha256": "1ded1e8c0cfbbdd629bcac93fec7caac4484bd205f6e7560274e505e9f75b505"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P16150.json",
+      "file": "P16150.json",
+      "sha256": "82fb578dc28cf2a5148a35723735431cc07f34c4f18d971dfe22d603cf5e74f4"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P10451.json",
+      "file": "P10451.json",
+      "sha256": "b86ce37723589cb2b86d26db49321f9c1aa8e1df6fe6b185d628269f01a0ff33"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P10451-3.fasta",
+      "file": "P10451-3.fasta",
+      "sha256": "3d1e982c2d421674ad6d916feba24150aaed0effa1d1585c005180a50262d12b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P10451-4.fasta",
+      "file": "P10451-4.fasta",
+      "sha256": "b5045455c98c4af3d7117389301503c5225d35ce57a77d0fe65904596af499f0"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P10451-5.fasta",
+      "file": "P10451-5.fasta",
+      "sha256": "0c7053d1c591132d5f8566c69fa9d7e5f6729f944412bef0eb32f67c60e8852f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O14907.json",
+      "file": "O14907.json",
+      "sha256": "2aaa38b99a621d63955f8e51a8e52134c2e2b71e22474bc7612aa7b1098fb576"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q02763.json",
+      "file": "Q02763.json",
+      "sha256": "3513516fc3438f076e79f3727b0c83fc4673a83e7a589f911e3a0eee69c5fe27"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q02763-2.fasta",
+      "file": "Q02763-2.fasta",
+      "sha256": "135389009b8bec211f0a6071750cc90fc381b35a343209d7c6a75dadbc69f57c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q02763-3.fasta",
+      "file": "Q02763-3.fasta",
+      "sha256": "055701a5df5b28d37e23872501f88dc3adcf475bd4f748023aef7f397d44e271"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q6N022.json",
+      "file": "Q6N022.json",
+      "sha256": "f19f0e90a7280ac995b7d81a514418c87b254a3809226ece81945108ffde9ca9"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P01135.json",
+      "file": "P01135.json",
+      "sha256": "c37531b9a672ca161247063eaf616b5a3ab4d0580602ec2acd48aefec2553a4e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P01135-2.fasta",
+      "file": "P01135-2.fasta",
+      "sha256": "aabf7b93fa638910862275b34983a7767259e766c7574e0323035c12ec8ddbeb"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P01135-3.fasta",
+      "file": "P01135-3.fasta",
+      "sha256": "1267d73139636e4f0d68056c3e086dc0818eff01a0717b5e0f975fe2561cf68f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P01135-4.fasta",
+      "file": "P01135-4.fasta",
+      "sha256": "1347fd5b72e7b1df55cb1a45c2585fdec906bba06665265dd2c16efba29ac4f6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P01135-5.fasta",
+      "file": "P01135-5.fasta",
+      "sha256": "11aa84dda325e727674fa6bdc84aa770330b1fcf411eaf5a7a5d39a0b6d311ae"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P01137.json",
+      "file": "P01137.json",
+      "sha256": "ed70b9b00ac721ae223dd14c576cd5e8035861a959fe5273a7b24d2806a9d5a9"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P10600.json",
+      "file": "P10600.json",
+      "sha256": "11bc3306947e98596a8676114f30b01e8f08c8809deb806dafa6b7f150f94985"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P10600-2.fasta",
+      "file": "P10600-2.fasta",
+      "sha256": "08e6101236ec6684583f80c7ec9dee847bfb7149dc55a66a9303001019d4b298"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P36897.json",
+      "file": "P36897.json",
+      "sha256": "529439fb5661971bd2f7518021b1b95bceae6516b94281c81d13ca934339cc16"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P36897-2.fasta",
+      "file": "P36897-2.fasta",
+      "sha256": "a6342424a71aef17f966bbeb93d936b893a3ca651a948b5cb3d23f397b39e82c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P36897-3.fasta",
+      "file": "P36897-3.fasta",
+      "sha256": "2035c631bd54a5291a3aa7ba39ab28d086ec20991108c41316cef3e63b05b5f4"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P37173.json",
+      "file": "P37173.json",
+      "sha256": "63322c5cfed740d954038e9edb9c654dd11d399ec96d6876f3ac757899b2981e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P37173-2.fasta",
+      "file": "P37173-2.fasta",
+      "sha256": "bcd419c93bae81c2396bc9ed80a3d31142a418c764bf73e8455bc66d93c281c5"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P37173-3.fasta",
+      "file": "P37173-3.fasta",
+      "sha256": "d88fb19ca95998f0828851332985be634dcf8a89492b2452bf80273a2880ea78"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21980.json",
+      "file": "P21980.json",
+      "sha256": "8e83d2876f4afc7c2e4ebd4c8bf3c76c932b8a9745e46dace95a120a87114c15"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21980-2.fasta",
+      "file": "P21980-2.fasta",
+      "sha256": "d8d3439a386e4184cf471967f931652cc89296503efb8c11fd714976bfb0d60a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P21980-3.fasta",
+      "file": "P21980-3.fasta",
+      "sha256": "1a857f1fc538c80fb71abf6271fd9f4ab9adf3ef23366b445d4e2951aa90a0b6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P04216.json",
+      "file": "P04216.json",
+      "sha256": "8ae118de7a615f4217bb802e43e829ed8225736fa55a2be4c3e902665e94a650"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q495A1.json",
+      "file": "Q495A1.json",
+      "sha256": "b277aec9991ae7e44f4e81549c85890d576e73802ede900cd5dceb383d5a9ce1"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q495A1-2.fasta",
+      "file": "Q495A1-2.fasta",
+      "sha256": "3d49d2543e28bbd2600a16b8da8cf3b0c834a2c4cfd0aafb21db7079ecd2038b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O00206.json",
+      "file": "O00206.json",
+      "sha256": "d392e6d9160840fd5fe8d087e5865ecb216f5c854ad58d36d0e0422f00922937"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O00206-2.fasta",
+      "file": "O00206-2.fasta",
+      "sha256": "8c2dbd20d8eb1823aedd4a6aa16b7644237852cf2564a18a7000a333cfe21bbd"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O00206-3.fasta",
+      "file": "O00206-3.fasta",
+      "sha256": "5c75b7dae9dcf3a14a107f56ac1535d658715a016de4fc02ba94ae5c129ce854"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q86XT9.json",
+      "file": "Q86XT9.json",
+      "sha256": "07be01b914653fcdf1cbf4b7bf7099dcfa79d57e39e38dceff84274d53dcf7f8"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P0DMS9.json",
+      "file": "P0DMS9.json",
+      "sha256": "f0090a833b5e1d7af23fda0573311a8bb7b031f4453291b0a9e4244bc8e9a47c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P0DMS9-2.fasta",
+      "file": "P0DMS9-2.fasta",
+      "sha256": "62274b1b888722be7de69768ce45c9a0ab44aae38260b0c338a59bdb2a88c4a4"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P01375.json",
+      "file": "P01375.json",
+      "sha256": "d3a131417d1262c79b8bd0816c4262912038a62e464dcaaa80d2efbe40da1fb9"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O00220.json",
+      "file": "O00220.json",
+      "sha256": "78abc89e259aba2a5ad637351895bc26dae76c07071d8d412a7354185cb67410"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NP84.json",
+      "file": "Q9NP84.json",
+      "sha256": "f8cfe495948bd52a1a44d7e94975ef4e98560945b7096451c84da650d18d5c59"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NP84-2.fasta",
+      "file": "Q9NP84-2.fasta",
+      "sha256": "b61de2d8efd40301f18ceadba41b789542e2afda4c9e3fb8eacc7b952470c710"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q96RJ3.json",
+      "file": "Q96RJ3.json",
+      "sha256": "ea396ccec05fa29249de58667345ee9dbfc7867a4a4a690e4e30823ab4d21449"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q96RJ3-2.fasta",
+      "file": "Q96RJ3-2.fasta",
+      "sha256": "1d3b085a637967d77c140108c3932896135511ff8a6e389fa441374ade4e696e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P19438.json",
+      "file": "P19438.json",
+      "sha256": "1fb78580780edb6264e9b57198d04a3607ce6a1066af851d707958a6a2db704d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P19438-2.fasta",
+      "file": "P19438-2.fasta",
+      "sha256": "956117f317933fd5c3eb32b9fccc932f7859de211ae930adace2589790724d87"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P19438-4.fasta",
+      "file": "P19438-4.fasta",
+      "sha256": "63d062958052cf277f197a659fc34308068ed225627a4c1e4e80d55bc3df2a7d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P19438-3.fasta",
+      "file": "P19438-3.fasta",
+      "sha256": "df1e21f1f25f3987d01d4015d67bec915993505301f4f018afaf1b9eeb1f3a79"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P19438-5.fasta",
+      "file": "P19438-5.fasta",
+      "sha256": "904c2a4119e7625d6c954be5f6a69d5282856038e936d82755ce532918a74f2c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P20333.json",
+      "file": "P20333.json",
+      "sha256": "bf37d6d596017f8a20d7ae6ba16bea355218d8e0b39a85c9f2eda3c2fe8b5400"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P20333-2.fasta",
+      "file": "P20333-2.fasta",
+      "sha256": "10d099f9c64a96a73ea03de745b5cbf1b8f4140845a8a51258f6478fbc365005"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O75509.json",
+      "file": "O75509.json",
+      "sha256": "f053497c46c2febef76cb55cb09ff5779d55c6c5c6bf43a3a8a5355a343c9268"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P43489.json",
+      "file": "P43489.json",
+      "sha256": "4c6f1a5e4efd315adb46b0bf6e0755894264f7a31043b98d0bac7cac273eb07c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P50591.json",
+      "file": "P50591.json",
+      "sha256": "24abf54684e039e5f127bb003845679c64d2980896d6cc42674a2521a0550e2a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P50591-2.fasta",
+      "file": "P50591-2.fasta",
+      "sha256": "e4299afa4b5027390897cdd9cfbca6922c48537b21b74f9f12fa97695bb04eb5"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O43508.json",
+      "file": "O43508.json",
+      "sha256": "8dc3235ec2df64abc7db9f5f3472da2c02654ed47e0c2e5c33b602b5bdec568b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O43508-2.fasta",
+      "file": "O43508-2.fasta",
+      "sha256": "0ebb7ee108bc861ddc36a83865a05f1c165dea083ec5cd37948377cd913a8f2c"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9Y275.json",
+      "file": "Q9Y275.json",
+      "sha256": "76561d793d5395da8f84d40e616456e760d91e570e301f925b06b9945e21c938"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9Y275-2.fasta",
+      "file": "Q9Y275-2.fasta",
+      "sha256": "a0eb43fb550dbb20f2a031516ab07770fe918633250f23974adedcf3441adfda"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9Y275-3.fasta",
+      "file": "Q9Y275-3.fasta",
+      "sha256": "dd5a93cd5ac91fe7162daa620e2590f7aac76a249629bbe57e03979637838a7b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P23510.json",
+      "file": "P23510.json",
+      "sha256": "adb5b3ed24fc2e4444903f23c698280e42050ef4fd661a492284c0e991420d24"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P23510-2.fasta",
+      "file": "P23510-2.fasta",
+      "sha256": "f53ef6ade41d54289e55473693eeb7a0a34d3e3a12c8941ea3c64f65ef04b25f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NZC2.json",
+      "file": "Q9NZC2.json",
+      "sha256": "1263cf60881d6eed06d34d34a066e5ac79c2efb1e56fde51d46683fbfe854e23"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NZC2-2.fasta",
+      "file": "Q9NZC2-2.fasta",
+      "sha256": "f0ee596a755201bff7a96b56b6070cf0881024c670d19e262ca719498cbca20e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q9NZC2-3.fasta",
+      "file": "Q9NZC2-3.fasta",
+      "sha256": "eb66645edc72b97c90da84d6afa3719409de4c6f71ffb39badfb74b87d6e7231"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P50607.json",
+      "file": "P50607.json",
+      "sha256": "b0d8ec5aaa5992b481544076f144983221849d681027b501299ac30e1a643360"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P50607-2.fasta",
+      "file": "P50607-2.fasta",
+      "sha256": "bbe3c98bcd2297336192bd8f00685f03a1585aed5171e92334e289c2efac088f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q06418.json",
+      "file": "Q06418.json",
+      "sha256": "c9c063e97844377504fa6ac55c346f0bd31ffd77f12a5498bc3fe3e1d29f3358"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O43914.json",
+      "file": "O43914.json",
+      "sha256": "734e7894dda710db93314fc59c6dcd33e7b701edde87114a45786e9a48151bbf"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O43914-2.fasta",
+      "file": "O43914-2.fasta",
+      "sha256": "2651086f2216954a972a0444dd825797073444c5bd8c8f12fbf53fe44f3004cf"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O43914-3.fasta",
+      "file": "O43914-3.fasta",
+      "sha256": "33d3b60579307ae233d2fd28c00c49c375bd96204f28b9bcca1273b8024e7a0b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q6ZN44.json",
+      "file": "Q6ZN44.json",
+      "sha256": "b65cae7bcc1198af9dcfbe14f84f477a5210b7eeb4066bd885d892900ab6d41d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q6ZN44-2.fasta",
+      "file": "Q6ZN44-2.fasta",
+      "sha256": "db98abc2fbfc943eb9197eb70bcf0c669fbd7d7a97341e749f5e5f81ddb1eae4"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q6ZN44-3.fasta",
+      "file": "Q6ZN44-3.fasta",
+      "sha256": "3bfa1b82585da94b31a8998328ffa7f47647be84da738ac77a9892da714b0819"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q8IZJ1.json",
+      "file": "Q8IZJ1.json",
+      "sha256": "34c7370ad28b556cdfe5cff5aada140730b4c8ec0d6ca87c329cf723cbca12c8"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/Q8IZJ1-2.fasta",
+      "file": "Q8IZJ1-2.fasta",
+      "sha256": "33cde2a26dc5d2fa88b003d1da78d055a51ff98be8c3c12e4b99c163fba05afb"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O95185.json",
+      "file": "O95185.json",
+      "sha256": "3cca5174393a8b273391602cb842964af967642afe8f1b89ad04670c42da7b6a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O95185-2.fasta",
+      "file": "O95185-2.fasta",
+      "sha256": "a6e8b0f4c4a5c35c0daf48c9034398d8016d5e0aa685c7029ece7059caa5eb10"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P19320.json",
+      "file": "P19320.json",
+      "sha256": "8e24e0ee1a21fc1d0bc66bd8bd3740c2aef3795b6f779e0b2a8255183a83c1c6"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P19320-2.fasta",
+      "file": "P19320-2.fasta",
+      "sha256": "d11d0b6b9f3f3a19527fafd6387a16e41f74bc728c0e4c8ff11327c1a392d370"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P19320-3.fasta",
+      "file": "P19320-3.fasta",
+      "sha256": "356f7d423314bd8d98b3bd5aa537dcd20598de8d8073b2ffb1ac427c8874e834"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15692.json",
+      "file": "P15692.json",
+      "sha256": "dc8624669d15c99477248bc4203efc6371ab6ca350a37461a03abc5c5e42e1d2"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15692-1.fasta",
+      "file": "P15692-1.fasta",
+      "sha256": "685800c0d6bb82386d4992215d75639638c3fdebbcbe3e558ef6343d64dc9fe7"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15692-2.fasta",
+      "file": "P15692-2.fasta",
+      "sha256": "3f6173b4d8b40d97680aa90d800841d45711c3ab45f30f39c8807707c5a26622"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15692-3.fasta",
+      "file": "P15692-3.fasta",
+      "sha256": "d6e51b6be2021185c063232554b89d620bfed76fe8ab47bcb8b6b3a37cb2fa9e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15692-4.fasta",
+      "file": "P15692-4.fasta",
+      "sha256": "da697e2d84def090aacdb2e2ae5bbec242715f2912a384659543d372120efed4"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15692-5.fasta",
+      "file": "P15692-5.fasta",
+      "sha256": "523361cfd2db778d54eeddb1f605d32d69c55367c44aa08e68b24412afde01ba"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15692-6.fasta",
+      "file": "P15692-6.fasta",
+      "sha256": "9263d3e27e52867ae65c7f45392f17cd81947203d918a65e0cec4d8f8e7fcb8b"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15692-8.fasta",
+      "file": "P15692-8.fasta",
+      "sha256": "b893308749e8d4476260d6f30113ac5bea899cb8510effc82cd0b76983218099"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15692-9.fasta",
+      "file": "P15692-9.fasta",
+      "sha256": "6fa4576df7c2e9df019d7ad5ad4816ca33e11c64985c788821db4da28dde567d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15692-10.fasta",
+      "file": "P15692-10.fasta",
+      "sha256": "e712850d4cf2c40c572ff5e4495bf65981dd34a7b0415d0d9406c9c1d690238a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15692-11.fasta",
+      "file": "P15692-11.fasta",
+      "sha256": "1b2b538267428f784b904fc680435a1bfa95c2cb964b630e5eb9dbdfb205b95e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15692-12.fasta",
+      "file": "P15692-12.fasta",
+      "sha256": "46a90cadb7dce520e78913022327098b9435e1fd9c96ecd1effd55e12c9ec817"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15692-14.fasta",
+      "file": "P15692-14.fasta",
+      "sha256": "a10a9c6c422dd0dc84e0a9379ba5cfc301ddb870f1b4dc28d1fbbc67e5b783e1"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15692-15.fasta",
+      "file": "P15692-15.fasta",
+      "sha256": "f2f2de561e9f4067d660ff574b7abb40fc5d63a803c65858f1fe28114fd0fa4f"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15692-16.fasta",
+      "file": "P15692-16.fasta",
+      "sha256": "bd53d3a07b33ec64e2ba358872da4287c901c0b675d72b9ae5f79853500cf3ef"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15692-17.fasta",
+      "file": "P15692-17.fasta",
+      "sha256": "eb5a30dd45ff68bb9ae88a2edb81d38884c9542eed398ce6d5f6a999d26828d0"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P15692-18.fasta",
+      "file": "P15692-18.fasta",
+      "sha256": "acafed33298ecf74bfb5bc866e52654364ccaf294a7e658485d9974d23fd48e9"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P49765.json",
+      "file": "P49765.json",
+      "sha256": "7ce1929ede90b8190151a6adb3dd00d735d752630157088760c0a5b6b6f9c432"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P49765-2.fasta",
+      "file": "P49765-2.fasta",
+      "sha256": "5c63c859109269406386ac5bab2e694ddf34542988b4a3aea5b684b52462fcd3"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P49767.json",
+      "file": "P49767.json",
+      "sha256": "b76c21b3228756b686476f54e9e02b805cf77b785b21f15bde5b7bdc5f84bbbf"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P09544.json",
+      "file": "P09544.json",
+      "sha256": "ded86f1283f1039c20fe85ed5e53a74613261913ac2cb7c9dc1cb286cc57c488"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P56703.json",
+      "file": "P56703.json",
+      "sha256": "84d346844c64f6105c42a1d74a10524b3c746c3077c1579ec9d54c4475630b32"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P56704.json",
+      "file": "P56704.json",
+      "sha256": "c86eac251e6c9e959c004ab11084a3cb4315d2c744f115c22a4305815e108833"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P56704-2.fasta",
+      "file": "P56704-2.fasta",
+      "sha256": "9dd68f2a6aaf18e6409f2e137ce83a50517eb16a9b407f2c635c5e1b78b80787"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P56705.json",
+      "file": "P56705.json",
+      "sha256": "3d2c0e825cbb9575f25a0e89496b97e5b5d614c608158c7249d534c6e4f4781a"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P56705-2.fasta",
+      "file": "P56705-2.fasta",
+      "sha256": "dea833c0f4ee853a2a32c27424c36ce16e7d9d62f53da1c50af54503460c6b9e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P41221.json",
+      "file": "P41221.json",
+      "sha256": "879fcbe3812f5762095ca9cd83fdda42375f5f6c82b941ddd036f20a1e35ee6d"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P41221-2.fasta",
+      "file": "P41221-2.fasta",
+      "sha256": "6926cd5457fafa97ecc8a3b1c87e52ddb7d5d3e494a76cf26981cd3b2ea5e5e7"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/P56706.json",
+      "file": "P56706.json",
+      "sha256": "980062d34dbdd5e580d329e91edb46dbc65601b9e994a17f5fbf500f2877c09e"
+    },
+    {
+      "url": "https://rest.uniprot.org/uniprotkb/O14904.json",
+      "file": "O14904.json",
+      "sha256": "86c7dc3d9b569b18e8565d88a546a572d00ef796b1a0f428d2b5a252e23a8f0b"
+    }
+  ]
+}

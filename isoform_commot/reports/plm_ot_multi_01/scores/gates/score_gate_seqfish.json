@@ -1,0 +1,24 @@
+{
+  "created_utc": "2026-11-23T11:45:16+00:00",
+  "new": "reports/plm_ot_multi_01/scores/mouse/gene/designs_stage2_input_x_seqfish.csv",
+  "old": "reports/stage2_ppi_03/scores/mouse_A/designs_stage2_input_x_seqfish.csv",
+  "pairs": 790,
+  "same_pairs": true,
+  "same_scored": true,
+  "max_abs_diff": 0.0,
+  "tolerance": 0.0001,
+  "exempt": [
+    {
+      "ligand": "Cd96",
+      "receptor": "Pvr",
+      "gene": "Pvr",
+      "old_accession": "P32507",
+      "reason": "mouse Pvr has no reviewed UniProt entry; expanded Exp2 matched it by synonym to P32507 (NECT2_MOUSE, primary gene Nectin2); in the merged mouse panel Nectin2 itself is present, so the synonym match is rejected and the pair is unscored",
+      "as_recorded": true,
+      "s_raw_old": 0.9956454932689668,
+      "s_raw_new": NaN
+    }
+  ],
+  "exempt_as_recorded": true,
+  "passed": true
+}
