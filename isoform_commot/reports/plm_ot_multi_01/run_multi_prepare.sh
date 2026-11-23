@@ -16,7 +16,8 @@
 set -euo pipefail
 
 PLAN=reports/plm_ot_multi_01/plan.md ; DATASETS=reports/plm_ot_multi_01/datasets.csv
-AMEND=reports/plm_ot_multi_01/amendment_01.md
+AMEND=reports/plm_ot_multi_01/amendment_01.md ; AMEND2=reports/plm_ot_multi_01/amendment_02.md
+EXEMPT=reports/plm_ot_multi_01/score_gate_exempt.csv
 BENCH_ENV=commot-research ; PLM_ENV=plminteract ; CONDA=${CONDA_EXE:-conda}
 CKPT_NAME=danliu1226/PLM-interact-650M-humanV12 ; CKPT_REV=2d0e7fb3deef94efa3f217daccc79092a6a42ceb
 RUNS= ; RES= ; CKPT= ; BASE= ; SMOKE=0 ; SMOKE_PAIRS=6
@@ -43,8 +44,11 @@ else
   [[ -n "$RES" ]] || { echo "--results is required for the main run" >&2; exit 2; }
   [[ -e "$RES" ]] && { echo "$RES exists; use a new --results" >&2; exit 1; }
   git ls-files --error-unmatch "$PLAN" >/dev/null 2>&1 || { echo "$PLAN is not committed" >&2; exit 1; }
-  git ls-files --error-unmatch "$AMEND" >/dev/null 2>&1 || { echo "$AMEND is not committed" >&2; exit 1; }
-  git diff --quiet HEAD -- "$PLAN" "$DATASETS" "$AMEND" || { echo "$PLAN, $DATASETS or $AMEND has uncommitted changes" >&2; exit 1; }
+  for f in "$AMEND" "$AMEND2" "$EXEMPT"; do
+    git ls-files --error-unmatch "$f" >/dev/null 2>&1 || { echo "$f is not committed" >&2; exit 1; }
+  done
+  git diff --quiet HEAD -- "$PLAN" "$DATASETS" "$AMEND" "$AMEND2" "$EXEMPT" \
+    || { echo "plan, datasets, amendments or exempt list have uncommitted changes" >&2; exit 1; }
   LIMIT=(); SMOKE_KEYS=""; SMOKE_FLAG=()
 fi
 PLAN_COMMIT=$(git log -1 --format=%H -- "$PLAN" 2>/dev/null || true); PLAN_COMMIT=${PLAN_COMMIT:-none}
@@ -147,11 +151,13 @@ done
 
 log "5/7 score gate: raw V12 scores of the 4 seen datasets vs their committed scores (<= 1e-4)"
 if [[ $SMOKE -eq 1 ]]; then log "   smoke: not applied (6 pairs per species)"; else
+  failed=""   # amendment_02: all 4 datasets are checked before stopping; listed pairs via $EXEMPT
   while IFS=$'\t' read -r -u 3 key species group input genes db ref refcol old; do
-    run "$BENCH_ENV" python plm_ot_multi.py score-gate --new-designs "$RES/$species/gene/designs_$(basename "$input").csv" \
-        --old-designs "$old" --output "$RES/gates/score_gate_$key.json" | tee -a "$RUNS/run.log" \
-      || { echo "score gate ($key) failed" >&2; exit 1; }
+    if ! run "$BENCH_ENV" python plm_ot_multi.py score-gate --new-designs "$RES/$species/gene/designs_$(basename "$input").csv" \
+        --old-designs "$old" --exempt "$EXEMPT" --key "$key" --output "$RES/gates/score_gate_$key.json" \
+        2>> "$RUNS/logs/score_gate.log" | tee -a "$RUNS/run.log"; then failed="$failed $key"; fi
   done 3< <(run "$BENCH_ENV" python plm_ot_multi.py list --datasets "$DATASETS" --group seen --available "$RES/availability.json")
+  [[ -z "$failed" ]] || { echo "score gate failed for:$failed (see $RES/gates/ and logs/score_gate.log)" >&2; exit 1; }
 fi
 
 log "6/7 new S': UniProt isoforms, isoform combinations, V12 scores, S' (canonical gate <= 1e-4)"

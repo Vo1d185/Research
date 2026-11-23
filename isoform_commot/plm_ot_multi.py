@@ -6,7 +6,8 @@ Four conditions per dataset, all with eps 0.2, rho 1, cutoff 363.0757 um:
   raw_s       our cost with the raw V12 score, beta 1   (sprime_ot.py case collapse_raw)
   new_sprime  our cost with new S' (isoform level)      (sprime_ot.py case iso_sprime)
 
-  score-gate  raw V12 scores of this run vs the committed scores of Exp2 / expanded Exp2 (|diff| <= 1e-4)
+  score-gate  raw V12 scores of this run vs the committed scores of Exp2 / expanded Exp2 (|diff| <= 1e-4;
+              pairs in score_gate_exempt.csv must show the recorded change, amendment_02)
   gate        no_s vs the committed no-S receptor table of Exp2 / expanded Exp2 (|diff| <= 1e-12)
   summarise   per-dataset tables and the pooled decisions (plan section 5)
 
@@ -51,16 +52,38 @@ def load_datasets(path):
 
 # ------------------------------------------------------------------ gates
 def score_gate(args):
+    """Same LR pairs, same set of scored pairs, |diff| <= 1e-4. amendment_02: pairs listed for this dataset in
+    --exempt (key,ligand,receptor,gene,old_accession,reason) must show exactly the recorded change (scored before,
+    unscored now, because the gene's synonym match is rejected in the merged panel); they are reported and left out of
+    the comparison. Any other difference still fails."""
     new, old = pd.read_csv(args.new_designs), pd.read_csv(args.old_designs)
     m = new.merge(old, on=['ligand', 'receptor'], suffixes=('_new', '_old'), validate='one_to_one')
     same_pairs = len(m) == len(new) == len(old)
+    exempt, exempt_ok = [], True
+    if getattr(args, 'exempt', None):
+        check(args.key, '--key is needed with --exempt')
+        ex = pd.read_csv(args.exempt, dtype=str)
+        check({'key', 'ligand', 'receptor', 'gene', 'old_accession', 'reason'} <= set(ex) and ex.reason.notna().all(),
+              'exempt list needs key,ligand,receptor,gene,old_accession,reason')
+        ex = ex[ex.key == args.key]
+        for r in ex.itertuples(index=False):
+            hit = m[(m.ligand == r.ligand) & (m.receptor == r.receptor)]
+            ok = len(hit) == 1 and bool(hit.s_raw_old.notna().iloc[0]) and bool(hit.s_raw_new.isna().iloc[0])
+            exempt_ok &= ok
+            exempt.append(dict(ligand=r.ligand, receptor=r.receptor, gene=r.gene, old_accession=r.old_accession,
+                               reason=r.reason, as_recorded=ok,
+                               s_raw_old=float(hit.s_raw_old.iloc[0]) if len(hit) == 1 else None,
+                               s_raw_new=float(hit.s_raw_new.iloc[0]) if len(hit) == 1 else None))
+        keys = set(zip(ex.ligand, ex.receptor))
+        m = m[[k not in keys for k in zip(m.ligand, m.receptor)]]
     same_scored = bool((m.s_raw_new.isna() == m.s_raw_old.isna()).all())
     diff = float((m.s_raw_new - m.s_raw_old).abs().max())
-    passed = same_pairs and same_scored and diff <= SCORE_TOL
+    passed = same_pairs and same_scored and diff <= SCORE_TOL and exempt_ok
     write_json(args.output, dict(created_utc=now(), new=args.new_designs, old=args.old_designs, pairs=int(len(m)),
                                  same_pairs=same_pairs, same_scored=same_scored, max_abs_diff=diff,
-                                 tolerance=SCORE_TOL, passed=passed))
-    print(f'score gate {Path(args.new_designs).name}: pairs {len(m)}, max |diff| {diff:.2e}', 'passed' if passed else 'FAILED')
+                                 tolerance=SCORE_TOL, exempt=exempt, exempt_as_recorded=exempt_ok, passed=passed))
+    print(f'score gate {Path(args.new_designs).name}: pairs {len(m)} (+{len(exempt)} exempt), max |diff| {diff:.2e}',
+          'passed' if passed else 'FAILED')
     check(passed, 'score gate failed; stop')
 
 
@@ -202,6 +225,7 @@ def parser():
     s = sub.add_parser('score-gate')
     for k in ('new-designs', 'old-designs', 'output'):
         s.add_argument('--' + k, required=True)
+    s.add_argument('--exempt', help='score_gate_exempt.csv (amendment_02)'); s.add_argument('--key')
     g = sub.add_parser('gate')
     for k in ('runs', 'reference', 'output'):
         g.add_argument('--' + k, required=True)

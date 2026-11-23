@@ -14,15 +14,18 @@
 - 网络:cf.10xgenomics.com、zenodo.org、rest.uniprot.org
 - 命令行 `curl`(10x 文件用 curl 下载,见 [`amendment_01.md`](amendment_01.md))
 
-修订:[`amendment_01.md`](amendment_01.md)(10x 文件的下载方式;更正计划第 0 节关于 sprime_ot_01 的说明)。正式运行要求它已提交且未改动。
+修订:[`amendment_01.md`](amendment_01.md)(10x 文件的下载方式;更正计划第 0 节关于 sprime_ot_01 的说明);
+[`amendment_02.md`](amendment_02.md)(分数门槛:Klk6–F2r、Cd96–Pvr 的映射变化,列在 [`score_gate_exempt.csv`](score_gate_exempt.csv))。
+正式运行要求这三个文件已提交且未改动。
 
 ## 顺序
 
 ```bash
 cd /home/liu/Research/isoform_commot
-git log -1 --format=%H -- reports/plm_ot_multi_01/plan.md reports/plm_ot_multi_01/amendment_01.md && \
+git log -1 --format=%H -- reports/plm_ot_multi_01/ && \
   git diff --quiet HEAD -- reports/plm_ot_multi_01/plan.md reports/plm_ot_multi_01/datasets.csv \
-    reports/plm_ot_multi_01/amendment_01.md && echo plan-clean
+    reports/plm_ot_multi_01/amendment_01.md reports/plm_ot_multi_01/amendment_02.md \
+    reports/plm_ot_multi_01/score_gate_exempt.csv && echo plan-clean
 
 # 1. 第 1 步冒烟(3 套新数据;每个物种打 6 对;门槛只记录)
 bash reports/plm_ot_multi_01/run_multi_prepare.sh --smoke --runs analysis_multi_prep_smoke \
@@ -46,7 +49,7 @@ git add reports/plm_ot_multi_01/summary && git commit -m "plm_ot_multi_01: step 
 ## 停止条件(脚本自动停)
 
 - 单元测试没有全部通过。
-- 第 1 步:分数门槛(4 套已看过数据的原始 S 与已提交值之差 > 1e-4);canonical 门槛(> 1e-4);canonical 序列与基因层打分所用序列不同。
+- 第 1 步:分数门槛(4 套已看过数据的原始 S 与已提交值之差 > 1e-4,或有分数的配对集合不同;`score_gate_exempt.csv` 列出的配对除外,见修订 02);canonical 门槛(> 1e-4);canonical 序列与基因层打分所用序列不同。
 - 第 2 步:回归门槛(4 套已看过数据的\"无 S\"与已提交受体表之差 > 1e-12,或受体集合不同)。
 
 某套新数据下载或准备失败**不会**停止,会记入 `scores/availability.json`;第 2 步某个条件求解失败也不会停止,会在汇总中列为排除。
@@ -54,6 +57,7 @@ git add reports/plm_ot_multi_01/summary && git commit -m "plm_ot_multi_01: step 
 
 ## 汇报时请附上
 
+- 第 1 步(修订 02):两个物种 `protein_map.csv` 中 `via synonym` 的映射、`proteins_candidates.csv` 中被拒绝的映射
 - 第 1 步:`scores/availability.json`、`scores/data_report.json`、`scores/gates/*.json`、`scores/{mouse,human}/combo/score_report.json` 中的 `canonical_gate`
 - 第 2 步:`summary/decisions.json` 中 `undetermined`、`excluded`、`pooled.decision_new` 的 D1–D5、`summary/M_per_dataset.csv`
 - 各条件的迭代次数与是否到上限(`summary/cases/*.json`)、两步的运行时间、每一步的 commit 号

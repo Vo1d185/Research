@@ -1,0 +1,4 @@
+key,ligand,receptor,gene,old_accession,reason
+post,Klk6,F2r,Klk6,P15947,"mouse Klk6 has no reviewed UniProt entry; Exp2 matched it by synonym to P15947 (KLK1_MOUSE, primary gene Klk1); in the merged mouse panel Klk1 itself is present, so the synonym match is rejected and the pair is unscored"
+ant,Klk6,F2r,Klk6,P15947,"same as post"
+seqfish,Cd96,Pvr,Pvr,P32507,"mouse Pvr has no reviewed UniProt entry; expanded Exp2 matched it by synonym to P32507 (NECT2_MOUSE, primary gene Nectin2); in the merged mouse panel Nectin2 itself is present, so the synonym match is rejected and the pair is unscored"

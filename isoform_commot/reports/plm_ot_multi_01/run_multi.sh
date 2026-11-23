@@ -11,7 +11,8 @@
 set -euo pipefail
 
 PLAN=reports/plm_ot_multi_01/plan.md ; DATASETS=reports/plm_ot_multi_01/datasets.csv
-AMEND=reports/plm_ot_multi_01/amendment_01.md
+AMEND=reports/plm_ot_multi_01/amendment_01.md ; AMEND2=reports/plm_ot_multi_01/amendment_02.md
+EXEMPT=reports/plm_ot_multi_01/score_gate_exempt.csv
 BENCH_ENV=commot-research ; CONDA=${CONDA_EXE:-conda}
 RUNS= ; RES= ; JOBS=8 ; SMOKE=0 ; RESUME=0 ; WALL=0
 SCORES=reports/plm_ot_multi_01/scores ; SPARSE_MIN_SPOTS=15000
@@ -31,8 +32,11 @@ else
   [[ -n "$RES" ]] || { echo "--results is required for the main run" >&2; exit 2; }
   [[ -e "$RES" ]] && { echo "$RES exists; use a new --results" >&2; exit 1; }
   git ls-files --error-unmatch "$PLAN" >/dev/null 2>&1 || { echo "$PLAN is not committed" >&2; exit 1; }
-  git ls-files --error-unmatch "$AMEND" >/dev/null 2>&1 || { echo "$AMEND is not committed" >&2; exit 1; }
-  git diff --quiet HEAD -- "$PLAN" "$DATASETS" "$AMEND" || { echo "$PLAN, $DATASETS or $AMEND has uncommitted changes" >&2; exit 1; }
+  for f in "$AMEND" "$AMEND2" "$EXEMPT"; do
+    git ls-files --error-unmatch "$f" >/dev/null 2>&1 || { echo "$f is not committed" >&2; exit 1; }
+  done
+  git diff --quiet HEAD -- "$PLAN" "$DATASETS" "$AMEND" "$AMEND2" "$EXEMPT" \
+    || { echo "plan, datasets, amendments or exempt list have uncommitted changes" >&2; exit 1; }
   git ls-files --error-unmatch "$SCORES/availability.json" >/dev/null 2>&1 || { echo "step 1 results are not committed" >&2; exit 1; }
   NITER=50000
 fi

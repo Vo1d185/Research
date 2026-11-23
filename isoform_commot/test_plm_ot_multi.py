@@ -202,6 +202,36 @@ class Summary(unittest.TestCase):
         with self.assertRaises(Exception):
             pm.score_gate(argparse.Namespace(new_designs=str(tmp/'bad.csv'), old_designs=str(tmp/'old.csv'), output=str(tmp/'s2.json')))
 
+    def test_score_gate_exempt(self):
+        tmp = Path(tempfile.mkdtemp())
+        old = pd.DataFrame(dict(ligand=['L1', 'L2', 'L3'], receptor=['R1', 'R2', 'R3'], s_raw=[0.5, 0.9, np.nan]))
+        old.to_csv(tmp/'old.csv', index=False)
+        old.assign(s_raw=[0.5, np.nan, np.nan]).to_csv(tmp/'new.csv', index=False)
+        ex = pd.DataFrame(dict(key=['a', 'b'], ligand=['L2', 'L1'], receptor=['R2', 'R1'], gene=['R2', 'L1'],
+                               old_accession=['P1', 'P2'], reason=['synonym rejected', 'other dataset']))
+        ex.to_csv(tmp/'ex.csv', index=False)
+        ns = lambda new, key, out: argparse.Namespace(new_designs=str(tmp/new), old_designs=str(tmp/'old.csv'),
+                                                      output=str(tmp/out), exempt=str(tmp/'ex.csv'), key=key)
+        with self.assertRaises(Exception):          # without the list the change fails
+            pm.score_gate(argparse.Namespace(new_designs=str(tmp/'new.csv'), old_designs=str(tmp/'old.csv'),
+                                             output=str(tmp/'s0.json')))
+        pm.score_gate(ns('new.csv', 'a', 's1.json'))                     # recorded change: passes
+        r = json.loads((tmp/'s1.json').read_text())
+        self.assertTrue(r['passed']); self.assertEqual(r['pairs'], 2); self.assertEqual(r['exempt'][0]['s_raw_old'], 0.9)
+        with self.assertRaises(Exception):          # exemption of another dataset does not apply
+            pm.score_gate(ns('new.csv', 'b', 's2.json'))
+        old.assign(s_raw=[0.5, 0.9, np.nan]).to_csv(tmp/'same.csv', index=False)
+        with self.assertRaises(Exception):          # listed pair that did not change: not as recorded
+            pm.score_gate(ns('same.csv', 'a', 's3.json'))
+        old.assign(s_raw=[0.6, np.nan, np.nan]).to_csv(tmp/'bad.csv', index=False)
+        with self.assertRaises(Exception):          # any other difference still fails
+            pm.score_gate(ns('bad.csv', 'a', 's4.json'))
+
+    def test_exempt_file(self):
+        ex = pd.read_csv(Path(__file__).parent/'reports'/'plm_ot_multi_01'/'score_gate_exempt.csv', dtype=str)
+        self.assertEqual(sorted(zip(ex.key, ex.ligand, ex.receptor)),
+                         [('ant', 'Klk6', 'F2r'), ('post', 'Klk6', 'F2r'), ('seqfish', 'Cd96', 'Pvr')])
+
     def test_registry_file(self):
         ds = pm.load_datasets(Path(__file__).parent/'reports'/'plm_ot_multi_01'/'datasets.csv')
         self.assertEqual(len(ds), 22)
