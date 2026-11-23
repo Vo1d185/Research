@@ -1,0 +1,2539 @@
+{
+  "created_utc": "2026-11-23T12:27:19+00:00",
+  "plan": "reports/plm_ot_multi_01/plan.md",
+  "top_tf": 10,
+  "n_boot": 2000,
+  "seed": 1,
+  "decision_group": "decision_new",
+  "undetermined": false,
+  "excluded": {},
+  "per_dataset": {
+    "post": {
+      "species": "mouse",
+      "group": "seen",
+      "cluster": "mouse_sagittal_posterior",
+      "status": {
+        "commot": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 10.6,
+          "total_transport": 43124.75680918353
+        },
+        "no_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 4598429,
+          "rows": 540,
+          "seconds": 6.3,
+          "total_transport": 42651.51965778766
+        },
+        "raw_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 4598429,
+          "rows": 540,
+          "seconds": 6.2,
+          "total_transport": 16984.45216821999
+        },
+        "new_sprime": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 15582877,
+          "rows": 1583,
+          "seconds": 25.1,
+          "total_transport": 22587.18758545924
+        }
+      },
+      "failed": [],
+      "receptors": 138,
+      "M": {
+        "commot": 0.08923093789181774,
+        "no_s": 0.09597255653016923,
+        "raw_s": 0.10442429859343144,
+        "new_sprime": 0.1046698591731945
+      },
+      "paired": {
+        "D1_raw_s_vs_no_s": {
+          "delta": 0.008451742063262213
+        },
+        "D2_new_sprime_vs_no_s": {
+          "delta": 0.00869730264302527
+        },
+        "D3_new_sprime_vs_raw_s": {
+          "delta": 0.00024556057976305964
+        },
+        "D4_raw_s_vs_commot": {
+          "delta": 0.015193360701613708
+        },
+        "D5_new_sprime_vs_commot": {
+          "delta": 0.01543892128137677
+        },
+        "no_s_vs_commot": {
+          "delta": 0.006741618638351496
+        }
+      }
+    },
+    "ant": {
+      "species": "mouse",
+      "group": "seen",
+      "cluster": "mouse_sagittal_anterior",
+      "status": {
+        "commot": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 12.0,
+          "total_transport": 52436.49661903826
+        },
+        "no_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 5170025,
+          "rows": 576,
+          "seconds": 6.1,
+          "total_transport": 51010.041059822055
+        },
+        "raw_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 5170025,
+          "rows": 576,
+          "seconds": 7.3,
+          "total_transport": 18311.487236828998
+        },
+        "new_sprime": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 18308586,
+          "rows": 1622,
+          "seconds": 28.8,
+          "total_transport": 27523.9401253317
+        }
+      },
+      "failed": [],
+      "receptors": 149,
+      "M": {
+        "commot": 0.08449255155082296,
+        "no_s": 0.08637005607596894,
+        "raw_s": 0.0868365783176589,
+        "new_sprime": 0.09437688044702511
+      },
+      "paired": {
+        "D1_raw_s_vs_no_s": {
+          "delta": 0.00046652224168994695
+        },
+        "D2_new_sprime_vs_no_s": {
+          "delta": 0.008006824371056175
+        },
+        "D3_new_sprime_vs_raw_s": {
+          "delta": 0.007540302129366228
+        },
+        "D4_raw_s_vs_commot": {
+          "delta": 0.0023440267668359267
+        },
+        "D5_new_sprime_vs_commot": {
+          "delta": 0.009884328896202155
+        },
+        "no_s_vs_commot": {
+          "delta": 0.001877504525145981
+        }
+      }
+    },
+    "breast": {
+      "species": "human",
+      "group": "seen",
+      "cluster": "human_breast_block_a",
+      "status": {
+        "commot": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 10.2,
+          "total_transport": 38182.49882757288
+        },
+        "no_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 6023354,
+          "rows": 523,
+          "seconds": 8.1,
+          "total_transport": 34456.513819742635
+        },
+        "raw_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 6023354,
+          "rows": 523,
+          "seconds": 8.6,
+          "total_transport": 21766.155227367253
+        },
+        "new_sprime": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 53526990,
+          "rows": 2652,
+          "seconds": 94.1,
+          "total_transport": 10668.084637672437
+        }
+      },
+      "failed": [],
+      "receptors": 164,
+      "M": {
+        "commot": 0.09508195755613484,
+        "no_s": 0.10544478685534028,
+        "raw_s": 0.10681571132661001,
+        "new_sprime": 0.11037359554301933
+      },
+      "paired": {
+        "D1_raw_s_vs_no_s": {
+          "delta": 0.0013709244712697439
+        },
+        "D2_new_sprime_vs_no_s": {
+          "delta": 0.004928808687679077
+        },
+        "D3_new_sprime_vs_raw_s": {
+          "delta": 0.0035578842164093326
+        },
+        "D4_raw_s_vs_commot": {
+          "delta": 0.011733753770475171
+        },
+        "D5_new_sprime_vs_commot": {
+          "delta": 0.015291637986884507
+        },
+        "no_s_vs_commot": {
+          "delta": 0.010362829299205428
+        }
+      }
+    },
+    "seqfish": {
+      "species": "mouse",
+      "group": "seen",
+      "cluster": "mouse_sscortex_seqfish",
+      "status": {
+        "commot": {
+          "error": "",
+          "niter": 81,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 26.1,
+          "total_transport": 16086.377994542578
+        },
+        "no_s": {
+          "error": "",
+          "niter": 51,
+          "cap_reached": false,
+          "entries": 5277208,
+          "rows": 791,
+          "seconds": 10.8,
+          "total_transport": 10636.523393442967
+        },
+        "raw_s": {
+          "error": "",
+          "niter": 51,
+          "cap_reached": false,
+          "entries": 5277208,
+          "rows": 791,
+          "seconds": 16.6,
+          "total_transport": 5554.958351763407
+        },
+        "new_sprime": {
+          "error": "",
+          "niter": 51,
+          "cap_reached": false,
+          "entries": 9667828,
+          "rows": 1382,
+          "seconds": 22.3,
+          "total_transport": 7551.52438135909
+        }
+      },
+      "failed": [],
+      "receptors": 173,
+      "M": {
+        "commot": 0.027423002889961242,
+        "no_s": 0.043051286068505425,
+        "raw_s": 0.05379258123883968,
+        "new_sprime": 0.04778973197213016
+      },
+      "paired": {
+        "D1_raw_s_vs_no_s": {
+          "delta": 0.01074129517033425
+        },
+        "D2_new_sprime_vs_no_s": {
+          "delta": 0.004738445903624741
+        },
+        "D3_new_sprime_vs_raw_s": {
+          "delta": -0.00600284926670951
+        },
+        "D4_raw_s_vs_commot": {
+          "delta": 0.026369578348878434
+        },
+        "D5_new_sprime_vs_commot": {
+          "delta": 0.02036672908216892
+        },
+        "no_s_vs_commot": {
+          "delta": 0.015628283178544186
+        }
+      }
+    },
+    "slideseq": {
+      "species": "mouse",
+      "group": "new",
+      "cluster": "mouse_hippocampus_slideseq",
+      "status": {
+        "commot": {
+          "error": "",
+          "niter": 51,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 165.9,
+          "total_transport": 37965.98271515346
+        },
+        "no_s": {
+          "error": "",
+          "niter": 31,
+          "cap_reached": false,
+          "entries": 9969942,
+          "rows": 45,
+          "seconds": 21.6,
+          "total_transport": 13922.448404459794
+        },
+        "raw_s": {
+          "error": "",
+          "niter": 31,
+          "cap_reached": false,
+          "entries": 9969942,
+          "rows": 45,
+          "seconds": 17.1,
+          "total_transport": 4792.104850915613
+        },
+        "new_sprime": {
+          "error": "",
+          "niter": 31,
+          "cap_reached": false,
+          "entries": 11902223,
+          "rows": 208,
+          "seconds": 21.6,
+          "total_transport": 6157.474790821872
+        }
+      },
+      "failed": [],
+      "receptors": 4,
+      "M": {
+        "commot": 0.0054571806217958,
+        "no_s": 0.029263717180249928,
+        "raw_s": 0.03308967880555343,
+        "new_sprime": 0.0333963351303746
+      },
+      "paired": {
+        "D1_raw_s_vs_no_s": {
+          "delta": 0.0038259616253034988
+        },
+        "D2_new_sprime_vs_no_s": {
+          "delta": 0.004132617950124676
+        },
+        "D3_new_sprime_vs_raw_s": {
+          "delta": 0.0003066563248211768
+        },
+        "D4_raw_s_vs_commot": {
+          "delta": 0.027632498183757626
+        },
+        "D5_new_sprime_vs_commot": {
+          "delta": 0.027939154508578798
+        },
+        "no_s_vs_commot": {
+          "delta": 0.023806536558454126
+        }
+      }
+    },
+    "m_post2": {
+      "species": "mouse",
+      "group": "new",
+      "cluster": "mouse_sagittal_posterior",
+      "status": {
+        "commot": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 9.4,
+          "total_transport": 39594.279492779926
+        },
+        "no_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 4090245,
+          "rows": 520,
+          "seconds": 5.8,
+          "total_transport": 39088.6119898844
+        },
+        "raw_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 4090245,
+          "rows": 520,
+          "seconds": 5.5,
+          "total_transport": 15633.735171566439
+        },
+        "new_sprime": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 14054785,
+          "rows": 1557,
+          "seconds": 23.8,
+          "total_transport": 20545.21933889696
+        }
+      },
+      "failed": [],
+      "receptors": 136,
+      "M": {
+        "commot": 0.08419361964995964,
+        "no_s": 0.09181876903679805,
+        "raw_s": 0.09996049692900716,
+        "new_sprime": 0.09933630532381231
+      },
+      "paired": {
+        "D1_raw_s_vs_no_s": {
+          "delta": 0.008141727892209127
+        },
+        "D2_new_sprime_vs_no_s": {
+          "delta": 0.007517536287014283
+        },
+        "D3_new_sprime_vs_raw_s": {
+          "delta": -0.0006241916051948457
+        },
+        "D4_raw_s_vs_commot": {
+          "delta": 0.015766877279047527
+        },
+        "D5_new_sprime_vs_commot": {
+          "delta": 0.015142685673852678
+        },
+        "no_s_vs_commot": {
+          "delta": 0.007625149386838398
+        }
+      }
+    },
+    "m_ant2": {
+      "species": "mouse",
+      "group": "new",
+      "cluster": "mouse_sagittal_anterior",
+      "status": {
+        "commot": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 10.4,
+          "total_transport": 45147.853046973694
+        },
+        "no_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 4414000,
+          "rows": 528,
+          "seconds": 9.1,
+          "total_transport": 43846.71053638435
+        },
+        "raw_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 4414000,
+          "rows": 528,
+          "seconds": 6.0,
+          "total_transport": 16005.608488595983
+        },
+        "new_sprime": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 15685183,
+          "rows": 1494,
+          "seconds": 25.3,
+          "total_transport": 23420.28655622485
+        }
+      },
+      "failed": [],
+      "receptors": 140,
+      "M": {
+        "commot": 0.08642931636635431,
+        "no_s": 0.08514576023559199,
+        "raw_s": 0.08713964118735783,
+        "new_sprime": 0.09273020765387083
+      },
+      "paired": {
+        "D1_raw_s_vs_no_s": {
+          "delta": 0.001993880951765848
+        },
+        "D2_new_sprime_vs_no_s": {
+          "delta": 0.007584447418278841
+        },
+        "D3_new_sprime_vs_raw_s": {
+          "delta": 0.005590566466512993
+        },
+        "D4_raw_s_vs_commot": {
+          "delta": 0.0007103248210035105
+        },
+        "D5_new_sprime_vs_commot": {
+          "delta": 0.006300891287516505
+        },
+        "no_s_vs_commot": {
+          "delta": -0.0012835561307623377
+        }
+      }
+    },
+    "m_brain": {
+      "species": "mouse",
+      "group": "new",
+      "cluster": "mouse_coronal_a",
+      "status": {
+        "commot": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 13.6,
+          "total_transport": 56268.09425903775
+        },
+        "no_s": {
+          "error": "",
+          "niter": 31,
+          "cap_reached": false,
+          "entries": 5494315,
+          "rows": 624,
+          "seconds": 9.8,
+          "total_transport": 55982.85272623315
+        },
+        "raw_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 5494315,
+          "rows": 624,
+          "seconds": 7.9,
+          "total_transport": 20347.684038530053
+        },
+        "new_sprime": {
+          "error": "",
+          "niter": 31,
+          "cap_reached": false,
+          "entries": 19081750,
+          "rows": 1665,
+          "seconds": 35.5,
+          "total_transport": 30215.898962501826
+        }
+      },
+      "failed": [],
+      "receptors": 156,
+      "M": {
+        "commot": 0.05870195334059481,
+        "no_s": 0.06675930804823157,
+        "raw_s": 0.06941688711453228,
+        "new_sprime": 0.07520001104050056
+      },
+      "paired": {
+        "D1_raw_s_vs_no_s": {
+          "delta": 0.0026575790663007142
+        },
+        "D2_new_sprime_vs_no_s": {
+          "delta": 0.008440702992268984
+        },
+        "D3_new_sprime_vs_raw_s": {
+          "delta": 0.005783123925968269
+        },
+        "D4_raw_s_vs_commot": {
+          "delta": 0.010714933773937462
+        },
+        "D5_new_sprime_vs_commot": {
+          "delta": 0.01649805769990573
+        },
+        "no_s_vs_commot": {
+          "delta": 0.008057354707636747
+        }
+      }
+    },
+    "m_cor1": {
+      "species": "mouse",
+      "group": "new",
+      "cluster": "mouse_coronal_b",
+      "status": {
+        "commot": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 9.1,
+          "total_transport": 38499.20941925568
+        },
+        "no_s": {
+          "error": "",
+          "niter": 31,
+          "cap_reached": false,
+          "entries": 3426420,
+          "rows": 499,
+          "seconds": 7.3,
+          "total_transport": 38008.28117840206
+        },
+        "raw_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 3426420,
+          "rows": 499,
+          "seconds": 4.6,
+          "total_transport": 14167.583497106532
+        },
+        "new_sprime": {
+          "error": "",
+          "niter": 31,
+          "cap_reached": false,
+          "entries": 12812186,
+          "rows": 1499,
+          "seconds": 25.8,
+          "total_transport": 20025.363844733503
+        }
+      },
+      "failed": [],
+      "receptors": 136,
+      "M": {
+        "commot": 0.0317941748274998,
+        "no_s": 0.03513225078205226,
+        "raw_s": 0.03748094933701551,
+        "new_sprime": 0.04109740797663819
+      },
+      "paired": {
+        "D1_raw_s_vs_no_s": {
+          "delta": 0.0023486985549632483
+        },
+        "D2_new_sprime_vs_no_s": {
+          "delta": 0.005965157194585921
+        },
+        "D3_new_sprime_vs_raw_s": {
+          "delta": 0.0036164586396226724
+        },
+        "D4_raw_s_vs_commot": {
+          "delta": 0.005686774509515713
+        },
+        "D5_new_sprime_vs_commot": {
+          "delta": 0.009303233149138387
+        },
+        "no_s_vs_commot": {
+          "delta": 0.003338075954552465
+        }
+      }
+    },
+    "m_cor2": {
+      "species": "mouse",
+      "group": "new",
+      "cluster": "mouse_coronal_b",
+      "status": {
+        "commot": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 8.4,
+          "total_transport": 34074.98214980293
+        },
+        "no_s": {
+          "error": "",
+          "niter": 31,
+          "cap_reached": false,
+          "entries": 2897886,
+          "rows": 482,
+          "seconds": 5.2,
+          "total_transport": 33634.92194175189
+        },
+        "raw_s": {
+          "error": "",
+          "niter": 31,
+          "cap_reached": false,
+          "entries": 2897886,
+          "rows": 482,
+          "seconds": 4.1,
+          "total_transport": 12692.575135510235
+        },
+        "new_sprime": {
+          "error": "",
+          "niter": 31,
+          "cap_reached": false,
+          "entries": 10870713,
+          "rows": 1470,
+          "seconds": 28.2,
+          "total_transport": 17984.121112356745
+        }
+      },
+      "failed": [],
+      "receptors": 129,
+      "M": {
+        "commot": 0.032612042991044886,
+        "no_s": 0.03586405499328873,
+        "raw_s": 0.03753986305251744,
+        "new_sprime": 0.0412400460094933
+      },
+      "paired": {
+        "D1_raw_s_vs_no_s": {
+          "delta": 0.0016758080592287135
+        },
+        "D2_new_sprime_vs_no_s": {
+          "delta": 0.005375991016204577
+        },
+        "D3_new_sprime_vs_raw_s": {
+          "delta": 0.0037001829569758633
+        },
+        "D4_raw_s_vs_commot": {
+          "delta": 0.004927820061472551
+        },
+        "D5_new_sprime_vs_commot": {
+          "delta": 0.008628003018448413
+        },
+        "no_s_vs_commot": {
+          "delta": 0.003252012002243838
+        }
+      }
+    },
+    "m_kidney": {
+      "species": "mouse",
+      "group": "new",
+      "cluster": "mouse_kidney",
+      "status": {
+        "commot": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 5.1,
+          "total_transport": 30060.12776253908
+        },
+        "no_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 3279844,
+          "rows": 535,
+          "seconds": 5.9,
+          "total_transport": 24975.869396508406
+        },
+        "raw_s": {
+          "error": "",
+          "niter": 31,
+          "cap_reached": false,
+          "entries": 3279844,
+          "rows": 535,
+          "seconds": 4.8,
+          "total_transport": 13708.535680842213
+        },
+        "new_sprime": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 6880008,
+          "rows": 1146,
+          "seconds": 13.1,
+          "total_transport": 15375.338455118244
+        }
+      },
+      "failed": [],
+      "receptors": 173,
+      "M": {
+        "commot": 0.049014546938588435,
+        "no_s": 0.04963879384940213,
+        "raw_s": 0.05375647121140892,
+        "new_sprime": 0.05005506178173911
+      },
+      "paired": {
+        "D1_raw_s_vs_no_s": {
+          "delta": 0.004117677362006776
+        },
+        "D2_new_sprime_vs_no_s": {
+          "delta": 0.00041626793233695444
+        },
+        "D3_new_sprime_vs_raw_s": {
+          "delta": -0.003701409429669821
+        },
+        "D4_raw_s_vs_commot": {
+          "delta": 0.004741924272820498
+        },
+        "D5_new_sprime_vs_commot": {
+          "delta": 0.001040514843150676
+        },
+        "no_s_vs_commot": {
+          "delta": 0.0006242469108137206
+        }
+      }
+    },
+    "h_breast2": {
+      "species": "human",
+      "group": "new",
+      "cluster": "human_breast_block_a",
+      "status": {
+        "commot": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 11.5,
+          "total_transport": 34723.4945906326
+        },
+        "no_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 5557993,
+          "rows": 492,
+          "seconds": 7.8,
+          "total_transport": 31402.518559148473
+        },
+        "raw_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 5557993,
+          "rows": 492,
+          "seconds": 8.0,
+          "total_transport": 20141.855946322565
+        },
+        "new_sprime": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 50180293,
+          "rows": 2416,
+          "seconds": 87.8,
+          "total_transport": 9764.30519845639
+        }
+      },
+      "failed": [],
+      "receptors": 158,
+      "M": {
+        "commot": 0.09046497925266722,
+        "no_s": 0.10203576823735046,
+        "raw_s": 0.10386468372430183,
+        "new_sprime": 0.10705914731751558
+      },
+      "paired": {
+        "D1_raw_s_vs_no_s": {
+          "delta": 0.0018289154869513898
+        },
+        "D2_new_sprime_vs_no_s": {
+          "delta": 0.005023379080165147
+        },
+        "D3_new_sprime_vs_raw_s": {
+          "delta": 0.003194463593213757
+        },
+        "D4_raw_s_vs_commot": {
+          "delta": 0.013399704471634603
+        },
+        "D5_new_sprime_vs_commot": {
+          "delta": 0.01659416806484836
+        },
+        "no_s_vs_commot": {
+          "delta": 0.011570788984683214
+        }
+      }
+    },
+    "h_heart": {
+      "species": "human",
+      "group": "new",
+      "cluster": "human_heart",
+      "status": {
+        "commot": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 1.2,
+          "total_transport": 14506.393049956903
+        },
+        "no_s": {
+          "error": "",
+          "niter": 31,
+          "cap_reached": false,
+          "entries": 597699,
+          "rows": 88,
+          "seconds": 1.3,
+          "total_transport": 13341.444176545936
+        },
+        "raw_s": {
+          "error": "",
+          "niter": 31,
+          "cap_reached": false,
+          "entries": 597699,
+          "rows": 88,
+          "seconds": 1.3,
+          "total_transport": 10944.966460277363
+        },
+        "new_sprime": {
+          "error": "",
+          "niter": 31,
+          "cap_reached": false,
+          "entries": 6417609,
+          "rows": 737,
+          "seconds": 13.5,
+          "total_transport": 4310.474494191416
+        }
+      },
+      "failed": [],
+      "receptors": 29,
+      "M": {
+        "commot": 0.027516686527384936,
+        "no_s": 0.021203677629072097,
+        "raw_s": 0.022285906782055335,
+        "new_sprime": 0.02128921527108484
+      },
+      "paired": {
+        "D1_raw_s_vs_no_s": {
+          "delta": 0.0010822291529832316
+        },
+        "D2_new_sprime_vs_no_s": {
+          "delta": 8.553764201273344e-05
+        },
+        "D3_new_sprime_vs_raw_s": {
+          "delta": -0.0009966915109704988
+        },
+        "D4_raw_s_vs_commot": {
+          "delta": -0.005230779745329602
+        },
+        "D5_new_sprime_vs_commot": {
+          "delta": -0.006227471256300101
+        },
+        "no_s_vs_commot": {
+          "delta": -0.006313008898312834
+        }
+      }
+    },
+    "h_lymph": {
+      "species": "human",
+      "group": "new",
+      "cluster": "human_lymph_node",
+      "status": {
+        "commot": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 16.0,
+          "total_transport": 50415.55117188739
+        },
+        "no_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 9126390,
+          "rows": 522,
+          "seconds": 18.8,
+          "total_transport": 47093.02399239527
+        },
+        "raw_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 9126390,
+          "rows": 522,
+          "seconds": 13.4,
+          "total_transport": 30237.276068767907
+        },
+        "new_sprime": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 73133908,
+          "rows": 2546,
+          "seconds": 127.7,
+          "total_transport": 17342.822090329675
+        }
+      },
+      "failed": [],
+      "receptors": 175,
+      "M": {
+        "commot": 0.07438876768794095,
+        "no_s": 0.0752213073544784,
+        "raw_s": 0.07648976298797901,
+        "new_sprime": 0.07707702107266834
+      },
+      "paired": {
+        "D1_raw_s_vs_no_s": {
+          "delta": 0.001268455633500616
+        },
+        "D2_new_sprime_vs_no_s": {
+          "delta": 0.001855713718189947
+        },
+        "D3_new_sprime_vs_raw_s": {
+          "delta": 0.0005872580846893309
+        },
+        "D4_raw_s_vs_commot": {
+          "delta": 0.0021009953000380704
+        },
+        "D5_new_sprime_vs_commot": {
+          "delta": 0.0026882533847274017
+        },
+        "no_s_vs_commot": {
+          "delta": 0.0008325396665374545
+        }
+      }
+    },
+    "h_brain1": {
+      "species": "human",
+      "group": "new",
+      "cluster": "human_brain",
+      "status": {
+        "commot": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 7.7,
+          "total_transport": 29937.20602353206
+        },
+        "no_s": {
+          "error": "",
+          "niter": 31,
+          "cap_reached": false,
+          "entries": 2504104,
+          "rows": 328,
+          "seconds": 3.6,
+          "total_transport": 30242.14419052381
+        },
+        "raw_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 2504104,
+          "rows": 328,
+          "seconds": 2.6,
+          "total_transport": 13920.227417271031
+        },
+        "new_sprime": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 12176408,
+          "rows": 1371,
+          "seconds": 20.1,
+          "total_transport": 17455.781895291813
+        }
+      },
+      "failed": [],
+      "receptors": 84,
+      "M": {
+        "commot": 0.03485137697151373,
+        "no_s": 0.0399989897260123,
+        "raw_s": 0.04065130223327177,
+        "new_sprime": 0.04034512731773766
+      },
+      "paired": {
+        "D1_raw_s_vs_no_s": {
+          "delta": 0.0006523125072594759
+        },
+        "D2_new_sprime_vs_no_s": {
+          "delta": 0.000346137591725366
+        },
+        "D3_new_sprime_vs_raw_s": {
+          "delta": -0.0003061749155341101
+        },
+        "D4_raw_s_vs_commot": {
+          "delta": 0.005799925261758039
+        },
+        "D5_new_sprime_vs_commot": {
+          "delta": 0.0054937503462239275
+        },
+        "no_s_vs_commot": {
+          "delta": 0.005147612754498561
+        }
+      }
+    },
+    "h_brain2": {
+      "species": "human",
+      "group": "new",
+      "cluster": "human_brain",
+      "status": {
+        "commot": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 9.1,
+          "total_transport": 33715.97633794434
+        },
+        "no_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 3043945,
+          "rows": 378,
+          "seconds": 3.4,
+          "total_transport": 34427.27911406895
+        },
+        "raw_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 3043945,
+          "rows": 378,
+          "seconds": 4.2,
+          "total_transport": 15723.045977046137
+        },
+        "new_sprime": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 14522500,
+          "rows": 1570,
+          "seconds": 22.7,
+          "total_transport": 19942.491926763327
+        }
+      },
+      "failed": [],
+      "receptors": 102,
+      "M": {
+        "commot": 0.027240003944458344,
+        "no_s": 0.031490175859451956,
+        "raw_s": 0.032485755384619744,
+        "new_sprime": 0.031631421696592776
+      },
+      "paired": {
+        "D1_raw_s_vs_no_s": {
+          "delta": 0.000995579525167781
+        },
+        "D2_new_sprime_vs_no_s": {
+          "delta": 0.00014124583714081074
+        },
+        "D3_new_sprime_vs_raw_s": {
+          "delta": -0.0008543336880269703
+        },
+        "D4_raw_s_vs_commot": {
+          "delta": 0.0052457514401613985
+        },
+        "D5_new_sprime_vs_commot": {
+          "delta": 0.004391417752134428
+        },
+        "no_s_vs_commot": {
+          "delta": 0.004250171914993618
+        }
+      }
+    },
+    "h_cereb": {
+      "species": "human",
+      "group": "new",
+      "cluster": "human_cerebellum",
+      "status": {
+        "commot": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 6.6,
+          "total_transport": 27182.079030384022
+        },
+        "no_s": {
+          "error": "",
+          "niter": 31,
+          "cap_reached": false,
+          "entries": 1997040,
+          "rows": 215,
+          "seconds": 4.1,
+          "total_transport": 27323.432870466757
+        },
+        "raw_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 1997040,
+          "rows": 215,
+          "seconds": 2.5,
+          "total_transport": 12760.061909938604
+        },
+        "new_sprime": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 12112320,
+          "rows": 1035,
+          "seconds": 20.0,
+          "total_transport": 15040.331486267889
+        }
+      },
+      "failed": [],
+      "receptors": 64,
+      "M": {
+        "commot": 0.06069645162953951,
+        "no_s": 0.06498039515891024,
+        "raw_s": 0.06771665506010446,
+        "new_sprime": 0.0671318825099406
+      },
+      "paired": {
+        "D1_raw_s_vs_no_s": {
+          "delta": 0.0027362599011942425
+        },
+        "D2_new_sprime_vs_no_s": {
+          "delta": 0.0021514873510303737
+        },
+        "D3_new_sprime_vs_raw_s": {
+          "delta": -0.0005847725501638692
+        },
+        "D4_raw_s_vs_commot": {
+          "delta": 0.0070202034305649665
+        },
+        "D5_new_sprime_vs_commot": {
+          "delta": 0.0064354308804010964
+        },
+        "no_s_vs_commot": {
+          "delta": 0.0042839435293707245
+        }
+      }
+    },
+    "h_spinal": {
+      "species": "human",
+      "group": "new",
+      "cluster": "human_spinal_cord",
+      "status": {
+        "commot": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 2.2,
+          "total_transport": 20528.659053411066
+        },
+        "no_s": {
+          "error": "",
+          "niter": 31,
+          "cap_reached": false,
+          "entries": 1414406,
+          "rows": 243,
+          "seconds": 2.4,
+          "total_transport": 18287.129859861627
+        },
+        "raw_s": {
+          "error": "",
+          "niter": 31,
+          "cap_reached": false,
+          "entries": 1414406,
+          "rows": 243,
+          "seconds": 2.5,
+          "total_transport": 13690.635904451256
+        },
+        "new_sprime": {
+          "error": "",
+          "niter": 31,
+          "cap_reached": false,
+          "entries": 20669421,
+          "rows": 1365,
+          "seconds": 38.9,
+          "total_transport": 8167.148312860905
+        }
+      },
+      "failed": [],
+      "receptors": 72,
+      "M": {
+        "commot": 0.04575981140409551,
+        "no_s": 0.044877899730598636,
+        "raw_s": 0.04546201283083032,
+        "new_sprime": 0.050151490570857486
+      },
+      "paired": {
+        "D1_raw_s_vs_no_s": {
+          "delta": 0.0005841131002316881
+        },
+        "D2_new_sprime_vs_no_s": {
+          "delta": 0.005273590840258857
+        },
+        "D3_new_sprime_vs_raw_s": {
+          "delta": 0.004689477740027169
+        },
+        "D4_raw_s_vs_commot": {
+          "delta": -0.00029779857326518624
+        },
+        "D5_new_sprime_vs_commot": {
+          "delta": 0.004391679166761983
+        },
+        "no_s_vs_commot": {
+          "delta": -0.0008819116734968747
+        }
+      }
+    },
+    "h_gbm": {
+      "species": "human",
+      "group": "new",
+      "cluster": "human_glioblastoma",
+      "status": {
+        "commot": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 8.7,
+          "total_transport": 52201.51021300464
+        },
+        "no_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 6385712,
+          "rows": 464,
+          "seconds": 9.3,
+          "total_transport": 43524.06217968413
+        },
+        "raw_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 6385712,
+          "rows": 464,
+          "seconds": 9.4,
+          "total_transport": 24674.5197820323
+        },
+        "new_sprime": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 50545862,
+          "rows": 1995,
+          "seconds": 84.6,
+          "total_transport": 17404.639901764414
+        }
+      },
+      "failed": [],
+      "receptors": 145,
+      "M": {
+        "commot": 0.0710904489395304,
+        "no_s": 0.07032600552770889,
+        "raw_s": 0.06780052743864004,
+        "new_sprime": 0.07514261019572158
+      },
+      "paired": {
+        "D1_raw_s_vs_no_s": {
+          "delta": -0.0025254780890688554
+        },
+        "D2_new_sprime_vs_no_s": {
+          "delta": 0.00481660466801269
+        },
+        "D3_new_sprime_vs_raw_s": {
+          "delta": 0.007342082757081546
+        },
+        "D4_raw_s_vs_commot": {
+          "delta": -0.003289921500890377
+        },
+        "D5_new_sprime_vs_commot": {
+          "delta": 0.004052161256191168
+        },
+        "no_s_vs_commot": {
+          "delta": -0.000764443411821521
+        }
+      }
+    },
+    "h_breast": {
+      "species": "human",
+      "group": "new",
+      "cluster": "human_breast_parent",
+      "status": {
+        "commot": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 6.0,
+          "total_transport": 27283.184631278848
+        },
+        "no_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 3206799,
+          "rows": 282,
+          "seconds": 4.3,
+          "total_transport": 25036.352559005343
+        },
+        "raw_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 3206799,
+          "rows": 282,
+          "seconds": 6.3,
+          "total_transport": 16988.188717197663
+        },
+        "new_sprime": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 34438123,
+          "rows": 1669,
+          "seconds": 59.5,
+          "total_transport": 9204.600192353828
+        }
+      },
+      "failed": [],
+      "receptors": 99,
+      "M": {
+        "commot": 0.0970432131023201,
+        "no_s": 0.11437580062157575,
+        "raw_s": 0.11511704301341245,
+        "new_sprime": 0.11703180065347338
+      },
+      "paired": {
+        "D1_raw_s_vs_no_s": {
+          "delta": 0.0007412423918367066
+        },
+        "D2_new_sprime_vs_no_s": {
+          "delta": 0.002656000031897658
+        },
+        "D3_new_sprime_vs_raw_s": {
+          "delta": 0.001914757640060952
+        },
+        "D4_raw_s_vs_commot": {
+          "delta": 0.01807382991109235
+        },
+        "D5_new_sprime_vs_commot": {
+          "delta": 0.019988587551153302
+        },
+        "no_s_vs_commot": {
+          "delta": 0.017332587519255642
+        }
+      }
+    },
+    "h_ovarian": {
+      "species": "human",
+      "group": "new",
+      "cluster": "human_ovarian",
+      "status": {
+        "commot": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 4.9,
+          "total_transport": 24883.148939251936
+        },
+        "no_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 2583987,
+          "rows": 311,
+          "seconds": 2.9,
+          "total_transport": 21790.48762761929
+        },
+        "raw_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 2583987,
+          "rows": 311,
+          "seconds": 4.7,
+          "total_transport": 13504.60599917983
+        },
+        "new_sprime": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 15800836,
+          "rows": 1595,
+          "seconds": 32.1,
+          "total_transport": 7247.96114805093
+        }
+      },
+      "failed": [],
+      "receptors": 123,
+      "M": {
+        "commot": 0.06029328054874787,
+        "no_s": 0.06409372936909273,
+        "raw_s": 0.06531912032823196,
+        "new_sprime": 0.0645445577428192
+      },
+      "paired": {
+        "D1_raw_s_vs_no_s": {
+          "delta": 0.0012253909591392442
+        },
+        "D2_new_sprime_vs_no_s": {
+          "delta": 0.0004508283737264812
+        },
+        "D3_new_sprime_vs_raw_s": {
+          "delta": -0.0007745625854127631
+        },
+        "D4_raw_s_vs_commot": {
+          "delta": 0.005025839779484094
+        },
+        "D5_new_sprime_vs_commot": {
+          "delta": 0.0042512771940713305
+        },
+        "no_s_vs_commot": {
+          "delta": 0.00380044882034485
+        }
+      }
+    },
+    "h_crc": {
+      "species": "human",
+      "group": "new",
+      "cluster": "human_colorectal",
+      "status": {
+        "commot": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 5.1,
+          "total_transport": 26671.481695805967
+        },
+        "no_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 2268405,
+          "rows": 280,
+          "seconds": 4.2,
+          "total_transport": 25910.070407828956
+        },
+        "raw_s": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 2268405,
+          "rows": 280,
+          "seconds": 3.0,
+          "total_transport": 19099.34907118379
+        },
+        "new_sprime": {
+          "error": "",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 27601686,
+          "rows": 1578,
+          "seconds": 43.9,
+          "total_transport": 9640.550161082529
+        }
+      },
+      "failed": [],
+      "receptors": 89,
+      "M": {
+        "commot": 0.08343555550891084,
+        "no_s": 0.10043082415919452,
+        "raw_s": 0.10096667425247684,
+        "new_sprime": 0.10616887073598258
+      },
+      "paired": {
+        "D1_raw_s_vs_no_s": {
+          "delta": 0.0005358500932823157
+        },
+        "D2_new_sprime_vs_no_s": {
+          "delta": 0.005738046576788055
+        },
+        "D3_new_sprime_vs_raw_s": {
+          "delta": 0.00520219648350574
+        },
+        "D4_raw_s_vs_commot": {
+          "delta": 0.017531118743566
+        },
+        "D5_new_sprime_vs_commot": {
+          "delta": 0.02273331522707174
+        },
+        "no_s_vs_commot": {
+          "delta": 0.016995268650283685
+        }
+      }
+    }
+  },
+  "pooled": {
+    "decision_new": {
+      "datasets": [
+        "slideseq",
+        "m_post2",
+        "m_ant2",
+        "m_brain",
+        "m_cor1",
+        "m_cor2",
+        "m_kidney",
+        "h_breast2",
+        "h_heart",
+        "h_lymph",
+        "h_brain1",
+        "h_brain2",
+        "h_cereb",
+        "h_spinal",
+        "h_gbm",
+        "h_breast",
+        "h_ovarian",
+        "h_crc"
+      ],
+      "D1_raw_s_vs_no_s": {
+        "delta": 0.001929354777375884,
+        "ci95": [
+          0.0003691123570160284,
+          0.003549428903006843
+        ],
+        "label": "improved",
+        "datasets": 18,
+        "clusters": 16,
+        "receptors": 2014,
+        "datasets_positive": 17,
+        "datasets_negative": 1,
+        "sign_test_p": 0.00014495849609375,
+        "per_dataset_mean": {
+          "slideseq": 0.0038259616253034988,
+          "m_post2": 0.008141727892209127,
+          "m_ant2": 0.001993880951765848,
+          "m_brain": 0.0026575790663007142,
+          "m_cor1": 0.0023486985549632483,
+          "m_cor2": 0.0016758080592287135,
+          "m_kidney": 0.004117677362006776,
+          "h_breast2": 0.0018289154869513898,
+          "h_heart": 0.0010822291529832316,
+          "h_lymph": 0.001268455633500616,
+          "h_brain1": 0.0006523125072594759,
+          "h_brain2": 0.000995579525167781,
+          "h_cereb": 0.0027362599011942425,
+          "h_spinal": 0.0005841131002316881,
+          "h_gbm": -0.0025254780890688554,
+          "h_breast": 0.0007412423918367066,
+          "h_ovarian": 0.0012253909591392442,
+          "h_crc": 0.0005358500932823157
+        }
+      },
+      "D2_new_sprime_vs_no_s": {
+        "delta": 0.004073265516575765,
+        "ci95": [
+          0.0023350847538618183,
+          0.005895807012858763
+        ],
+        "label": "improved",
+        "datasets": 18,
+        "clusters": 16,
+        "receptors": 2014,
+        "datasets_positive": 18,
+        "datasets_negative": 0,
+        "sign_test_p": 7.62939453125e-06,
+        "per_dataset_mean": {
+          "slideseq": 0.004132617950124676,
+          "m_post2": 0.007517536287014283,
+          "m_ant2": 0.007584447418278841,
+          "m_brain": 0.008440702992268984,
+          "m_cor1": 0.005965157194585921,
+          "m_cor2": 0.005375991016204577,
+          "m_kidney": 0.00041626793233695444,
+          "h_breast2": 0.005023379080165147,
+          "h_heart": 8.553764201273344e-05,
+          "h_lymph": 0.001855713718189947,
+          "h_brain1": 0.000346137591725366,
+          "h_brain2": 0.00014124583714081074,
+          "h_cereb": 0.0021514873510303737,
+          "h_spinal": 0.005273590840258857,
+          "h_gbm": 0.00481660466801269,
+          "h_breast": 0.002656000031897658,
+          "h_ovarian": 0.0004508283737264812,
+          "h_crc": 0.005738046576788055
+        }
+      },
+      "D3_new_sprime_vs_raw_s": {
+        "delta": 0.0021439107391998803,
+        "ci95": [
+          8.26219850658758e-05,
+          0.004392968355876702
+        ],
+        "label": "improved",
+        "datasets": 18,
+        "clusters": 16,
+        "receptors": 2014,
+        "datasets_positive": 11,
+        "datasets_negative": 7,
+        "sign_test_p": 0.480682373046875,
+        "per_dataset_mean": {
+          "slideseq": 0.0003066563248211768,
+          "m_post2": -0.0006241916051948457,
+          "m_ant2": 0.005590566466512993,
+          "m_brain": 0.005783123925968269,
+          "m_cor1": 0.0036164586396226724,
+          "m_cor2": 0.0037001829569758633,
+          "m_kidney": -0.003701409429669821,
+          "h_breast2": 0.003194463593213757,
+          "h_heart": -0.0009966915109704988,
+          "h_lymph": 0.0005872580846893309,
+          "h_brain1": -0.0003061749155341101,
+          "h_brain2": -0.0008543336880269703,
+          "h_cereb": -0.0005847725501638692,
+          "h_spinal": 0.004689477740027169,
+          "h_gbm": 0.007342082757081546,
+          "h_breast": 0.001914757640060952,
+          "h_ovarian": -0.0007745625854127631,
+          "h_crc": 0.00520219648350574
+        }
+      },
+      "D4_raw_s_vs_commot": {
+        "delta": 0.0067175812482526305,
+        "ci95": [
+          0.0034538095627225976,
+          0.010410390272421965
+        ],
+        "label": "improved",
+        "datasets": 18,
+        "clusters": 16,
+        "receptors": 2014,
+        "datasets_positive": 15,
+        "datasets_negative": 3,
+        "sign_test_p": 0.007537841796875,
+        "per_dataset_mean": {
+          "slideseq": 0.027632498183757626,
+          "m_post2": 0.015766877279047527,
+          "m_ant2": 0.0007103248210035105,
+          "m_brain": 0.010714933773937462,
+          "m_cor1": 0.005686774509515713,
+          "m_cor2": 0.004927820061472551,
+          "m_kidney": 0.004741924272820498,
+          "h_breast2": 0.013399704471634603,
+          "h_heart": -0.005230779745329602,
+          "h_lymph": 0.0021009953000380704,
+          "h_brain1": 0.005799925261758039,
+          "h_brain2": 0.0052457514401613985,
+          "h_cereb": 0.0070202034305649665,
+          "h_spinal": -0.00029779857326518624,
+          "h_gbm": -0.003289921500890377,
+          "h_breast": 0.01807382991109235,
+          "h_ovarian": 0.005025839779484094,
+          "h_crc": 0.017531118743566
+        }
+      },
+      "D5_new_sprime_vs_commot": {
+        "delta": 0.008861491987452511,
+        "ci95": [
+          0.005591404963009854,
+          0.013012113200426717
+        ],
+        "label": "improved",
+        "datasets": 18,
+        "clusters": 16,
+        "receptors": 2014,
+        "datasets_positive": 17,
+        "datasets_negative": 1,
+        "sign_test_p": 0.00014495849609375,
+        "per_dataset_mean": {
+          "slideseq": 0.027939154508578798,
+          "m_post2": 0.015142685673852678,
+          "m_ant2": 0.006300891287516505,
+          "m_brain": 0.01649805769990573,
+          "m_cor1": 0.009303233149138387,
+          "m_cor2": 0.008628003018448413,
+          "m_kidney": 0.001040514843150676,
+          "h_breast2": 0.01659416806484836,
+          "h_heart": -0.006227471256300101,
+          "h_lymph": 0.0026882533847274017,
+          "h_brain1": 0.0054937503462239275,
+          "h_brain2": 0.004391417752134428,
+          "h_cereb": 0.0064354308804010964,
+          "h_spinal": 0.004391679166761983,
+          "h_gbm": 0.004052161256191168,
+          "h_breast": 0.019988587551153302,
+          "h_ovarian": 0.0042512771940713305,
+          "h_crc": 0.02273331522707174
+        }
+      },
+      "no_s_vs_commot": {
+        "delta": 0.004788226470876749,
+        "ci95": [
+          0.0021832083837178004,
+          0.007975367083896252
+        ],
+        "label": "improved",
+        "datasets": 18,
+        "clusters": 16,
+        "receptors": 2014,
+        "datasets_positive": 14,
+        "datasets_negative": 4,
+        "sign_test_p": 0.0308837890625,
+        "per_dataset_mean": {
+          "slideseq": 0.023806536558454126,
+          "m_post2": 0.007625149386838398,
+          "m_ant2": -0.0012835561307623377,
+          "m_brain": 0.008057354707636747,
+          "m_cor1": 0.003338075954552465,
+          "m_cor2": 0.003252012002243838,
+          "m_kidney": 0.0006242469108137206,
+          "h_breast2": 0.011570788984683214,
+          "h_heart": -0.006313008898312834,
+          "h_lymph": 0.0008325396665374545,
+          "h_brain1": 0.005147612754498561,
+          "h_brain2": 0.004250171914993618,
+          "h_cereb": 0.0042839435293707245,
+          "h_spinal": -0.0008819116734968747,
+          "h_gbm": -0.000764443411821521,
+          "h_breast": 0.017332587519255642,
+          "h_ovarian": 0.00380044882034485,
+          "h_crc": 0.016995268650283685
+        }
+      }
+    },
+    "all": {
+      "datasets": [
+        "post",
+        "ant",
+        "breast",
+        "seqfish",
+        "slideseq",
+        "m_post2",
+        "m_ant2",
+        "m_brain",
+        "m_cor1",
+        "m_cor2",
+        "m_kidney",
+        "h_breast2",
+        "h_heart",
+        "h_lymph",
+        "h_brain1",
+        "h_brain2",
+        "h_cereb",
+        "h_spinal",
+        "h_gbm",
+        "h_breast",
+        "h_ovarian",
+        "h_crc"
+      ],
+      "D1_raw_s_vs_no_s": {
+        "delta": 0.0027311025087691744,
+        "ci95": [
+          0.0009083180905283879,
+          0.004797634678377779
+        ],
+        "label": "improved",
+        "datasets": 22,
+        "clusters": 17,
+        "receptors": 2638,
+        "datasets_positive": 21,
+        "datasets_negative": 1,
+        "sign_test_p": 1.0967254638671875e-05,
+        "per_dataset_mean": {
+          "post": 0.008451742063262213,
+          "ant": 0.00046652224168994695,
+          "breast": 0.0013709244712697439,
+          "seqfish": 0.01074129517033425,
+          "slideseq": 0.0038259616253034988,
+          "m_post2": 0.008141727892209127,
+          "m_ant2": 0.001993880951765848,
+          "m_brain": 0.0026575790663007142,
+          "m_cor1": 0.0023486985549632483,
+          "m_cor2": 0.0016758080592287135,
+          "m_kidney": 0.004117677362006776,
+          "h_breast2": 0.0018289154869513898,
+          "h_heart": 0.0010822291529832316,
+          "h_lymph": 0.001268455633500616,
+          "h_brain1": 0.0006523125072594759,
+          "h_brain2": 0.000995579525167781,
+          "h_cereb": 0.0027362599011942425,
+          "h_spinal": 0.0005841131002316881,
+          "h_gbm": -0.0025254780890688554,
+          "h_breast": 0.0007412423918367066,
+          "h_ovarian": 0.0012253909591392442,
+          "h_crc": 0.0005358500932823157
+        }
+      },
+      "D2_new_sprime_vs_no_s": {
+        "delta": 0.004634145986548481,
+        "ci95": [
+          0.0028876485401417478,
+          0.0062297501898449705
+        ],
+        "label": "improved",
+        "datasets": 22,
+        "clusters": 17,
+        "receptors": 2638,
+        "datasets_positive": 22,
+        "datasets_negative": 0,
+        "sign_test_p": 4.76837158203125e-07,
+        "per_dataset_mean": {
+          "post": 0.00869730264302527,
+          "ant": 0.008006824371056175,
+          "breast": 0.004928808687679077,
+          "seqfish": 0.004738445903624741,
+          "slideseq": 0.004132617950124676,
+          "m_post2": 0.007517536287014283,
+          "m_ant2": 0.007584447418278841,
+          "m_brain": 0.008440702992268984,
+          "m_cor1": 0.005965157194585921,
+          "m_cor2": 0.005375991016204577,
+          "m_kidney": 0.00041626793233695444,
+          "h_breast2": 0.005023379080165147,
+          "h_heart": 8.553764201273344e-05,
+          "h_lymph": 0.001855713718189947,
+          "h_brain1": 0.000346137591725366,
+          "h_brain2": 0.00014124583714081074,
+          "h_cereb": 0.0021514873510303737,
+          "h_spinal": 0.005273590840258857,
+          "h_gbm": 0.00481660466801269,
+          "h_breast": 0.002656000031897658,
+          "h_ovarian": 0.0004508283737264812,
+          "h_crc": 0.005738046576788055
+        }
+      },
+      "D3_new_sprime_vs_raw_s": {
+        "delta": 0.0019030434777793077,
+        "ci95": [
+          -0.00039659343613034147,
+          0.004122474741284737
+        ],
+        "label": "uncertain",
+        "datasets": 22,
+        "clusters": 17,
+        "receptors": 2638,
+        "datasets_positive": 14,
+        "datasets_negative": 8,
+        "sign_test_p": 0.28627872467041016,
+        "per_dataset_mean": {
+          "post": 0.00024556057976305964,
+          "ant": 0.007540302129366228,
+          "breast": 0.0035578842164093326,
+          "seqfish": -0.00600284926670951,
+          "slideseq": 0.0003066563248211768,
+          "m_post2": -0.0006241916051948457,
+          "m_ant2": 0.005590566466512993,
+          "m_brain": 0.005783123925968269,
+          "m_cor1": 0.0036164586396226724,
+          "m_cor2": 0.0037001829569758633,
+          "m_kidney": -0.003701409429669821,
+          "h_breast2": 0.003194463593213757,
+          "h_heart": -0.0009966915109704988,
+          "h_lymph": 0.0005872580846893309,
+          "h_brain1": -0.0003061749155341101,
+          "h_brain2": -0.0008543336880269703,
+          "h_cereb": -0.0005847725501638692,
+          "h_spinal": 0.004689477740027169,
+          "h_gbm": 0.007342082757081546,
+          "h_breast": 0.001914757640060952,
+          "h_ovarian": -0.0007745625854127631,
+          "h_crc": 0.00520219648350574
+        }
+      },
+      "D4_raw_s_vs_commot": {
+        "delta": 0.008514565986268364,
+        "ci95": [
+          0.00438914568319695,
+          0.012641924929278944
+        ],
+        "label": "improved",
+        "datasets": 22,
+        "clusters": 17,
+        "receptors": 2638,
+        "datasets_positive": 19,
+        "datasets_negative": 3,
+        "sign_test_p": 0.0008554458618164062,
+        "per_dataset_mean": {
+          "post": 0.015193360701613708,
+          "ant": 0.0023440267668359267,
+          "breast": 0.011733753770475171,
+          "seqfish": 0.026369578348878434,
+          "slideseq": 0.027632498183757626,
+          "m_post2": 0.015766877279047527,
+          "m_ant2": 0.0007103248210035105,
+          "m_brain": 0.010714933773937462,
+          "m_cor1": 0.005686774509515713,
+          "m_cor2": 0.004927820061472551,
+          "m_kidney": 0.004741924272820498,
+          "h_breast2": 0.013399704471634603,
+          "h_heart": -0.005230779745329602,
+          "h_lymph": 0.0021009953000380704,
+          "h_brain1": 0.005799925261758039,
+          "h_brain2": 0.0052457514401613985,
+          "h_cereb": 0.0070202034305649665,
+          "h_spinal": -0.00029779857326518624,
+          "h_gbm": -0.003289921500890377,
+          "h_breast": 0.01807382991109235,
+          "h_ovarian": 0.005025839779484094,
+          "h_crc": 0.017531118743566
+        }
+      },
+      "D5_new_sprime_vs_commot": {
+        "delta": 0.010417609464047675,
+        "ci95": [
+          0.006720041365067895,
+          0.013776502078085558
+        ],
+        "label": "improved",
+        "datasets": 22,
+        "clusters": 17,
+        "receptors": 2638,
+        "datasets_positive": 21,
+        "datasets_negative": 1,
+        "sign_test_p": 1.0967254638671875e-05,
+        "per_dataset_mean": {
+          "post": 0.01543892128137677,
+          "ant": 0.009884328896202155,
+          "breast": 0.015291637986884507,
+          "seqfish": 0.02036672908216892,
+          "slideseq": 0.027939154508578798,
+          "m_post2": 0.015142685673852678,
+          "m_ant2": 0.006300891287516505,
+          "m_brain": 0.01649805769990573,
+          "m_cor1": 0.009303233149138387,
+          "m_cor2": 0.008628003018448413,
+          "m_kidney": 0.001040514843150676,
+          "h_breast2": 0.01659416806484836,
+          "h_heart": -0.006227471256300101,
+          "h_lymph": 0.0026882533847274017,
+          "h_brain1": 0.0054937503462239275,
+          "h_brain2": 0.004391417752134428,
+          "h_cereb": 0.0064354308804010964,
+          "h_spinal": 0.004391679166761983,
+          "h_gbm": 0.004052161256191168,
+          "h_breast": 0.019988587551153302,
+          "h_ovarian": 0.0042512771940713305,
+          "h_crc": 0.02273331522707174
+        }
+      },
+      "no_s_vs_commot": {
+        "delta": 0.0057834634774991895,
+        "ci95": [
+          0.0028298258862839965,
+          0.008869037217900387
+        ],
+        "label": "improved",
+        "datasets": 22,
+        "clusters": 17,
+        "receptors": 2638,
+        "datasets_positive": 18,
+        "datasets_negative": 4,
+        "sign_test_p": 0.004343509674072266,
+        "per_dataset_mean": {
+          "post": 0.006741618638351496,
+          "ant": 0.001877504525145981,
+          "breast": 0.010362829299205428,
+          "seqfish": 0.015628283178544186,
+          "slideseq": 0.023806536558454126,
+          "m_post2": 0.007625149386838398,
+          "m_ant2": -0.0012835561307623377,
+          "m_brain": 0.008057354707636747,
+          "m_cor1": 0.003338075954552465,
+          "m_cor2": 0.003252012002243838,
+          "m_kidney": 0.0006242469108137206,
+          "h_breast2": 0.011570788984683214,
+          "h_heart": -0.006313008898312834,
+          "h_lymph": 0.0008325396665374545,
+          "h_brain1": 0.005147612754498561,
+          "h_brain2": 0.004250171914993618,
+          "h_cereb": 0.0042839435293707245,
+          "h_spinal": -0.0008819116734968747,
+          "h_gbm": -0.000764443411821521,
+          "h_breast": 0.017332587519255642,
+          "h_ovarian": 0.00380044882034485,
+          "h_crc": 0.016995268650283685
+        }
+      }
+    },
+    "seen": {
+      "datasets": [
+        "post",
+        "ant",
+        "breast",
+        "seqfish"
+      ],
+      "D1_raw_s_vs_no_s": {
+        "delta": 0.0053187947059263625,
+        "ci95": [
+          0.0006087125444835693,
+          0.01018611253272292
+        ],
+        "label": "improved",
+        "datasets": 4,
+        "clusters": 4,
+        "receptors": 624,
+        "datasets_positive": 4,
+        "datasets_negative": 0,
+        "sign_test_p": 0.125,
+        "per_dataset_mean": {
+          "post": 0.008451742063262213,
+          "ant": 0.00046652224168994695,
+          "breast": 0.0013709244712697439,
+          "seqfish": 0.01074129517033425
+        }
+      },
+      "D2_new_sprime_vs_no_s": {
+        "delta": 0.006444423657261708,
+        "ci95": [
+          0.004359243558035273,
+          0.009223907996719662
+        ],
+        "label": "improved",
+        "datasets": 4,
+        "clusters": 4,
+        "receptors": 624,
+        "datasets_positive": 4,
+        "datasets_negative": 0,
+        "sign_test_p": 0.125,
+        "per_dataset_mean": {
+          "post": 0.00869730264302527,
+          "ant": 0.008006824371056175,
+          "breast": 0.004928808687679077,
+          "seqfish": 0.004738445903624741
+        }
+      },
+      "D3_new_sprime_vs_raw_s": {
+        "delta": 0.0011256289513353456,
+        "ci95": [
+          -0.004493684035380413,
+          0.0067713077206232345
+        ],
+        "label": "uncertain",
+        "datasets": 4,
+        "clusters": 4,
+        "receptors": 624,
+        "datasets_positive": 3,
+        "datasets_negative": 1,
+        "sign_test_p": 0.625,
+        "per_dataset_mean": {
+          "post": 0.00024556057976305964,
+          "ant": 0.007540302129366228,
+          "breast": 0.0035578842164093326,
+          "seqfish": -0.00600284926670951
+        }
+      },
+      "D4_raw_s_vs_commot": {
+        "delta": 0.014314449419543495,
+        "ci95": [
+          0.005125446261291852,
+          0.02358083053796563
+        ],
+        "label": "improved",
+        "datasets": 4,
+        "clusters": 4,
+        "receptors": 624,
+        "datasets_positive": 4,
+        "datasets_negative": 0,
+        "sign_test_p": 0.125,
+        "per_dataset_mean": {
+          "post": 0.015193360701613708,
+          "ant": 0.0023440267668359267,
+          "breast": 0.011733753770475171,
+          "seqfish": 0.026369578348878434
+        }
+      },
+      "D5_new_sprime_vs_commot": {
+        "delta": 0.015440078370878844,
+        "ci95": [
+          0.010766045818346824,
+          0.020401165436227883
+        ],
+        "label": "improved",
+        "datasets": 4,
+        "clusters": 4,
+        "receptors": 624,
+        "datasets_positive": 4,
+        "datasets_negative": 0,
+        "sign_test_p": 0.125,
+        "per_dataset_mean": {
+          "post": 0.01543892128137677,
+          "ant": 0.009884328896202155,
+          "breast": 0.015291637986884507,
+          "seqfish": 0.02036672908216892
+        }
+      },
+      "no_s_vs_commot": {
+        "delta": 0.008995654713617133,
+        "ci95": [
+          0.003371660719869016,
+          0.014633493806440953
+        ],
+        "label": "improved",
+        "datasets": 4,
+        "clusters": 4,
+        "receptors": 624,
+        "datasets_positive": 4,
+        "datasets_negative": 0,
+        "sign_test_p": 0.125,
+        "per_dataset_mean": {
+          "post": 0.006741618638351496,
+          "ant": 0.001877504525145981,
+          "breast": 0.010362829299205428,
+          "seqfish": 0.015628283178544186
+        }
+      }
+    },
+    "mouse": {
+      "datasets": [
+        "post",
+        "ant",
+        "seqfish",
+        "slideseq",
+        "m_post2",
+        "m_ant2",
+        "m_brain",
+        "m_cor1",
+        "m_cor2",
+        "m_kidney"
+      ],
+      "D1_raw_s_vs_no_s": {
+        "delta": 0.004616462681697359,
+        "ci95": [
+          0.0016056925856702052,
+          0.008249013284060816
+        ],
+        "label": "improved",
+        "datasets": 10,
+        "clusters": 7,
+        "receptors": 1334,
+        "datasets_positive": 10,
+        "datasets_negative": 0,
+        "sign_test_p": 0.001953125,
+        "per_dataset_mean": {
+          "post": 0.008451742063262213,
+          "ant": 0.00046652224168994695,
+          "seqfish": 0.01074129517033425,
+          "slideseq": 0.0038259616253034988,
+          "m_post2": 0.008141727892209127,
+          "m_ant2": 0.001993880951765848,
+          "m_brain": 0.0026575790663007142,
+          "m_cor1": 0.0023486985549632483,
+          "m_cor2": 0.0016758080592287135,
+          "m_kidney": 0.004117677362006776
+        }
+      },
+      "D2_new_sprime_vs_no_s": {
+        "delta": 0.006152370330875371,
+        "ci95": [
+          0.0035117720854370782,
+          0.00833248566378596
+        ],
+        "label": "improved",
+        "datasets": 10,
+        "clusters": 7,
+        "receptors": 1334,
+        "datasets_positive": 10,
+        "datasets_negative": 0,
+        "sign_test_p": 0.001953125,
+        "per_dataset_mean": {
+          "post": 0.00869730264302527,
+          "ant": 0.008006824371056175,
+          "seqfish": 0.004738445903624741,
+          "slideseq": 0.004132617950124676,
+          "m_post2": 0.007517536287014283,
+          "m_ant2": 0.007584447418278841,
+          "m_brain": 0.008440702992268984,
+          "m_cor1": 0.005965157194585921,
+          "m_cor2": 0.005375991016204577,
+          "m_kidney": 0.00041626793233695444
+        }
+      },
+      "D3_new_sprime_vs_raw_s": {
+        "delta": 0.001535907649178014,
+        "ci95": [
+          -0.0029973042822980323,
+          0.005445560308604667
+        ],
+        "label": "uncertain",
+        "datasets": 10,
+        "clusters": 7,
+        "receptors": 1334,
+        "datasets_positive": 7,
+        "datasets_negative": 3,
+        "sign_test_p": 0.34375,
+        "per_dataset_mean": {
+          "post": 0.00024556057976305964,
+          "ant": 0.007540302129366228,
+          "seqfish": -0.00600284926670951,
+          "slideseq": 0.0003066563248211768,
+          "m_post2": -0.0006241916051948457,
+          "m_ant2": 0.005590566466512993,
+          "m_brain": 0.005783123925968269,
+          "m_cor1": 0.0036164586396226724,
+          "m_cor2": 0.0037001829569758633,
+          "m_kidney": -0.003701409429669821
+        }
+      },
+      "D4_raw_s_vs_commot": {
+        "delta": 0.00994237202865029,
+        "ci95": [
+          0.003652771613451398,
+          0.01769139531067102
+        ],
+        "label": "improved",
+        "datasets": 10,
+        "clusters": 7,
+        "receptors": 1334,
+        "datasets_positive": 10,
+        "datasets_negative": 0,
+        "sign_test_p": 0.001953125,
+        "per_dataset_mean": {
+          "post": 0.015193360701613708,
+          "ant": 0.0023440267668359267,
+          "seqfish": 0.026369578348878434,
+          "slideseq": 0.027632498183757626,
+          "m_post2": 0.015766877279047527,
+          "m_ant2": 0.0007103248210035105,
+          "m_brain": 0.010714933773937462,
+          "m_cor1": 0.005686774509515713,
+          "m_cor2": 0.004927820061472551,
+          "m_kidney": 0.004741924272820498
+        }
+      },
+      "D5_new_sprime_vs_commot": {
+        "delta": 0.0114782796778283,
+        "ci95": [
+          0.006427628742289437,
+          0.01668994926190962
+        ],
+        "label": "improved",
+        "datasets": 10,
+        "clusters": 7,
+        "receptors": 1334,
+        "datasets_positive": 10,
+        "datasets_negative": 0,
+        "sign_test_p": 0.001953125,
+        "per_dataset_mean": {
+          "post": 0.01543892128137677,
+          "ant": 0.009884328896202155,
+          "seqfish": 0.02036672908216892,
+          "slideseq": 0.027939154508578798,
+          "m_post2": 0.015142685673852678,
+          "m_ant2": 0.006300891287516505,
+          "m_brain": 0.01649805769990573,
+          "m_cor1": 0.009303233149138387,
+          "m_cor2": 0.008628003018448413,
+          "m_kidney": 0.001040514843150676
+        }
+      },
+      "no_s_vs_commot": {
+        "delta": 0.005325909346952931,
+        "ci95": [
+          0.0015768315642219401,
+          0.010165826387988663
+        ],
+        "label": "improved",
+        "datasets": 10,
+        "clusters": 7,
+        "receptors": 1334,
+        "datasets_positive": 9,
+        "datasets_negative": 1,
+        "sign_test_p": 0.021484375,
+        "per_dataset_mean": {
+          "post": 0.006741618638351496,
+          "ant": 0.001877504525145981,
+          "seqfish": 0.015628283178544186,
+          "slideseq": 0.023806536558454126,
+          "m_post2": 0.007625149386838398,
+          "m_ant2": -0.0012835561307623377,
+          "m_brain": 0.008057354707636747,
+          "m_cor1": 0.003338075954552465,
+          "m_cor2": 0.003252012002243838,
+          "m_kidney": 0.0006242469108137206
+        }
+      }
+    },
+    "human": {
+      "datasets": [
+        "breast",
+        "h_breast2",
+        "h_heart",
+        "h_lymph",
+        "h_brain1",
+        "h_brain2",
+        "h_cereb",
+        "h_spinal",
+        "h_gbm",
+        "h_breast",
+        "h_ovarian",
+        "h_crc"
+      ],
+      "D1_raw_s_vs_no_s": {
+        "delta": 0.0008023674852368134,
+        "ci95": [
+          -0.0006445768057799821,
+          0.001789140937424424
+        ],
+        "label": "uncertain",
+        "datasets": 12,
+        "clusters": 10,
+        "receptors": 1304,
+        "datasets_positive": 11,
+        "datasets_negative": 1,
+        "sign_test_p": 0.00634765625,
+        "per_dataset_mean": {
+          "breast": 0.0013709244712697439,
+          "h_breast2": 0.0018289154869513898,
+          "h_heart": 0.0010822291529832316,
+          "h_lymph": 0.001268455633500616,
+          "h_brain1": 0.0006523125072594759,
+          "h_brain2": 0.000995579525167781,
+          "h_cereb": 0.0027362599011942425,
+          "h_spinal": 0.0005841131002316881,
+          "h_gbm": -0.0025254780890688554,
+          "h_breast": 0.0007412423918367066,
+          "h_ovarian": 0.0012253909591392442,
+          "h_crc": 0.0005358500932823157
+        }
+      },
+      "D2_new_sprime_vs_no_s": {
+        "delta": 0.0030809931680422925,
+        "ci95": [
+          0.0013644173755085949,
+          0.004608748271177665
+        ],
+        "label": "improved",
+        "datasets": 12,
+        "clusters": 10,
+        "receptors": 1304,
+        "datasets_positive": 12,
+        "datasets_negative": 0,
+        "sign_test_p": 0.00048828125,
+        "per_dataset_mean": {
+          "breast": 0.004928808687679077,
+          "h_breast2": 0.005023379080165147,
+          "h_heart": 8.553764201273344e-05,
+          "h_lymph": 0.001855713718189947,
+          "h_brain1": 0.000346137591725366,
+          "h_brain2": 0.00014124583714081074,
+          "h_cereb": 0.0021514873510303737,
+          "h_spinal": 0.005273590840258857,
+          "h_gbm": 0.00481660466801269,
+          "h_breast": 0.002656000031897658,
+          "h_ovarian": 0.0004508283737264812,
+          "h_crc": 0.005738046576788055
+        }
+      },
+      "D3_new_sprime_vs_raw_s": {
+        "delta": 0.0022786256828054787,
+        "ci95": [
+          0.0002165159704320507,
+          0.004325341220499631
+        ],
+        "label": "improved",
+        "datasets": 12,
+        "clusters": 10,
+        "receptors": 1304,
+        "datasets_positive": 7,
+        "datasets_negative": 5,
+        "sign_test_p": 0.7744140625,
+        "per_dataset_mean": {
+          "breast": 0.0035578842164093326,
+          "h_breast2": 0.003194463593213757,
+          "h_heart": -0.0009966915109704988,
+          "h_lymph": 0.0005872580846893309,
+          "h_brain1": -0.0003061749155341101,
+          "h_brain2": -0.0008543336880269703,
+          "h_cereb": -0.0005847725501638692,
+          "h_spinal": 0.004689477740027169,
+          "h_gbm": 0.007342082757081546,
+          "h_breast": 0.001914757640060952,
+          "h_ovarian": -0.0007745625854127631,
+          "h_crc": 0.00520219648350574
+        }
+      },
+      "D4_raw_s_vs_commot": {
+        "delta": 0.007053911645365381,
+        "ci95": [
+          0.0017577182498727086,
+          0.011469769724289505
+        ],
+        "label": "improved",
+        "datasets": 12,
+        "clusters": 10,
+        "receptors": 1304,
+        "datasets_positive": 9,
+        "datasets_negative": 3,
+        "sign_test_p": 0.14599609375,
+        "per_dataset_mean": {
+          "breast": 0.011733753770475171,
+          "h_breast2": 0.013399704471634603,
+          "h_heart": -0.005230779745329602,
+          "h_lymph": 0.0021009953000380704,
+          "h_brain1": 0.005799925261758039,
+          "h_brain2": 0.0052457514401613985,
+          "h_cereb": 0.0070202034305649665,
+          "h_spinal": -0.00029779857326518624,
+          "h_gbm": -0.003289921500890377,
+          "h_breast": 0.01807382991109235,
+          "h_ovarian": 0.005025839779484094,
+          "h_crc": 0.017531118743566
+        }
+      },
+      "D5_new_sprime_vs_commot": {
+        "delta": 0.00933253732817086,
+        "ci95": [
+          0.004086222356639978,
+          0.014033830160955748
+        ],
+        "label": "improved",
+        "datasets": 12,
+        "clusters": 10,
+        "receptors": 1304,
+        "datasets_positive": 11,
+        "datasets_negative": 1,
+        "sign_test_p": 0.00634765625,
+        "per_dataset_mean": {
+          "breast": 0.015291637986884507,
+          "h_breast2": 0.01659416806484836,
+          "h_heart": -0.006227471256300101,
+          "h_lymph": 0.0026882533847274017,
+          "h_brain1": 0.0054937503462239275,
+          "h_brain2": 0.004391417752134428,
+          "h_cereb": 0.0064354308804010964,
+          "h_spinal": 0.004391679166761983,
+          "h_gbm": 0.004052161256191168,
+          "h_breast": 0.019988587551153302,
+          "h_ovarian": 0.0042512771940713305,
+          "h_crc": 0.02273331522707174
+        }
+      },
+      "no_s_vs_commot": {
+        "delta": 0.006251544160128569,
+        "ci95": [
+          0.0018284823189458693,
+          0.01016628364478402
+        ],
+        "label": "improved",
+        "datasets": 12,
+        "clusters": 10,
+        "receptors": 1304,
+        "datasets_positive": 9,
+        "datasets_negative": 3,
+        "sign_test_p": 0.14599609375,
+        "per_dataset_mean": {
+          "breast": 0.010362829299205428,
+          "h_breast2": 0.011570788984683214,
+          "h_heart": -0.006313008898312834,
+          "h_lymph": 0.0008325396665374545,
+          "h_brain1": 0.005147612754498561,
+          "h_brain2": 0.004250171914993618,
+          "h_cereb": 0.0042839435293707245,
+          "h_spinal": -0.0008819116734968747,
+          "h_gbm": -0.000764443411821521,
+          "h_breast": 0.017332587519255642,
+          "h_ovarian": 0.00380044882034485,
+          "h_crc": 0.016995268650283685
+        }
+      }
+    }
+  },
+  "note": "decisions = pooled over the datasets of group \"new\"; \"all\", \"seen\", \"mouse\", \"human\" are descriptive"
+}

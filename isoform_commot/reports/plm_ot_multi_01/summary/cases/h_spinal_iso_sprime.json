@@ -1,0 +1,41 @@
+{
+  "case": {
+    "name": "iso_sprime",
+    "split": true,
+    "s": "sprime",
+    "pi": "uniform",
+    "beta": 1.0,
+    "group": "decision",
+    "nitermax": 50000
+  },
+  "dataset": "h_spinal",
+  "device": "cpu",
+  "input": "/home/liu/Research/isoform_commot/stage2_input_m_h_spinal",
+  "combo_scores_sha256": "26a8355f4c03ca7986ca7bd6abadb8f239f1f8ecbf7830316277173b0004c94a",
+  "cutoff_um": 363.0757,
+  "members": 510,
+  "split_entities": 95,
+  "rows": 1365,
+  "entries": 20669421,
+  "seconds": 38.9,
+  "error": "",
+  "niter": 31,
+  "cap_reached": false,
+  "checks": {
+    "row_error": 3.2526065174565133e-19,
+    "shape_error": 2.710505431213761e-20,
+    "rows_checked": 163189,
+    "rows": 163189,
+    "kkt_shape_error": 8.526512829121202e-14,
+    "kkt_components": 3969,
+    "kkt_rows": 163189,
+    "kkt_cols": 240840,
+    "kkt_tol": 1e-15
+  },
+  "total_transport": 8167.148312860905,
+  "s_eff": {
+    "min": 1.6725226107156045e-06,
+    "max": 1.0,
+    "n_rows": 1365
+  }
+}

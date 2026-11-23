@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-11-23T12:17:39+00:00",
+  "runs": "analysis_multi_main/post",
+  "reference": "reports/stage2_ppi_02/summary/post_main_receptor_partial_spearman.csv",
+  "column": "no_ppi",
+  "receptors": 138,
+  "same_receptors": true,
+  "max_abs_diff": 0.0,
+  "tolerance": 1e-12,
+  "passed": true
+}

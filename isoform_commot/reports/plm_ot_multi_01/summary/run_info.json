@@ -1,0 +1,6 @@
+{
+  "plan": "reports/plm_ot_multi_01/plan.md", "plan_commit": "613d479f72d2ce4133d9c74e4c8337956d92f6d2", "head_commit": "35dd5c7be4d04bec78094b78b1dce736044bc5d4",
+  "smoke": 0, "resumed": 0, "runs_dir": "analysis_multi_main", "scores": "reports/plm_ot_multi_01/scores", "datasets": "reports/plm_ot_multi_01/datasets.csv",
+  "jobs": 8, "nitermax": 50000, "sparse_distance_min_spots": 15000, "wall_seconds": 495,
+  "run_started_utc": "2026-11-23T12:15:52Z", "run_finished_utc": "2026-11-23T12:27:19Z"
+}

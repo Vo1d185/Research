@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-11-23T12:18:26+00:00",
+  "runs": "analysis_multi_main/breast",
+  "reference": "reports/stage2_ppi_03/summary/a_line/breast_receptor_partial_spearman.csv",
+  "column": "no_ppi",
+  "receptors": 164,
+  "same_receptors": true,
+  "max_abs_diff": 0.0,
+  "tolerance": 1e-12,
+  "passed": true
+}

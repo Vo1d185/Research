@@ -1,0 +1,19 @@
+{
+  "case": {
+    "name": "ref_commot",
+    "group": "reference"
+  },
+  "error": "",
+  "niter": 21,
+  "cap_reached": false,
+  "total_transport": 34074.98214980293,
+  "seconds": 8.4,
+  "results": "/home/liu/Research/isoform_commot/analysis_multi_main/commot_m_cor2",
+  "commot": {
+    "eps": 0.2,
+    "rho": 1.0,
+    "weights": "1 0 0 0",
+    "dis_thr_um": 363.0757,
+    "check_passed": true
+  }
+}

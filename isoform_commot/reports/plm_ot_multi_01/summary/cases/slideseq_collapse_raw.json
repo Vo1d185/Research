@@ -1,0 +1,41 @@
+{
+  "case": {
+    "name": "collapse_raw",
+    "split": false,
+    "s": "raw_gene",
+    "pi": "uniform",
+    "beta": 1.0,
+    "group": "gate",
+    "nitermax": 50000
+  },
+  "dataset": "slideseq",
+  "device": "cpu",
+  "input": "/home/liu/Research/isoform_commot/stage2_input_m_slideseq",
+  "combo_scores_sha256": "b73bf91106cfd4285f99b02c7c90a8e872e1d84651643e4568f45fe61a58ee10",
+  "cutoff_um": 363.0757,
+  "members": 45,
+  "split_entities": 0,
+  "rows": 45,
+  "entries": 9969942,
+  "seconds": 17.1,
+  "error": "",
+  "niter": 31,
+  "cap_reached": false,
+  "checks": {
+    "row_error": 3.1170812458958252e-19,
+    "shape_error": 2.879912020664621e-20,
+    "rows_checked": 107004,
+    "rows": 107004,
+    "kkt_shape_error": 1.0658141036401503e-13,
+    "kkt_components": 23656,
+    "kkt_rows": 107004,
+    "kkt_cols": 123967,
+    "kkt_tol": 1e-15
+  },
+  "total_transport": 4792.104850915613,
+  "s_eff": {
+    "min": 0.0001852430214057,
+    "max": 0.9998952150344848,
+    "n_rows": 45
+  }
+}

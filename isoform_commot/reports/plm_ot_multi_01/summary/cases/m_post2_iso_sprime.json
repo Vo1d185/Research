@@ -1,0 +1,41 @@
+{
+  "case": {
+    "name": "iso_sprime",
+    "split": true,
+    "s": "sprime",
+    "pi": "uniform",
+    "beta": 1.0,
+    "group": "decision",
+    "nitermax": 50000
+  },
+  "dataset": "m_post2",
+  "device": "cpu",
+  "input": "/home/liu/Research/isoform_commot/stage2_input_m_m_post2",
+  "combo_scores_sha256": "b73bf91106cfd4285f99b02c7c90a8e872e1d84651643e4568f45fe61a58ee10",
+  "cutoff_um": 363.0757,
+  "members": 591,
+  "split_entities": 102,
+  "rows": 1557,
+  "entries": 14054785,
+  "seconds": 23.8,
+  "error": "",
+  "niter": 21,
+  "cap_reached": false,
+  "checks": {
+    "row_error": 1.1574705224230014e-16,
+    "shape_error": 1.1011428314305904e-20,
+    "rows_checked": 275838,
+    "rows": 275838,
+    "kkt_shape_error": 8.171241461241152e-14,
+    "kkt_components": 4478,
+    "kkt_rows": 275838,
+    "kkt_cols": 390331,
+    "kkt_tol": 1e-15
+  },
+  "total_transport": 20545.21933889696,
+  "s_eff": {
+    "min": 1.3099526150169163e-05,
+    "max": 1.0,
+    "n_rows": 1557
+  }
+}

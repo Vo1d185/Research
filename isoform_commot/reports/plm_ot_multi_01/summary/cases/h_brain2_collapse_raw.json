@@ -1,0 +1,41 @@
+{
+  "case": {
+    "name": "collapse_raw",
+    "split": false,
+    "s": "raw_gene",
+    "pi": "uniform",
+    "beta": 1.0,
+    "group": "gate",
+    "nitermax": 50000
+  },
+  "dataset": "h_brain2",
+  "device": "cpu",
+  "input": "/home/liu/Research/isoform_commot/stage2_input_m_h_brain2",
+  "combo_scores_sha256": "26a8355f4c03ca7986ca7bd6abadb8f239f1f8ecbf7830316277173b0004c94a",
+  "cutoff_um": 363.0757,
+  "members": 299,
+  "split_entities": 0,
+  "rows": 378,
+  "entries": 3043945,
+  "seconds": 4.2,
+  "error": "",
+  "niter": 21,
+  "cap_reached": false,
+  "checks": {
+    "row_error": 1.7787691892340307e-19,
+    "shape_error": 8.893845946170154e-21,
+    "rows_checked": 168293,
+    "rows": 168293,
+    "kkt_shape_error": 1.1368683772161603e-13,
+    "kkt_components": 6430,
+    "kkt_rows": 168293,
+    "kkt_cols": 202382,
+    "kkt_tol": 1e-15
+  },
+  "total_transport": 15723.045977046137,
+  "s_eff": {
+    "min": 5.527213397726882e-05,
+    "max": 0.99990975856781,
+    "n_rows": 378
+  }
+}
