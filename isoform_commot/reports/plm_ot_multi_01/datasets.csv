@@ -1,0 +1,23 @@
+key,species,group,cluster,source,input,genes,db,reference,reference_column,old_designs
+post,mouse,seen,mouse_sagittal_posterior,COMMOT paper (Visium mouse brain posterior; Exp2),stage2_input_post,stage2_genes_post_v2,data/scseqcomm,reports/stage2_ppi_02/summary/post_main_receptor_partial_spearman.csv,no_ppi,reports/stage2_ppi_01/scores/designs_stage2_input_post.csv
+ant,mouse,seen,mouse_sagittal_anterior,10x public (same series as post; Exp2),stage2_input_ant,stage2_genes_ant,data/scseqcomm,reports/stage2_ppi_02/summary/ant_main_receptor_partial_spearman.csv,no_ppi,reports/stage2_ppi_01/scores/designs_stage2_input_ant.csv
+breast,human,seen,human_breast_block_a,COMMOT paper (Visium human breast cancer; expanded Exp2),stage2_input_x_breast,stage2_genes_x_breast,data/scseqcomm_human,reports/stage2_ppi_03/summary/a_line/breast_receptor_partial_spearman.csv,no_ppi,reports/stage2_ppi_03/scores/human_A/designs_stage2_input_x_breast.csv
+seqfish,mouse,seen,mouse_sscortex_seqfish,COMMOT paper (seqFISH+ mouse cortex; expanded Exp2),stage2_input_x_seqfish,stage2_genes_x_seqfish,data/scseqcomm,reports/stage2_ppi_03/summary/a_line/seqfish_receptor_partial_spearman.csv,no_ppi,reports/stage2_ppi_03/scores/mouse_A/designs_stage2_input_x_seqfish.csv
+slideseq,mouse,new,mouse_hippocampus_slideseq,COMMOT paper (Slide-seqV2 mouse hippocampus),stage2_input_m_slideseq,stage2_genes_m_slideseq,data/scseqcomm,,,
+m_post2,mouse,new,mouse_sagittal_posterior,10x public Visium (multi_data.py VISIUM),stage2_input_m_m_post2,stage2_genes_m_m_post2,data/scseqcomm,,,
+m_ant2,mouse,new,mouse_sagittal_anterior,10x public Visium (multi_data.py VISIUM),stage2_input_m_m_ant2,stage2_genes_m_m_ant2,data/scseqcomm,,,
+m_brain,mouse,new,mouse_coronal_a,10x public Visium (multi_data.py VISIUM),stage2_input_m_m_brain,stage2_genes_m_m_brain,data/scseqcomm,,,
+m_cor1,mouse,new,mouse_coronal_b,10x public Visium (multi_data.py VISIUM),stage2_input_m_m_cor1,stage2_genes_m_m_cor1,data/scseqcomm,,,
+m_cor2,mouse,new,mouse_coronal_b,10x public Visium (multi_data.py VISIUM),stage2_input_m_m_cor2,stage2_genes_m_m_cor2,data/scseqcomm,,,
+m_kidney,mouse,new,mouse_kidney,10x public Visium (multi_data.py VISIUM),stage2_input_m_m_kidney,stage2_genes_m_m_kidney,data/scseqcomm,,,
+h_breast2,human,new,human_breast_block_a,10x public Visium (multi_data.py VISIUM),stage2_input_m_h_breast2,stage2_genes_m_h_breast2,data/scseqcomm_human,,,
+h_heart,human,new,human_heart,10x public Visium (multi_data.py VISIUM),stage2_input_m_h_heart,stage2_genes_m_h_heart,data/scseqcomm_human,,,
+h_lymph,human,new,human_lymph_node,10x public Visium (multi_data.py VISIUM),stage2_input_m_h_lymph,stage2_genes_m_h_lymph,data/scseqcomm_human,,,
+h_brain1,human,new,human_brain,10x public Visium (multi_data.py VISIUM),stage2_input_m_h_brain1,stage2_genes_m_h_brain1,data/scseqcomm_human,,,
+h_brain2,human,new,human_brain,10x public Visium (multi_data.py VISIUM),stage2_input_m_h_brain2,stage2_genes_m_h_brain2,data/scseqcomm_human,,,
+h_cereb,human,new,human_cerebellum,10x public Visium (multi_data.py VISIUM),stage2_input_m_h_cereb,stage2_genes_m_h_cereb,data/scseqcomm_human,,,
+h_spinal,human,new,human_spinal_cord,10x public Visium (multi_data.py VISIUM),stage2_input_m_h_spinal,stage2_genes_m_h_spinal,data/scseqcomm_human,,,
+h_gbm,human,new,human_glioblastoma,10x public Visium (multi_data.py VISIUM),stage2_input_m_h_gbm,stage2_genes_m_h_gbm,data/scseqcomm_human,,,
+h_breast,human,new,human_breast_parent,10x public Visium (multi_data.py VISIUM),stage2_input_m_h_breast,stage2_genes_m_h_breast,data/scseqcomm_human,,,
+h_ovarian,human,new,human_ovarian,10x public Visium (multi_data.py VISIUM),stage2_input_m_h_ovarian,stage2_genes_m_h_ovarian,data/scseqcomm_human,,,
+h_crc,human,new,human_colorectal,10x public Visium (multi_data.py VISIUM),stage2_input_m_h_crc,stage2_genes_m_h_crc,data/scseqcomm_human,,,

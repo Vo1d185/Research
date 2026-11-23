@@ -41,6 +41,13 @@ class TestIsoforms(unittest.TestCase):
         self.assertEqual(len(one), 1)
         self.assertEqual(one[0]['isoform_id'], 'P2')
 
+    def test_isoform_with_two_ids(self):
+        e = dict(primaryAccession='P13595', sequence=dict(value='MK'), comments=[dict(
+            commentType='ALTERNATIVE PRODUCTS', isoforms=[
+                dict(name=dict(value='1'), isoformIds=['P13595-1'], isoformSequenceStatus='Displayed'),
+                dict(name=dict(value='3'), isoformIds=['P13594-1', 'P13595-3'], isoformSequenceStatus='Described')])])
+        self.assertEqual([i for i, _, _ in so.alt_products(e)], ['P13595-1', 'P13595-3'])
+
     def test_parse_fasta(self):
         self.assertEqual(so.parse_fasta('>sp|P1-2|X\nMKV\nQQ\n', 'P1-2'), 'MKVQQ')
         with self.assertRaises(Exception):

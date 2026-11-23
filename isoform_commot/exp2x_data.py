@@ -40,6 +40,7 @@ ZENODO_MD5 = {   # Zenodo API "checksum" of record 7272562 (version 0.0.2), read
     'visium-mouse-brain.zip': '17b161cfa13f3e5af189eb32d05adaec',
     'visium-human-breast_cancer.zip': 'a48416fd41bd9a2bfeddbeedde452833',
     'seqfishplus-mouse-sscortex.zip': 'e610e9fdf954b3351058b9352944249a',
+    'slideseqv2-mouse-hippocampus.zip': 'e8ae8c56b7cf4ba3fe127dde72bb239a',   # added 2026-11-22 (plm_ot_multi_01)
 }
 BREAST_SAMPLE = 'V1_Breast_Cancer_Block_A_Section_1'
 BREAST_MEMBERS = {   # 10x files inside downstream_gene_correlation.zip (SHA256 computed locally 2026-11-21)

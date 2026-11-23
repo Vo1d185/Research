@@ -75,15 +75,20 @@ def fresh(path):
 
 # ------------------------------------------------------------------ step 1: UniProt
 def alt_products(entry):
-    """[(isoform_id, name, status)] of the ALTERNATIVE PRODUCTS comment, in UniProt order."""
+    """[(isoform_id, name, status)] of the ALTERNATIVE PRODUCTS comment, in UniProt order. One row per isoform:
+    an isoform can carry several ids (e.g. Ncam1 isoform 3 = P13595-3 and P13594-1, a secondary accession);
+    the id starting with the entry's own accession is used, otherwise the first one."""
+    acc = entry.get('primaryAccession', '')
     out = []
     for c in entry.get('comments', []):
         if c.get('commentType') != 'ALTERNATIVE PRODUCTS':
             continue
         for i in c.get('isoforms', []):
-            name = i.get('name', {}).get('value', '')
-            for x in i.get('isoformIds', []):
-                out.append((x, name, i.get('isoformSequenceStatus', '')))
+            ids = i.get('isoformIds', [])
+            if not ids:
+                continue
+            own = [x for x in ids if x.startswith(acc + '-')]
+            out.append(((own or ids)[0], i.get('name', {}).get('value', ''), i.get('isoformSequenceStatus', '')))
     return out
 
 
@@ -346,7 +351,10 @@ def import_scores(args):
     write_json(out/'score_report.json', report)
     print(json.dumps({k: report[k] for k in ['canonical_gate', 'n_pairs', 'n_pairs_2plus', 'n_combos',
                                             'n_combos_unscored', 'pairs_2plus_max_sprime_times_n']}, indent=2))
-    check(passed, 'canonical gate failed: canonical scores differ from Exp2; stop')
+    if args.smoke:
+        print('smoke: canonical gate recorded, not enforced', flush=True)
+    else:
+        check(passed, 'canonical gate failed: canonical scores differ from Exp2; stop')
 
 
 # ------------------------------------------------------------------ step 2: cases and expansion
@@ -629,6 +637,7 @@ def parser():
     i = sub.add_parser('import')
     for k in ('jobs', 'scores', 'isoforms', 'exp2-subunit-scores', 'output'):
         i.add_argument('--' + k, required=True)
+    i.add_argument('--smoke', action='store_true', help='record the canonical gate without enforcing it')
     c = sub.add_parser('cases'); c.add_argument('--output', required=True)
     r = sub.add_parser('run')
     for k in ('input', 'genes', 'db', 'designs', 'ppi-scores', 'protein-map', 'isoforms', 'combo-scores', 'cases',
