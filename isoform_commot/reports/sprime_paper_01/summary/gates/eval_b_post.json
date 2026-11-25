@@ -1,0 +1,34 @@
+{
+  "created_utc": "2026-11-25T11:37:46+00:00",
+  "dataset": "post",
+  "commot_rerun": {
+    "n": 164,
+    "mean": 0.1968167497014595,
+    "median": 0.18036113100560114
+  },
+  "receptor_only": {
+    "n": 164,
+    "mean": 0.18193966917595306,
+    "median": 0.16640510844372575
+  },
+  "commot_summary": {
+    "eps": 0.1,
+    "rho": 10.0,
+    "weights": "0.25 0.25 0.25 0.25",
+    "dis_thr_um": 726.1514455274156,
+    "niter": 10001,
+    "solves": 443,
+    "solves_at_cap": 25,
+    "solve_seconds": 2655.1
+  },
+  "agreement": {
+    "pairs": 250,
+    "defined": 250,
+    "both_zero": 0,
+    "spearman_median": 1.0,
+    "spearman_min": 0.9999999914174796,
+    "rel_l1_median": 2.9706871951796402e-08,
+    "rel_l1_max": 3.504478147089599e-08,
+    "reproduced": true
+  }
+}

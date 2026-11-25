@@ -1,0 +1,24 @@
+{
+  "created_utc": "2026-11-25T10:52:24+00:00",
+  "dataset": "breast",
+  "ours": {
+    "n": 192,
+    "mean": 0.23194024120493117,
+    "median": 0.2374255425494779
+  },
+  "paper": {
+    "n_eval": 192,
+    "median": 0.237,
+    "mean_notebook": 0.23194032950633572,
+    "n_hvg": 3068
+  },
+  "n_hvg": 3068,
+  "tolerance": 0.001,
+  "checks": {
+    "n_eval": true,
+    "median": true,
+    "mean": true,
+    "n_hvg": true
+  },
+  "reproduced": true
+}

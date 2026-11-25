@@ -1,0 +1,19 @@
+{
+  "case": "ours_raw",
+  "s": "raw",
+  "beta": 1.0,
+  "dataset": "breast",
+  "device": "cuda",
+  "eps": 0.1,
+  "rho": 10.0,
+  "nitermax": 50000,
+  "cutoff_um": 366.2349378705727,
+  "r0_um": 50.0,
+  "entries": 4736665,
+  "seconds": 722.5,
+  "error": "",
+  "niter": 50001,
+  "cap_reached": true,
+  "total_transport": 63416.979218483226,
+  "designs_sha256": "1872893632884711a0aaa8ae5d163e0c1bb0de114686cf44069326b4bce2c273"
+}

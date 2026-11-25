@@ -1,0 +1,19 @@
+{
+  "case": "ours_raw",
+  "s": "raw",
+  "beta": 1.0,
+  "dataset": "post",
+  "device": "cuda",
+  "eps": 0.1,
+  "rho": 10.0,
+  "nitermax": 50000,
+  "cutoff_um": 726.1514455274156,
+  "r0_um": 50.0,
+  "entries": 9992179,
+  "seconds": 1732.1,
+  "error": "",
+  "niter": 50001,
+  "cap_reached": true,
+  "total_transport": 43624.29576555852,
+  "designs_sha256": "fd55f9990e772fff696453d39958dfc75e3b1ba467d2aa8d4d8ebb7050c3bee5"
+}

@@ -1,0 +1,39 @@
+{
+  "case": "ours_sprime",
+  "s": "new S' (isoform level), uniform pi",
+  "beta": 1.0,
+  "dataset": "seqfish",
+  "device": "cuda",
+  "eps": 0.1,
+  "rho": 10.0,
+  "nitermax": 50000,
+  "cutoff_um": 103.0,
+  "r0_um": 50.0,
+  "members": 302,
+  "split_entities": 36,
+  "rows": 848,
+  "entries": 1943331,
+  "seconds": 187.1,
+  "error": "",
+  "niter": 50001,
+  "cap_reached": true,
+  "checks": {
+    "row_error": 2.656295322589486e-18,
+    "shape_error": 2.2860330754846236e-11,
+    "rows_checked": 4590,
+    "rows": 20314,
+    "kkt_shape_error": 1.7053025658242404e-13,
+    "kkt_components": 37,
+    "kkt_rows": 20314,
+    "kkt_cols": 19532,
+    "kkt_tol": 1e-07
+  },
+  "total_transport": 8733.878699422852,
+  "combo_scores_sha256": "ff400872b2d8a1e722c5b408caa4980af00c4189f56bd0da9dfd91c9c435a04b",
+  "s_eff": {
+    "min": 0.0001398953503741,
+    "max": 1.0,
+    "rows": 848
+  },
+  "smoke": false
+}

@@ -1,0 +1,39 @@
+{
+  "case": "ours_sprime",
+  "s": "new S' (isoform level), uniform pi",
+  "beta": 1.0,
+  "dataset": "breast",
+  "device": "cuda",
+  "eps": 0.1,
+  "rho": 10.0,
+  "nitermax": 50000,
+  "cutoff_um": 366.2349378705727,
+  "r0_um": 50.0,
+  "members": 462,
+  "split_entities": 85,
+  "rows": 1259,
+  "entries": 43979441,
+  "seconds": 3935.3,
+  "error": "",
+  "niter": 50001,
+  "cap_reached": true,
+  "checks": {
+    "row_error": 1.6051482366514244e-10,
+    "shape_error": 1.6096914452477557e-11,
+    "rows_checked": 74293,
+    "rows": 268905,
+    "kkt_shape_error": 3.126388037344441e-13,
+    "kkt_components": 109,
+    "kkt_rows": 268905,
+    "kkt_cols": 343549,
+    "kkt_tol": 1e-09
+  },
+  "total_transport": 63419.14663887063,
+  "combo_scores_sha256": "1a9f12975abebf941e9f3169a001a920f2b23c9ebcc8fb7cdb12a2f93958842c",
+  "s_eff": {
+    "min": 1.6725226107156045e-06,
+    "max": 1.0,
+    "rows": 1259
+  },
+  "smoke": false
+}

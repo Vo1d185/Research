@@ -1,0 +1,1008 @@
+{
+  "created_utc": "2026-11-25T13:14:48+00:00",
+  "plan": "reports/sprime_paper_01/plan.md",
+  "datasets": [
+    "post",
+    "breast",
+    "seqfish"
+  ],
+  "n_boot": 2000,
+  "seed": 1,
+  "pooled": "equal-weight mean of the dataset means; LR pairs resampled within datasets",
+  "status": {
+    "post": {
+      "ours_no_ppi": {
+        "error": "",
+        "niter": 50001,
+        "cap_reached": true,
+        "entries": 9992179,
+        "seconds": 1730.8,
+        "total_transport": 43636.091800501395,
+        "rows": null
+      },
+      "ours_raw": {
+        "error": "",
+        "niter": 50001,
+        "cap_reached": true,
+        "entries": 9992179,
+        "seconds": 1732.1,
+        "total_transport": 43624.29576555852,
+        "rows": null
+      },
+      "ours_sprime": {
+        "error": "",
+        "niter": 50001,
+        "cap_reached": true,
+        "entries": 21408483,
+        "seconds": 2662.1,
+        "total_transport": 43624.69728732077,
+        "rows": 475
+      },
+      "commot_rerun": {
+        "niter": 10001,
+        "solves": 443,
+        "solves_at_cap": 25,
+        "solve_seconds": 2655.1
+      }
+    },
+    "breast": {
+      "ours_no_ppi": {
+        "error": "",
+        "niter": 50001,
+        "cap_reached": true,
+        "entries": 4736665,
+        "seconds": 712.9,
+        "total_transport": 63419.535451318174,
+        "rows": null
+      },
+      "ours_raw": {
+        "error": "",
+        "niter": 50001,
+        "cap_reached": true,
+        "entries": 4736665,
+        "seconds": 722.5,
+        "total_transport": 63416.979218483226,
+        "rows": null
+      },
+      "ours_sprime": {
+        "error": "",
+        "niter": 50001,
+        "cap_reached": true,
+        "entries": 43979441,
+        "seconds": 3935.3,
+        "total_transport": 63419.14663887063,
+        "rows": 1259
+      },
+      "commot_rerun": {
+        "niter": 10001,
+        "solves": 526,
+        "solves_at_cap": 73,
+        "solve_seconds": 1403.6
+      }
+    },
+    "seqfish": {
+      "ours_no_ppi": {
+        "error": "",
+        "niter": 50001,
+        "cap_reached": true,
+        "entries": 1201851,
+        "seconds": 160.5,
+        "total_transport": 8733.878699422858,
+        "rows": null
+      },
+      "ours_raw": {
+        "error": "",
+        "niter": 50001,
+        "cap_reached": true,
+        "entries": 1201851,
+        "seconds": 105.0,
+        "total_transport": 8733.878699421082,
+        "rows": null
+      },
+      "ours_sprime": {
+        "error": "",
+        "niter": 50001,
+        "cap_reached": true,
+        "entries": 1943331,
+        "seconds": 187.1,
+        "total_transport": 8733.878699422852,
+        "rows": 848
+      },
+      "commot_rerun": {
+        "niter": 10001,
+        "solves": 832,
+        "solves_at_cap": 5,
+        "solve_seconds": 178.9
+      }
+    }
+  },
+  "metric": {
+    "spot": {
+      "post": {
+        "paper_output": {
+          "n": 164,
+          "mean": 0.1968167257059053,
+          "median": 0.18036113100560108
+        },
+        "commot_rerun": {
+          "n": 164,
+          "mean": 0.19681674970145943,
+          "median": 0.18036113100560108
+        },
+        "receptor_only": {
+          "n": 164,
+          "mean": 0.18193966917595303,
+          "median": 0.1664051084437257
+        },
+        "ours_no_ppi": {
+          "n": 164,
+          "mean": 0.20336918338349125,
+          "median": 0.1863157542675904
+        },
+        "ours_raw": {
+          "n": 164,
+          "mean": 0.20389849744715433,
+          "median": 0.18631114039509084
+        },
+        "ours_sprime": {
+          "n": 164,
+          "mean": 0.20295528027674015,
+          "median": 0.1865359881908008
+        }
+      },
+      "breast": {
+        "paper_output": {
+          "n": 192,
+          "mean": 0.2319402412049311,
+          "median": 0.2374255425494779
+        },
+        "commot_rerun": {
+          "n": 192,
+          "mean": 0.2328207920965458,
+          "median": 0.23877723883384905
+        },
+        "receptor_only": {
+          "n": 192,
+          "mean": 0.2162748699117941,
+          "median": 0.2253361574538363
+        },
+        "ours_no_ppi": {
+          "n": 192,
+          "mean": 0.2416834574312452,
+          "median": 0.24693138081231375
+        },
+        "ours_raw": {
+          "n": 192,
+          "mean": 0.24206952210060803,
+          "median": 0.2457166538423001
+        },
+        "ours_sprime": {
+          "n": 192,
+          "mean": 0.24029680035621434,
+          "median": 0.2455567551866863
+        }
+      },
+      "seqfish": {
+        "paper_output": {
+          "n": 519,
+          "mean": 0.23117288274904446,
+          "median": 0.2300727627493645
+        },
+        "commot_rerun": {
+          "n": 519,
+          "mean": 0.23116688292521045,
+          "median": 0.2300727627493645
+        },
+        "receptor_only": {
+          "n": 519,
+          "mean": 0.2316539810700785,
+          "median": 0.2305384292522435
+        },
+        "ours_no_ppi": {
+          "n": 519,
+          "mean": 0.2306147692403642,
+          "median": 0.2279455665176032
+        },
+        "ours_raw": {
+          "n": 519,
+          "mean": 0.23132837538664752,
+          "median": 0.2288995019127628
+        },
+        "ours_sprime": {
+          "n": 519,
+          "mean": 0.23073459341501598,
+          "median": 0.22839590104253
+        }
+      }
+    },
+    "cluster": {
+      "post": {
+        "paper_output": {
+          "n": 84,
+          "mean": 0.464095975247357,
+          "median": 0.5698028822981898
+        },
+        "commot_rerun": {
+          "n": 84,
+          "mean": 0.464095975247357,
+          "median": 0.5698028822981898
+        },
+        "receptor_only": {
+          "n": 84,
+          "mean": 0.4866621038706957,
+          "median": 0.5722151217959586
+        },
+        "ours_no_ppi": {
+          "n": 84,
+          "mean": 0.40072538865816704,
+          "median": 0.5128225940683708
+        },
+        "ours_raw": {
+          "n": 84,
+          "mean": 0.3191738269360551,
+          "median": 0.47521167715830825
+        },
+        "ours_sprime": {
+          "n": 84,
+          "mean": 0.3907873838790845,
+          "median": 0.5128225940683708
+        }
+      },
+      "breast": {
+        "paper_output": {
+          "n": 119,
+          "mean": 0.47021887496870407,
+          "median": 0.5594023904871687
+        },
+        "commot_rerun": {
+          "n": 119,
+          "mean": 0.44973363233954855,
+          "median": 0.5499999999999999
+        },
+        "receptor_only": {
+          "n": 119,
+          "mean": 0.5134520816946535,
+          "median": 0.5594023904871687
+        },
+        "ours_no_ppi": {
+          "n": 119,
+          "mean": 0.3055230364845619,
+          "median": 0.3166666666666666
+        },
+        "ours_raw": {
+          "n": 119,
+          "mean": 0.28629956875974716,
+          "median": 0.3051285766293647
+        },
+        "ours_sprime": {
+          "n": 119,
+          "mean": 0.2963761759979999,
+          "median": 0.3666666666666667
+        }
+      },
+      "seqfish": {
+        "paper_output": {
+          "n": 518,
+          "mean": 0.5778179269088952,
+          "median": 0.5941634276495318
+        },
+        "commot_rerun": {
+          "n": 518,
+          "mean": 0.5778179269088952,
+          "median": 0.5941634276495318
+        },
+        "receptor_only": {
+          "n": 518,
+          "mean": 0.590937785388734,
+          "median": 0.6147308792143071
+        },
+        "ours_no_ppi": {
+          "n": 518,
+          "mean": 0.5371689007302511,
+          "median": 0.5582045733917693
+        },
+        "ours_raw": {
+          "n": 518,
+          "mean": 0.550523932447565,
+          "median": 0.5805206255237298
+        },
+        "ours_sprime": {
+          "n": 518,
+          "mean": 0.5380626558965802,
+          "median": 0.5582045733917693
+        }
+      }
+    }
+  },
+  "decisions": {
+    "C1_sprime_vs_commot": {
+      "a": "ours_sprime",
+      "b": "commot_rerun",
+      "level": "cluster",
+      "per_dataset": {
+        "post": {
+          "delta": -0.07330859136827249,
+          "ci95": [
+            -0.09523783521273996,
+            -0.05250085361503975
+          ],
+          "label": "worse",
+          "pairs": 84,
+          "pairs_positive": 14,
+          "pairs_negative": 55
+        },
+        "breast": {
+          "delta": -0.15335745634154868,
+          "ci95": [
+            -0.1957379650008887,
+            -0.11176594213848712
+          ],
+          "label": "worse",
+          "pairs": 119,
+          "pairs_positive": 27,
+          "pairs_negative": 82
+        },
+        "seqfish": {
+          "delta": -0.039755271012315,
+          "ci95": [
+            -0.04943496761848746,
+            -0.030407238791817625
+          ],
+          "label": "worse",
+          "pairs": 518,
+          "pairs_positive": 167,
+          "pairs_negative": 296
+        }
+      },
+      "pooled": {
+        "delta": -0.08880710624071207,
+        "ci95": [
+          -0.1044605669103516,
+          -0.07304142459048309
+        ],
+        "label": "worse",
+        "datasets_positive": 0
+      }
+    },
+    "C2_sprime_vs_raw": {
+      "a": "ours_sprime",
+      "b": "ours_raw",
+      "level": "cluster",
+      "per_dataset": {
+        "post": {
+          "delta": 0.07161355694302951,
+          "ci95": [
+            0.02807785665188658,
+            0.11744544607597493
+          ],
+          "label": "improved",
+          "pairs": 84,
+          "pairs_positive": 31,
+          "pairs_negative": 19
+        },
+        "breast": {
+          "delta": 0.010076607238252683,
+          "ci95": [
+            -0.017287166724209914,
+            0.039535650110556236
+          ],
+          "label": "uncertain",
+          "pairs": 119,
+          "pairs_positive": 50,
+          "pairs_negative": 42
+        },
+        "seqfish": {
+          "delta": -0.012461276550984779,
+          "ci95": [
+            -0.02375249252603623,
+            -0.000911619554995411
+          ],
+          "label": "worse",
+          "pairs": 518,
+          "pairs_positive": 186,
+          "pairs_negative": 252
+        }
+      },
+      "pooled": {
+        "delta": 0.023076295876765806,
+        "ci95": [
+          0.005347712802807139,
+          0.041885982660931007
+        ],
+        "label": "improved",
+        "datasets_positive": 2
+      }
+    },
+    "C3_sprime_vs_no_s": {
+      "a": "ours_sprime",
+      "b": "ours_no_ppi",
+      "level": "cluster",
+      "per_dataset": {
+        "post": {
+          "delta": -0.009938004779082509,
+          "ci95": [
+            -0.022132288225297513,
+            0.0010961852308090248
+          ],
+          "label": "uncertain",
+          "pairs": 84,
+          "pairs_positive": 10,
+          "pairs_negative": 12
+        },
+        "breast": {
+          "delta": -0.009146860486562033,
+          "ci95": [
+            -0.029444235345658192,
+            0.00963239485246025
+          ],
+          "label": "uncertain",
+          "pairs": 119,
+          "pairs_positive": 18,
+          "pairs_negative": 34
+        },
+        "seqfish": {
+          "delta": 0.0008937551663290502,
+          "ci95": [
+            -0.002558343402302138,
+            0.004503325156087985
+          ],
+          "label": "uncertain",
+          "pairs": 518,
+          "pairs_positive": 99,
+          "pairs_negative": 88
+        }
+      },
+      "pooled": {
+        "delta": -0.006063703366438497,
+        "ci95": [
+          -0.014319228192126346,
+          0.001335742790673898
+        ],
+        "label": "uncertain",
+        "datasets_positive": 1
+      }
+    },
+    "C4_raw_vs_commot": {
+      "a": "ours_raw",
+      "b": "commot_rerun",
+      "level": "cluster",
+      "per_dataset": {
+        "post": {
+          "delta": -0.14492214831130198,
+          "ci95": [
+            -0.19227599099495013,
+            -0.09788986825195889
+          ],
+          "label": "worse",
+          "pairs": 84,
+          "pairs_positive": 16,
+          "pairs_negative": 54
+        },
+        "breast": {
+          "delta": -0.16343406357980134,
+          "ci95": [
+            -0.21315859776010385,
+            -0.11407647744308239
+          ],
+          "label": "worse",
+          "pairs": 119,
+          "pairs_positive": 24,
+          "pairs_negative": 79
+        },
+        "seqfish": {
+          "delta": -0.02729399446133022,
+          "ci95": [
+            -0.039484388105424414,
+            -0.01579770258036149
+          ],
+          "label": "worse",
+          "pairs": 518,
+          "pairs_positive": 201,
+          "pairs_negative": 263
+        }
+      },
+      "pooled": {
+        "delta": -0.11188340211747784,
+        "ci95": [
+          -0.13599529861388898,
+          -0.08870107001235684
+        ],
+        "label": "worse",
+        "datasets_positive": 0
+      }
+    },
+    "C5_raw_vs_no_s": {
+      "a": "ours_raw",
+      "b": "ours_no_ppi",
+      "level": "cluster",
+      "per_dataset": {
+        "post": {
+          "delta": -0.08155156172211202,
+          "ci95": [
+            -0.12651485793362638,
+            -0.04018509861766235
+          ],
+          "label": "worse",
+          "pairs": 84,
+          "pairs_positive": 15,
+          "pairs_negative": 32
+        },
+        "breast": {
+          "delta": -0.019223467724814716,
+          "ci95": [
+            -0.04688224526815227,
+            0.008640525627073578
+          ],
+          "label": "uncertain",
+          "pairs": 119,
+          "pairs_positive": 36,
+          "pairs_negative": 51
+        },
+        "seqfish": {
+          "delta": 0.013355031717313828,
+          "ci95": [
+            0.0023567063761372807,
+            0.024612459769539047
+          ],
+          "label": "improved",
+          "pairs": 518,
+          "pairs_positive": 241,
+          "pairs_negative": 174
+        }
+      },
+      "pooled": {
+        "delta": -0.029139999243204304,
+        "ci95": [
+          -0.047842945443306605,
+          -0.0109986099547869
+        ],
+        "label": "worse",
+        "datasets_positive": 1
+      }
+    },
+    "S1_sprime_vs_commot": {
+      "a": "ours_sprime",
+      "b": "commot_rerun",
+      "level": "spot",
+      "per_dataset": {
+        "post": {
+          "delta": 0.006138530575280695,
+          "ci95": [
+            0.0035975961805766957,
+            0.008759857880685139
+          ],
+          "label": "improved",
+          "pairs": 164,
+          "pairs_positive": 149,
+          "pairs_negative": 9
+        },
+        "breast": {
+          "delta": 0.007476008259668543,
+          "ci95": [
+            0.00516109941722338,
+            0.010216898285870081
+          ],
+          "label": "improved",
+          "pairs": 192,
+          "pairs_positive": 173,
+          "pairs_negative": 18
+        },
+        "seqfish": {
+          "delta": -0.00043228951019447026,
+          "ci95": [
+            -0.0008720100742777365,
+            -1.1172410206194229e-05
+          ],
+          "label": "worse",
+          "pairs": 519,
+          "pairs_positive": 260,
+          "pairs_negative": 248
+        }
+      },
+      "pooled": {
+        "delta": 0.004394083108251589,
+        "ci95": [
+          0.003192350583225318,
+          0.005628457989539177
+        ],
+        "label": "improved",
+        "datasets_positive": 2
+      }
+    },
+    "S2_sprime_vs_raw": {
+      "a": "ours_sprime",
+      "b": "ours_raw",
+      "level": "spot",
+      "per_dataset": {
+        "post": {
+          "delta": -0.0009432171704141539,
+          "ci95": [
+            -0.002265250673358331,
+            0.0002041471746153406
+          ],
+          "label": "uncertain",
+          "pairs": 164,
+          "pairs_positive": 80,
+          "pairs_negative": 72
+        },
+        "breast": {
+          "delta": -0.001772721744393679,
+          "ci95": [
+            -0.0034390819723310066,
+            -0.0003019155289664309
+          ],
+          "label": "worse",
+          "pairs": 192,
+          "pairs_positive": 72,
+          "pairs_negative": 115
+        },
+        "seqfish": {
+          "delta": -0.0005937819716315118,
+          "ci95": [
+            -0.0009042768411067904,
+            -0.00027979782525513233
+          ],
+          "label": "worse",
+          "pairs": 519,
+          "pairs_positive": 200,
+          "pairs_negative": 302
+        }
+      },
+      "pooled": {
+        "delta": -0.0011032402954797816,
+        "ci95": [
+          -0.0017883717747000235,
+          -0.00046507808377921263
+        ],
+        "label": "worse",
+        "datasets_positive": 0
+      }
+    },
+    "S3_sprime_vs_no_s": {
+      "a": "ours_sprime",
+      "b": "ours_no_ppi",
+      "level": "spot",
+      "per_dataset": {
+        "post": {
+          "delta": -0.00041390310675112137,
+          "ci95": [
+            -0.0010349043618859406,
+            0.00013208406323138522
+          ],
+          "label": "uncertain",
+          "pairs": 164,
+          "pairs_positive": 14,
+          "pairs_negative": 38
+        },
+        "breast": {
+          "delta": -0.0013866570750308354,
+          "ci95": [
+            -0.0028947534934203783,
+            5.276241796690853e-06
+          ],
+          "label": "uncertain",
+          "pairs": 192,
+          "pairs_positive": 64,
+          "pairs_negative": 114
+        },
+        "seqfish": {
+          "delta": 0.00011982417465183036,
+          "ci95": [
+            -2.4458088867161065e-05,
+            0.0002475869844053887
+          ],
+          "label": "uncertain",
+          "pairs": 519,
+          "pairs_positive": 307,
+          "pairs_negative": 143
+        }
+      },
+      "pooled": {
+        "delta": -0.0005602453357100421,
+        "ci95": [
+          -0.0011208271615850147,
+          -6.233389330038661e-05
+        ],
+        "label": "worse",
+        "datasets_positive": 1
+      }
+    }
+  },
+  "descriptive": {
+    "no_s_vs_commot_cluster": {
+      "a": "ours_no_ppi",
+      "b": "commot_rerun",
+      "level": "cluster",
+      "per_dataset": {
+        "post": {
+          "delta": -0.06337058658918997,
+          "ci95": [
+            -0.08399873028694142,
+            -0.043469081110501656
+          ],
+          "label": "worse",
+          "pairs": 84,
+          "pairs_positive": 16,
+          "pairs_negative": 52
+        },
+        "breast": {
+          "delta": -0.1442105958549866,
+          "ci95": [
+            -0.18769765222339194,
+            -0.10236341885771934
+          ],
+          "label": "worse",
+          "pairs": 119,
+          "pairs_positive": 28,
+          "pairs_negative": 79
+        },
+        "seqfish": {
+          "delta": -0.040649026178644056,
+          "ci95": [
+            -0.050094624700460375,
+            -0.031389539142244606
+          ],
+          "label": "worse",
+          "pairs": 518,
+          "pairs_positive": 167,
+          "pairs_negative": 298
+        }
+      },
+      "pooled": {
+        "delta": -0.08274340287427354,
+        "ci95": [
+          -0.09910494323186482,
+          -0.06730279267634129
+        ],
+        "label": "worse",
+        "datasets_positive": 0
+      }
+    },
+    "receptor_only_vs_commot_cluster": {
+      "a": "receptor_only",
+      "b": "commot_rerun",
+      "level": "cluster",
+      "per_dataset": {
+        "post": {
+          "delta": 0.022566128623338604,
+          "ci95": [
+            -0.009779415680900844,
+            0.05931657849785792
+          ],
+          "label": "uncertain",
+          "pairs": 84,
+          "pairs_positive": 35,
+          "pairs_negative": 37
+        },
+        "breast": {
+          "delta": 0.06371844935510501,
+          "ci95": [
+            0.021109131494242234,
+            0.10694147339120014
+          ],
+          "label": "improved",
+          "pairs": 119,
+          "pairs_positive": 65,
+          "pairs_negative": 36
+        },
+        "seqfish": {
+          "delta": 0.013119858479838728,
+          "ci95": [
+            0.00829343455410081,
+            0.01804349673785554
+          ],
+          "label": "improved",
+          "pairs": 518,
+          "pairs_positive": 217,
+          "pairs_negative": 123
+        }
+      },
+      "pooled": {
+        "delta": 0.03313481215276078,
+        "ci95": [
+          0.015152321208563609,
+          0.051695958529362394
+        ],
+        "label": "improved",
+        "datasets_positive": 3
+      }
+    },
+    "raw_vs_commot_spot": {
+      "a": "ours_raw",
+      "b": "commot_rerun",
+      "level": "spot",
+      "per_dataset": {
+        "post": {
+          "delta": 0.007081747745694852,
+          "ci95": [
+            0.0045761825669646105,
+            0.009746117344231628
+          ],
+          "label": "improved",
+          "pairs": 164,
+          "pairs_positive": 144,
+          "pairs_negative": 14
+        },
+        "breast": {
+          "delta": 0.009248730004062223,
+          "ci95": [
+            0.006564206847999376,
+            0.012045640848626141
+          ],
+          "label": "improved",
+          "pairs": 192,
+          "pairs_positive": 181,
+          "pairs_negative": 9
+        },
+        "seqfish": {
+          "delta": 0.0001614924614370416,
+          "ci95": [
+            -0.0003614313649818191,
+            0.0006241954576361867
+          ],
+          "label": "uncertain",
+          "pairs": 519,
+          "pairs_positive": 278,
+          "pairs_negative": 230
+        }
+      },
+      "pooled": {
+        "delta": 0.005497323403731372,
+        "ci95": [
+          0.004192890386174067,
+          0.006784018899864988
+        ],
+        "label": "improved",
+        "datasets_positive": 3
+      }
+    },
+    "raw_vs_no_s_spot": {
+      "a": "ours_raw",
+      "b": "ours_no_ppi",
+      "level": "spot",
+      "per_dataset": {
+        "post": {
+          "delta": 0.0005293140636630324,
+          "ci95": [
+            -0.0005428124824820643,
+            0.0016976274596146132
+          ],
+          "label": "uncertain",
+          "pairs": 164,
+          "pairs_positive": 74,
+          "pairs_negative": 78
+        },
+        "breast": {
+          "delta": 0.00038606466936284313,
+          "ci95": [
+            -0.00038349634772023833,
+            0.001150595911914354
+          ],
+          "label": "uncertain",
+          "pairs": 192,
+          "pairs_positive": 99,
+          "pairs_negative": 82
+        },
+        "seqfish": {
+          "delta": 0.0007136061462833422,
+          "ci95": [
+            0.0004281153696801676,
+            0.001004152561678688
+          ],
+          "label": "improved",
+          "pairs": 519,
+          "pairs_positive": 301,
+          "pairs_negative": 198
+        }
+      },
+      "pooled": {
+        "delta": 0.0005429949597697393,
+        "ci95": [
+          9.386635755479914e-05,
+          0.0010073763156673529
+        ],
+        "label": "improved",
+        "datasets_positive": 3
+      }
+    },
+    "no_s_vs_commot_spot": {
+      "a": "ours_no_ppi",
+      "b": "commot_rerun",
+      "level": "spot",
+      "per_dataset": {
+        "post": {
+          "delta": 0.006552433682031817,
+          "ci95": [
+            0.004249828723764559,
+            0.009044857492302936
+          ],
+          "label": "improved",
+          "pairs": 164,
+          "pairs_positive": 150,
+          "pairs_negative": 8
+        },
+        "breast": {
+          "delta": 0.008862665334699378,
+          "ci95": [
+            0.006176201342596361,
+            0.011633651040882188
+          ],
+          "label": "improved",
+          "pairs": 192,
+          "pairs_positive": 179,
+          "pairs_negative": 11
+        },
+        "seqfish": {
+          "delta": -0.0005521136848463006,
+          "ci95": [
+            -0.0010101107832557576,
+            -0.00013676733659845973
+          ],
+          "label": "worse",
+          "pairs": 519,
+          "pairs_positive": 256,
+          "pairs_negative": 252
+        }
+      },
+      "pooled": {
+        "delta": 0.004954328443961631,
+        "ci95": [
+          0.0037169828492645295,
+          0.006242402940228186
+        ],
+        "label": "improved",
+        "datasets_positive": 2
+      }
+    },
+    "receptor_only_vs_commot_spot": {
+      "a": "receptor_only",
+      "b": "commot_rerun",
+      "level": "spot",
+      "per_dataset": {
+        "post": {
+          "delta": -0.014877080525506414,
+          "ci95": [
+            -0.02291558069271128,
+            -0.008725192394464926
+          ],
+          "label": "worse",
+          "pairs": 164,
+          "pairs_positive": 31,
+          "pairs_negative": 130
+        },
+        "breast": {
+          "delta": -0.016545922184751684,
+          "ci95": [
+            -0.02267300847429127,
+            -0.01146485414578931
+          ],
+          "label": "worse",
+          "pairs": 192,
+          "pairs_positive": 22,
+          "pairs_negative": 169
+        },
+        "seqfish": {
+          "delta": 0.0004870981448680302,
+          "ci95": [
+            0.00011035378351806468,
+            0.0008654486090970708
+          ],
+          "label": "improved",
+          "pairs": 519,
+          "pairs_positive": 321,
+          "pairs_negative": 187
+        }
+      },
+      "pooled": {
+        "delta": -0.010311968188463356,
+        "ci95": [
+          -0.013594366619140215,
+          -0.00765607883863624
+        ],
+        "label": "worse",
+        "datasets_positive": 1
+      }
+    }
+  },
+  "note": "decisions C1-C5 (cluster level) and S1-S3 (spot level) are pre-registered; descriptive rows are not"
+}

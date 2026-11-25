@@ -1,0 +1,39 @@
+{
+  "case": "ours_sprime",
+  "s": "new S' (isoform level), uniform pi",
+  "beta": 1.0,
+  "dataset": "post",
+  "device": "cuda",
+  "eps": 0.1,
+  "rho": 10.0,
+  "nitermax": 50000,
+  "cutoff_um": 726.1514455274156,
+  "r0_um": 50.0,
+  "members": 276,
+  "split_entities": 41,
+  "rows": 475,
+  "entries": 21408483,
+  "seconds": 2662.1,
+  "error": "",
+  "niter": 50001,
+  "cap_reached": true,
+  "checks": {
+    "row_error": 7.484475867980964e-11,
+    "shape_error": 1.8337304341398434e-11,
+    "rows_checked": 30225,
+    "rows": 100804,
+    "kkt_shape_error": 1.7053025658242404e-13,
+    "kkt_components": 43,
+    "kkt_rows": 100804,
+    "kkt_cols": 149566,
+    "kkt_tol": 1e-09
+  },
+  "total_transport": 43624.69728732077,
+  "combo_scores_sha256": "ff400872b2d8a1e722c5b408caa4980af00c4189f56bd0da9dfd91c9c435a04b",
+  "s_eff": {
+    "min": 6.695217337250882e-05,
+    "max": 1.0,
+    "rows": 475
+  },
+  "smoke": false
+}

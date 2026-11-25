@@ -1,0 +1,32 @@
+{
+  "created_utc": "2026-11-25T12:08:42+00:00",
+  "committed": "reports/stage2_ppi_03/summary/b_line/seqfish_per_lr.csv",
+  "tolerance": {
+    "mean": 5e-05,
+    "max": 0.01
+  },
+  "conditions": {
+    "commot_rerun": {
+      "pairs": 519,
+      "same_pairs": true,
+      "max_abs_diff": 0.0,
+      "mean_abs_diff": 0.0,
+      "passed": true
+    },
+    "ours_no_ppi": {
+      "pairs": 519,
+      "same_pairs": true,
+      "max_abs_diff": 0.0,
+      "mean_abs_diff": 0.0,
+      "passed": true
+    },
+    "ours_raw": {
+      "pairs": 519,
+      "same_pairs": true,
+      "max_abs_diff": 0.0,
+      "mean_abs_diff": 0.0,
+      "passed": true
+    }
+  },
+  "passed": true
+}

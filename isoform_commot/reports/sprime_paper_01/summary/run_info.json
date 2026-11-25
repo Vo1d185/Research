@@ -1,0 +1,6 @@
+{
+  "plan": "reports/sprime_paper_01/plan.md", "plan_commit": "27c6da692992207fa7c164ad4d7c86e79313dd63", "head_commit": "3aa19cf2e49a0f6c459930b813ffc7937e4daf53",
+  "smoke": 0, "resumed": 0, "runs_dir": "analysis_paper_main", "scores": "reports/sprime_paper_01/scores", "datasets": "post breast seqfish",
+  "jobs": 3, "gpu_jobs": 3, "commot_wall_seconds": 2689, "gpu_wall_seconds": 5738, "test_nitermax": "none",
+  "run_started_utc": "2026-11-25T10:51:40Z", "run_finished_utc": "2026-11-25T13:14:48Z"
+}

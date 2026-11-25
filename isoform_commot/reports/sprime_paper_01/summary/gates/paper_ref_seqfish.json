@@ -1,0 +1,24 @@
+{
+  "created_utc": "2026-11-25T10:52:48+00:00",
+  "dataset": "seqfish",
+  "ours": {
+    "n": 519,
+    "mean": 0.23117288274904446,
+    "median": 0.23007276274936453
+  },
+  "paper": {
+    "n_eval": 519,
+    "median": 0.23,
+    "mean_notebook": 0.2312192487386623,
+    "n_hvg": 4797
+  },
+  "n_hvg": 4797,
+  "tolerance": 0.001,
+  "checks": {
+    "n_eval": true,
+    "median": true,
+    "mean": true,
+    "n_hvg": true
+  },
+  "reproduced": true
+}
