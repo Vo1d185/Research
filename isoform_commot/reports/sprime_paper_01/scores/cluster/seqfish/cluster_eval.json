@@ -1,0 +1,35 @@
+{
+  "created_utc": "2026-11-25T08:25:05+00:00",
+  "dataset": "seqfish",
+  "species": "mouse",
+  "input": "/home/liu/Research/isoform_commot/stage2_input_xb_seqfish",
+  "input_lr_sha256": "a7b8ea43174241945a77ab0d0f63f4c31280c5ec7e2cd60ecc4f10b00d69a447",
+  "paper_output_sha256": "0e9e4f6164393ab698b31f48957606c2c619eff5ac51a3890e760ed0901cd3fb",
+  "label_source": "seqfishplus-mouse-sscortex.zip:seqfishplus-mouse-sscortex/data/celltype_annotation.csv (Giotto cell types, as the notebook)",
+  "n_spots": 523,
+  "n_clusters": 12,
+  "cluster_sizes": {
+    "Adarb2 iNeuron": 18,
+    "L2/3 eNeuron": 74,
+    "L4 eNeuron": 96,
+    "L5 eNeuron": 64,
+    "L6 eNeuron": 124,
+    "Lhx6 iNeuron": 29,
+    "OPC": 18,
+    "Olig": 15,
+    "astrocytes": 31,
+    "endothelial": 33,
+    "microglia": 11,
+    "mural": 10
+  },
+  "n_pairs": 598,
+  "n_keep10": 597,
+  "n_hvg": 4797,
+  "de": {
+    "method": "scanpy rank_genes_groups(method='wilcoxon'), defaults",
+    "scanpy": "1.12.4",
+    "p_max": 0.05,
+    "rule": "pval <= 0.05 and score > 0"
+  },
+  "cluster_eval_sha256": "17dc4fc87cb414acfaf1e0c8c33d1ad8828095964fbcb0540bfe8f9888988316"
+}

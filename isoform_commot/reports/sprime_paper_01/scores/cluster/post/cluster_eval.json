@@ -1,0 +1,36 @@
+{
+  "created_utc": "2026-11-25T08:24:22+00:00",
+  "dataset": "post",
+  "species": "mouse",
+  "input": "/home/liu/Research/isoform_commot/stage2_input_xb_post",
+  "input_lr_sha256": "22299cccc2d6a0b83859688fe8ab8eb5ba1a1a600f860a6cc13b5e37ee34ea18",
+  "paper_output_sha256": "a84cb8b2578ad9f4689d8a9a05854086e93fb07014408cdbb3b76be4640e3dc7",
+  "label_source": "obs['leiden'] of the paper output (as the notebook)",
+  "n_spots": 3355,
+  "n_clusters": 13,
+  "cluster_sizes": {
+    "cluster_0": 570,
+    "cluster_1": 370,
+    "cluster_10": 177,
+    "cluster_11": 110,
+    "cluster_12": 16,
+    "cluster_2": 298,
+    "cluster_3": 285,
+    "cluster_4": 284,
+    "cluster_5": 279,
+    "cluster_6": 263,
+    "cluster_7": 243,
+    "cluster_8": 241,
+    "cluster_9": 219
+  },
+  "n_pairs": 250,
+  "n_keep10": 130,
+  "n_hvg": 2793,
+  "de": {
+    "method": "scanpy rank_genes_groups(method='wilcoxon'), defaults",
+    "scanpy": "1.12.4",
+    "p_max": 0.05,
+    "rule": "pval <= 0.05 and score > 0"
+  },
+  "cluster_eval_sha256": "90eee448869e81a0b636a5b17b5fe6a2b32fc8cf80d043274d82a8773323a331"
+}

@@ -1,0 +1,6 @@
+{
+  "plan": "reports/sprime_paper_01/plan.md", "plan_commit": "27c6da692992207fa7c164ad4d7c86e79313dd63", "head_commit": "2c61757a9cc06d8d6187e9cf2dc7af4272d125c2",
+  "smoke": 0, "runs_dir": "analysis_paper_prep", "b_scores": "reports/stage2_ppi_03/scores", "zenodo_dir": "data/zenodo_7272562", "work": "data/paper_outputs",
+  "checkpoint_name": "danliu1226/PLM-interact-650M-humanV12", "checkpoint_revision": "2d0e7fb3deef94efa3f217daccc79092a6a42ceb",
+  "run_started_utc": "2026-11-25T08:23:52Z", "run_finished_utc": "2026-11-25T08:34:41Z"
+}

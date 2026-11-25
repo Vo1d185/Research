@@ -1,0 +1,23 @@
+{
+  "created_utc": "2026-11-25T08:24:58+00:00",
+  "dataset": "breast",
+  "ours": {
+    "n": 119,
+    "mean": 0.470218874968704,
+    "median": 0.5594023904871687
+  },
+  "keep10": 190,
+  "notebook": {
+    "keep10": 190,
+    "n": 119,
+    "mean": 0.470218874968704
+  },
+  "tolerance": 0.001,
+  "checks": {
+    "keep10": true,
+    "n": true,
+    "mean": true
+  },
+  "reproduced": true,
+  "mean_abs_diff": 0.0
+}

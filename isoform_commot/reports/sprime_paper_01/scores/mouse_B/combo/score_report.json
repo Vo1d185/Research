@@ -1,0 +1,129 @@
+{
+  "created_utc": "2026-11-25T08:29:35+00:00",
+  "jobs": {
+    "created_utc": "2026-11-25T08:25:15+00:00",
+    "inputs": {
+      "/home/liu/Research/isoform_commot/stage2_input_xb_post": {
+        "lr.csv": "22299cccc2d6a0b83859688fe8ab8eb5ba1a1a600f860a6cc13b5e37ee34ea18",
+        "entities.csv": "4c13a6ebd3f841ac642039334a3b901c0dd816740099cc2ca6b0e0babf20f876"
+      },
+      "/home/liu/Research/isoform_commot/stage2_input_xb_seqfish": {
+        "lr.csv": "a7b8ea43174241945a77ab0d0f63f4c31280c5ec7e2cd60ecc4f10b00d69a447",
+        "entities.csv": "a28fc77c87ab36084ac7d5d0456b9551f645417286239f72d7f0706f233cc4b2"
+      }
+    },
+    "isoforms": "/home/liu/Research/isoform_commot/reports/sprime_paper_01/scores/mouse_B/isoforms",
+    "uniprot_release": "2026_04",
+    "isoforms_csv_sha256": "60adbe8ea18e1ddcfaaf700ab4c5f06343d5b78c92320d9e08eb54c9b20b4e74",
+    "limit_pairs": 0,
+    "seed": 0,
+    "n_pairs": 679,
+    "n_pairs_2plus_combos": 148,
+    "n_combos": 1039,
+    "n_combos_incomplete": 2,
+    "split_entities": [
+      "Angptl1",
+      "Artn",
+      "Bdnf",
+      "Bmp5",
+      "Bmp8a",
+      "Calcr",
+      "Cd4",
+      "Cd44",
+      "Csf1",
+      "Cxcl12",
+      "Eda",
+      "Erbb4",
+      "Fgf5",
+      "Fgfr1",
+      "Fgfr2",
+      "Fgfr3",
+      "Fgfr4",
+      "Flt3l",
+      "Gdnf",
+      "Gpr19",
+      "Gpr37",
+      "Gpr83",
+      "Igf1",
+      "Igf2",
+      "Ighm",
+      "Il16",
+      "Il34",
+      "Kdr",
+      "Kit",
+      "Kitl",
+      "Lepr",
+      "Lgals9",
+      "Mcam",
+      "Mpl",
+      "Npr2",
+      "Npy1r",
+      "Nrg2",
+      "Ntrk2",
+      "Ntrk3",
+      "Oprl1",
+      "Pdgfa",
+      "Pdgfd",
+      "Pdgfra",
+      "Pdgfrb",
+      "Postn",
+      "Sdc1",
+      "Sema3f",
+      "Sort1",
+      "Sstr2",
+      "Thpo",
+      "Tyro3",
+      "Vegfa",
+      "Vegfb",
+      "Vegfc",
+      "Wnt10b",
+      "Wnt5a"
+    ],
+    "n_sequence_pairs": 907,
+    "n_jobs": 1814,
+    "max_tokens": 4688,
+    "n_jobs_over_official_max_tokens": 266,
+    "plm_input_sha256": "36f22edd36db0898a7498ab14efc2bc6f3c990ab94a14d78d129d6a3c082d2cc",
+    "combos_sha256": "424c839c4cc281544f5a9168d75c377a1a1bc32f96b2f2f4e30a14b0202a7987"
+  },
+  "scores_sha256": "4f5314c1eb1d4e6aa0db3cf9b84f8e9fa24403ffbb80d3d18dac3ead1cc383fc",
+  "combo_scores_sha256": "ff400872b2d8a1e722c5b408caa4980af00c4189f56bd0da9dfd91c9c435a04b",
+  "model": {
+    "checkpoint_name": "danliu1226/PLM-interact-650M-humanV12",
+    "checkpoint_revision": "2d0e7fb3deef94efa3f217daccc79092a6a42ceb",
+    "checkpoint_sha256": "92565937d65a9b91a4e897c99653c972b99cfe37067eb42d9e783af688350547",
+    "base_model": "models/esm2_t33_650M_UR50D",
+    "torch": "2.4.1+cu121",
+    "transformers": "4.40.1",
+    "device": "cuda:0"
+  },
+  "canonical_gate": {
+    "n_keys": 559,
+    "max_abs_diff": 1.1102230246251565e-16,
+    "tolerance": 0.0001,
+    "passed": true
+  },
+  "n_pairs": 679,
+  "n_pairs_2plus": 148,
+  "n_combos": 1039,
+  "n_combos_unscored": 2,
+  "pairs_2plus_sprime_spread": {
+    "q05_25_50_75_95": [
+      9.65474630205132e-05,
+      0.01671675113787241,
+      0.20650454645066124,
+      0.4668597673878184,
+      0.9185240994024456
+    ]
+  },
+  "pairs_2plus_max_sprime_times_n": {
+    "q05_25_50_75_95": [
+      1.0000965474630206,
+      1.0167167511378723,
+      1.304474689014464,
+      1.6289363189476538,
+      2.17210067021173
+    ]
+  },
+  "note": "max S' x n = 1 means all combinations of the pair scored the same (S' = 1/n)."
+}

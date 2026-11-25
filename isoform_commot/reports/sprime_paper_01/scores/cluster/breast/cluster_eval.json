@@ -1,0 +1,32 @@
+{
+  "created_utc": "2026-11-25T08:24:44+00:00",
+  "dataset": "breast",
+  "species": "human",
+  "input": "/home/liu/Research/isoform_commot/stage2_input_xb_breast",
+  "input_lr_sha256": "2783cb387adca2bfd9301c50586965368699726fbd1a38a7faa19785df7bbe6f",
+  "paper_output_sha256": "3fc4afbf31bc5b391f3a4951b8e1326e992b573a3294ce34211a4fad65afb820",
+  "label_source": "obs['leiden'] of the paper output (as the notebook)",
+  "n_spots": 3798,
+  "n_clusters": 9,
+  "cluster_sizes": {
+    "cluster_0": 1270,
+    "cluster_1": 495,
+    "cluster_2": 481,
+    "cluster_3": 434,
+    "cluster_4": 377,
+    "cluster_5": 369,
+    "cluster_6": 187,
+    "cluster_7": 170,
+    "cluster_8": 15
+  },
+  "n_pairs": 300,
+  "n_keep10": 190,
+  "n_hvg": 3068,
+  "de": {
+    "method": "scanpy rank_genes_groups(method='wilcoxon'), defaults",
+    "scanpy": "1.12.4",
+    "p_max": 0.05,
+    "rule": "pval <= 0.05 and score > 0"
+  },
+  "cluster_eval_sha256": "f38d61aef689f01431046c8067fe111680102b4a8929412ccbb433ec6eba894c"
+}
