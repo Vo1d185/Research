@@ -54,6 +54,47 @@ class TestIsoforms(unittest.TestCase):
             so.parse_fasta('>sp|P1-3|X\nMKV\n', 'P1-2')
 
 
+class TestFetchRetry(unittest.TestCase):
+    """sprime_paper_01 amendment_01: network failures are retried; other HTTP errors are not."""
+
+    class Resp:
+        def __init__(self, text):
+            self.text, self.headers = text, {'X-UniProt-Release': '2026_04'}
+        def __enter__(self):
+            return self
+        def __exit__(self, *a):
+            return False
+        def read(self):
+            return self.text.encode()
+
+    def opener(self, failures):
+        calls = []
+        def op(url):
+            calls.append(url)
+            if len(calls) <= len(failures):
+                raise failures[len(calls) - 1]
+            return self.Resp('ok')
+        return op, calls
+
+    def test_retries(self):
+        import http.client
+        import socket
+        from urllib.error import HTTPError, URLError
+        waits = []
+        fails = [http.client.RemoteDisconnected('closed'), TimeoutError(), socket.timeout(), URLError('reset'),
+                 ConnectionResetError(), HTTPError('u', 503, 'busy', {}, None)]
+        op, calls = self.opener(fails[:5])
+        self.assertEqual(so.get_text('u', opener=op, wait=waits.append), ('ok', '2026_04'))
+        self.assertEqual(len(calls), 6); self.assertEqual(waits, [0, 1, 2, 3, 4])
+        op, calls = self.opener(fails)                                   # 6 failures = all attempts used
+        with self.assertRaises(HTTPError):
+            so.get_text('u', opener=op, wait=lambda k: None)
+        op, calls = self.opener([HTTPError('u', 404, 'missing', {}, None)])
+        with self.assertRaises(HTTPError):                               # not retried
+            so.get_text('u', opener=op, wait=lambda k: None)
+        self.assertEqual(len(calls), 1)
+
+
 class TestCombos(unittest.TestCase):
     def setUp(self):
         self.iso = toy_isoforms()

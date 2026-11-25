@@ -13,7 +13,7 @@
 # B line of expanded Exp2) for our cost (eps 0.1, rho 10). --runs is git-ignored (analysis*/); --results is committed.
 set -euo pipefail
 
-PLAN=reports/sprime_paper_01/plan.md
+PLAN=reports/sprime_paper_01/plan.md ; AMEND=reports/sprime_paper_01/amendment_01.md
 BENCH_ENV=commot-research ; GPU_ENV=inject-gpu ; CONDA=${CONDA_EXE:-conda}
 RUNS= ; RES= ; JOBS=3 ; GPU_JOBS=3 ; SMOKE=0 ; RESUME=0 ; TEST_NITER=
 SCORES=reports/sprime_paper_01/scores ; B_SCORES=reports/stage2_ppi_03/scores
@@ -36,8 +36,10 @@ if [[ $SMOKE -eq 1 ]]; then
 else
   [[ -n "$RES" ]] || { echo "--results is required for the main run" >&2; exit 2; }
   [[ -e "$RES" ]] && { echo "$RES exists; use a new --results" >&2; exit 1; }
-  git ls-files --error-unmatch "$PLAN" >/dev/null 2>&1 || { echo "$PLAN is not committed" >&2; exit 1; }
-  git diff --quiet HEAD -- "$PLAN" || { echo "$PLAN has uncommitted changes" >&2; exit 1; }
+  for f in "$PLAN" "$AMEND"; do
+    git ls-files --error-unmatch "$f" >/dev/null 2>&1 || { echo "$f is not committed" >&2; exit 1; }
+  done
+  git diff --quiet HEAD -- "$PLAN" "$AMEND" || { echo "$PLAN or $AMEND has uncommitted changes" >&2; exit 1; }
   git ls-files --error-unmatch "$SCORES/run_info.json" >/dev/null 2>&1 || { echo "step 1 results are not committed" >&2; exit 1; }
   [[ -z "$TEST_NITER" ]] || { echo "--test-nitermax is not allowed in the main run" >&2; exit 2; }
   SETS=(post breast seqfish); SMOKE_FLAG=""

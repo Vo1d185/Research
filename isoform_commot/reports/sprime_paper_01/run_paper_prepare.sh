@@ -16,7 +16,7 @@
 # Environments: commot-research (tests, sprime_paper.py, sprime_ot.py); plminteract (plm_score.py).
 set -euo pipefail
 
-PLAN=reports/sprime_paper_01/plan.md
+PLAN=reports/sprime_paper_01/plan.md ; AMEND=reports/sprime_paper_01/amendment_01.md
 BENCH_ENV=commot-research ; PLM_ENV=plminteract ; CONDA=${CONDA_EXE:-conda}
 CKPT_NAME=danliu1226/PLM-interact-650M-humanV12 ; CKPT_REV=2d0e7fb3deef94efa3f217daccc79092a6a42ceb
 RUNS= ; RES= ; CKPT= ; BASE= ; SMOKE=0 ; SMOKE_PAIRS=6
@@ -40,8 +40,10 @@ if [[ $SMOKE -eq 1 ]]; then
 else
   [[ -n "$RES" ]] || { echo "--results is required for the main run" >&2; exit 2; }
   [[ -e "$RES" ]] && { echo "$RES exists; use a new --results" >&2; exit 1; }
-  git ls-files --error-unmatch "$PLAN" >/dev/null 2>&1 || { echo "$PLAN is not committed" >&2; exit 1; }
-  git diff --quiet HEAD -- "$PLAN" || { echo "$PLAN has uncommitted changes" >&2; exit 1; }
+  for f in "$PLAN" "$AMEND"; do
+    git ls-files --error-unmatch "$f" >/dev/null 2>&1 || { echo "$f is not committed" >&2; exit 1; }
+  done
+  git diff --quiet HEAD -- "$PLAN" "$AMEND" || { echo "$PLAN or $AMEND has uncommitted changes" >&2; exit 1; }
   LIMIT=(); SMOKE_FLAG=()
 fi
 PLAN_COMMIT=$(git log -1 --format=%H -- "$PLAN" 2>/dev/null || true); PLAN_COMMIT=${PLAN_COMMIT:-none}
@@ -88,6 +90,8 @@ log "4/5 new S': UniProt isoforms, isoform combinations, V12 scores, S' (canonic
 for g in mouse_B human_B; do
   case $g in mouse_B) inputs=(stage2_input_xb_post stage2_input_xb_seqfish);; human_B) inputs=(stage2_input_xb_breast);; esac
   d="$RUNS/$g"; out="$RES/$g"; u="$UNIPROT/$g"; mkdir -p "$d"
+  # amendment_01: a folder left by an interrupted fetch (no fetch.json) is not reused or overwritten
+  [[ -e "$u" && ! -f "$u/fetch.json" ]] && { echo "$u is an incomplete download (no fetch.json); move it aside and rerun" >&2; exit 1; }
   if [[ ! -f "$u/fetch.json" ]]; then
     run "$BENCH_ENV" python sprime_ot.py fetch --protein-map "$B_SCORES/$g/protein_map.csv" --output "$u" 2>&1 | tee "$d/fetch.log"
   fi

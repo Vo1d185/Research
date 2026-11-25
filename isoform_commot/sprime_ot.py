@@ -118,9 +118,35 @@ def parse_fasta(text, expected_id):
     return ''.join(lines[1:]).strip().upper()
 
 
-def fetch(args):
-    from urllib.error import HTTPError
+RETRY_HTTP = (429, 500, 502, 503, 504)
+RETRY_ATTEMPTS = 6                 # waits 5, 10, 20, 40, 80 s between attempts
+
+
+def get_text(url, attempts=RETRY_ATTEMPTS, wait=lambda k: time.sleep(5 * 2 ** k), opener=None):
+    """GET url -> (text, X-UniProt-Release header). Retries with exponential back-off on HTTP 429/5xx and on network
+    failures (connection reset or closed without response, timeouts, URLError); other HTTP errors are raised at once.
+    sprime_paper_01 amendment_01: network failures were not retried before; successful responses are unchanged."""
+    import http.client
+    import socket
+    from urllib.error import HTTPError, URLError
     from urllib.request import Request, urlopen
+    opener = opener or (lambda u: urlopen(Request(u, headers={'User-Agent': UA}), timeout=60))
+    network = (URLError, http.client.RemoteDisconnected, http.client.IncompleteRead, ConnectionError, TimeoutError,
+               socket.timeout)
+    for attempt in range(attempts):
+        try:
+            with opener(url) as r:
+                return r.read().decode(), r.headers.get('X-UniProt-Release')
+        except HTTPError as e:
+            if e.code not in RETRY_HTTP or attempt == attempts - 1:
+                raise
+        except network:
+            if attempt == attempts - 1:
+                raise
+        wait(attempt)
+
+
+def fetch(args):
     out = fresh(args.output)
     raw = out/'raw'
     raw.mkdir()
@@ -129,19 +155,12 @@ def fetch(args):
     releases, log = set(), []
 
     def get(url, name):
-        for attempt in range(5):
-            try:
-                with urlopen(Request(url, headers={'User-Agent': UA}), timeout=60) as r:
-                    text = r.read().decode()
-                    releases.add(r.headers.get('X-UniProt-Release'))
-                (raw/name).write_text(text)
-                log.append(dict(url=url, file=name, sha256=sha256_text(text)))
-                time.sleep(args.pause)
-                return text
-            except HTTPError as e:
-                if e.code not in (429, 500, 502, 503, 504) or attempt == 4:
-                    raise
-                time.sleep(5 * 2 ** attempt)
+        text, release = get_text(url)
+        releases.add(release)
+        (raw/name).write_text(text)
+        log.append(dict(url=url, file=name, sha256=sha256_text(text)))
+        time.sleep(args.pause)
+        return text
     rows = []
     for r in pm.itertuples(index=False):
         entry = json.loads(get(f'https://rest.uniprot.org/uniprotkb/{r.accession}.json', f'{r.accession}.json'))

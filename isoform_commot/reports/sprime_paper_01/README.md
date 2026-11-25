@@ -1,6 +1,6 @@
 # sprime_paper_01:new S′ 进入 OT,COMMOT 论文的数据、参数和两种评测(执行说明)
 
-计划:[`plan.md`](plan.md)(先提交,再运行)。代码:`sprime_paper.py`、`test_sprime_paper.py`(新);
+计划:[`plan.md`](plan.md)(先提交,再运行);修订:[`amendment_01.md`](amendment_01.md)(UniProt 取数对网络中断重试)。正式运行要求两者都已提交且未改动。代码:`sprime_paper.py`、`test_sprime_paper.py`(新);
 `exp2x.py`、`exp2x_data.py`、`sprime_ot.py`、`commot_baseline.py`、`gpu_unot.py` 沿用,不改动。所有命令在 `isoform_commot/` 下运行。
 
 ## 前提(服务器上应已存在,都来自实验二扩大版)
@@ -18,7 +18,8 @@
 
 ```bash
 cd /home/liu/Research/isoform_commot
-git log -1 --format=%H -- reports/sprime_paper_01/plan.md && git diff --quiet HEAD -- reports/sprime_paper_01/plan.md && echo plan-clean
+git log -1 --format=%H -- reports/sprime_paper_01/ && \
+  git diff --quiet HEAD -- reports/sprime_paper_01/plan.md reports/sprime_paper_01/amendment_01.md && echo plan-clean
 
 # 1. 第 1 步冒烟(每个物种打 6 对;canonical 门槛只记录;0c 门槛照常)
 bash reports/sprime_paper_01/run_paper_prepare.sh --smoke --runs analysis_paper_prep_smoke \
