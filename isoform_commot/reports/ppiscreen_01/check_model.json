@@ -1,0 +1,23 @@
+{
+ "created_utc": "2026-11-29T04:26:35Z",
+ "repo": "/home/liu/tools/PPIScreenML",
+ "model_sha256": "c23e8c67396004938e0cd98f146b4a8fb3be4dafc1337c3576f9b1b4997aa74d",
+ "xgboost": "3.0.5",
+ "features": [
+  "iPAE_1_4",
+  "avg_IF_atr",
+  "avg_IF_rep",
+  "avg_IF_sol",
+  "avg_IF_elec",
+  "prop_IF_SS_sheet",
+  "num_charged_AAs_IF"
+ ],
+ "rows": 10,
+ "max_abs_diff": 1.1381530717891053e-08,
+ "tolerance": 1e-06,
+ "passed": true,
+ "published_score_range": [
+  0.018341709,
+  0.86277944
+ ]
+}
