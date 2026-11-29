@@ -220,8 +220,7 @@ def eval_fgfr(args):
     con = pd.read_csv(args.contrasts)
     need = {'contrast_id', 'pair_binds', 'pair_other'}
     check(need <= set(con.columns), f'{args.contrasts} needs {sorted(need)}')
-    missing = sorted(set(con.pair_binds) | set(con.pair_other) - set(s.index))
-    missing = [p for p in set(con.pair_binds) | set(con.pair_other) if p not in s.index]
+    missing = sorted(p for p in set(con.pair_binds) | set(con.pair_other) if p not in s.index)
     check(not missing, f'no score for {missing[:5]}')
     d = s.reindex(con.pair_binds).to_numpy() - s.reindex(con.pair_other).to_numpy()
     k, n = int((d > 0).sum()), len(d)

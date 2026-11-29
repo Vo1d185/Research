@@ -7,7 +7,7 @@ ROOT="${ROOT:-$HOME/Research/isoform_commot}"
 REPO="${PPISCREENML_REPO:-$HOME/tools/PPIScreenML}"
 OUT="$ROOT/reports/ppiscreen_01"
 WORK="${WORK:-$HOME/scratch/ppiscreen_01}"          # 折叠输出,体积大,不进仓库
-ZENODO_ZIP="${ZENODO_ZIP:?set ZENODO_ZIP to the COMMOT archive zip}"
+ZENODO_ZIP="${ZENODO_ZIP:-}"                        # only step 5 needs it; checked there
 INPUT_POST="${INPUT_POST:-$HOME/Research/work/stage2_input_xb_post}"
 SPRIME_RUNS="${SPRIME_RUNS:-$HOME/Research/work/sprime_paper_01/runs}"   # 已提交的 post 结果
 CF_FLAGS=(--amber --use-gpu-relax --num-models 5 --num-recycle 3 --model-type alphafold2_multimer_v3)
@@ -64,7 +64,8 @@ case "${1:?step}" in
     python ppiscreen.py eval-rank --scores "$OUT/scores/tierh.csv" \
       --contrasts "$OUT/tierh_subset.csv" --output "$OUT/tierh.json"
     ;;
-5)  python ppiscreen.py make-fasta --pairs "$OUT/post_pairs.csv" --output "$WORK/fasta_post"
+5)  : "${ZENODO_ZIP:?step 5 needs ZENODO_ZIP (the COMMOT archive zip)}"
+    python ppiscreen.py make-fasta --pairs "$OUT/post_pairs.csv" --output "$WORK/fasta_post"
     fold "$WORK/fasta_post" "$WORK/fold_post"
     features "$WORK/fold_post"
     python ppiscreen.py score --repo "$REPO" --features "$WORK/fold_post"/*/*_features.csv \
