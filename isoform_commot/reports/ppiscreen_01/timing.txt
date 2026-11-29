@@ -1,0 +1,18 @@
+/home/liu/scratch/ppiscreen_01/timing/FGF17__FGFR2-IIIc/time.txt:	Elapsed (wall clock) time (h:mm:ss or m:ss): 11:49.48
+/home/liu/scratch/ppiscreen_01/timing/FGF17__FGFR2-IIIc/time.txt:	Maximum resident set size (kbytes): 18705200
+/home/liu/scratch/ppiscreen_01/timing/FGF17__FGFR2-IIIc/time.txt:	Exit status: 1
+/home/liu/scratch/ppiscreen_01/timing/FGF10__FGFR2-IIIc/time.txt:	Elapsed (wall clock) time (h:mm:ss or m:ss): 11:16.01
+/home/liu/scratch/ppiscreen_01/timing/FGF10__FGFR2-IIIc/time.txt:	Maximum resident set size (kbytes): 18410416
+/home/liu/scratch/ppiscreen_01/timing/FGF10__FGFR2-IIIc/time.txt:	Exit status: 1
+/home/liu/scratch/ppiscreen_01/timing/FGF17__FGFR2-IIIb/time.txt:	Elapsed (wall clock) time (h:mm:ss or m:ss): 11:37.78
+/home/liu/scratch/ppiscreen_01/timing/FGF17__FGFR2-IIIb/time.txt:	Maximum resident set size (kbytes): 18729060
+/home/liu/scratch/ppiscreen_01/timing/FGF17__FGFR2-IIIb/time.txt:	Exit status: 1
+/home/liu/scratch/ppiscreen_01/timing/FGF10__FGFR2-IIIb/time.txt:	Elapsed (wall clock) time (h:mm:ss or m:ss): 11:45.28
+/home/liu/scratch/ppiscreen_01/timing/FGF10__FGFR2-IIIb/time.txt:	Maximum resident set size (kbytes): 18477668
+/home/liu/scratch/ppiscreen_01/timing/FGF10__FGFR2-IIIb/time.txt:	Exit status: 1
+/home/liu/scratch/ppiscreen_01/gpu_preload/time.txt:	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:40.88
+/home/liu/scratch/ppiscreen_01/gpu_preload/time.txt:	Maximum resident set size (kbytes): 14185844
+/home/liu/scratch/ppiscreen_01/gpu_preload/time.txt:	Exit status: 0
+msa_minutes=7.0-7.4  predict_minutes=2.7-2.9  relax_minutes=1.85
+gpu_peak_mib=4245
+nvrtc_preload=/home/liu/tools/nvrtc-cu12-12.4/nvidia/cuda_nvrtc/lib/libnvrtc.so.12

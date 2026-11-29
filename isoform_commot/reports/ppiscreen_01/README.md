@@ -37,6 +37,21 @@ PPISCREENML_REPO=~/tools/PPIScreenML python -m pytest test_ppiscreen.py -q     #
 
 其中两个测试需要 clone(`check-model` 的复现闸门与特征列顺序检查),没有 `PPISCREENML_REPO` 时自动跳过。
 
+## 2b. GPU relax 的必备设置(修订 02)
+
+服务器驱动是 CUDA 12.4,localcolabfold 里的 OpenMM 自带 nvrtc 12.9,直接用 `--use-gpu-relax` 会报
+`CUDA_ERROR_UNSUPPORTED_PTX_VERSION`。唯一有效的办法是预加载 12.4 的 nvrtc(`LD_LIBRARY_PATH` 无效,
+因为 `libOpenMMCUDA.so` 的 `DT_RPATH $ORIGIN/..` 先被搜到):
+
+```bash
+export NVRTC_PRELOAD=$HOME/tools/nvrtc-cu12-12.4/nvidia/cuda_nvrtc/lib/libnvrtc.so.12
+```
+
+`run_ppiscreen.sh` 的 `fold()` 会自动带上它。这个库装在两个环境之外,不改动任何环境;
+不设该变量即恢复原状。详见 `amendment_02.md`。
+
+并发:单任务显存峰值约 4.2 GB,48 GB 的卡可以 `JOBS=3 bash run_ppiscreen.sh 2`,默认 `JOBS=1`。
+
 ## 3. 正式运行
 
 `bash reports/ppiscreen_01/run_ppiscreen.sh <步号>`,一步一步来,每步跑完提交一次。
