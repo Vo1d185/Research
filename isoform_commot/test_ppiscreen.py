@@ -142,6 +142,33 @@ def test_score_aggregates_max_over_models_and_fills_missing_pairs(tmp_path, monk
     assert rep['aggregate'] == 'max' and rep['pairs_without_models'] == 1
 
 
+def test_score_excludes_unrelaxed_models(tmp_path, monkeypatch):
+    names = ['p1_relaxed_rank_001_x', 'p1_unrelaxed_rank_001_x', 'p1_unrelaxed_rank_002_x']
+    df = features_frame(names, [0.0, 9.0, 9.0])        # the unrelaxed models would score far higher
+    df.to_csv(tmp_path/'feat.csv', index=False)
+    pd.DataFrame(dict(pair_id=['p1'])).to_csv(tmp_path/'manifest.csv', index=False)
+    monkeypatch.setattr(P, 'load_booster', lambda repo: (FakeBooster(), FakeXGB, 'sha'))
+    monkeypatch.setattr(P, 'digest', lambda p: 'sha')
+    P.score(argparse_ns(features=[tmp_path/'feat.csv'], repo='unused',
+                        manifest=tmp_path/'manifest.csv', output=tmp_path/'scores.csv'))
+    out = pd.read_csv(tmp_path/'scores.csv').set_index('pair_id')
+    assert out.loc['p1', 'n_models'] == 1
+    assert out.loc['p1', 'score'] == pytest.approx(0.5)          # sigmoid(0), the relaxed model
+    rep = json.loads((tmp_path/'scores_report.json').read_text())
+    assert rep['models_excluded_not_relaxed'] == 2
+
+
+def test_score_rejects_more_than_five_models_per_pair(tmp_path, monkeypatch):
+    names = [f'p1_relaxed_rank_00{i}_x' for i in range(1, 7)]
+    features_frame(names, [0.0]*6).to_csv(tmp_path/'feat.csv', index=False)
+    pd.DataFrame(dict(pair_id=['p1'])).to_csv(tmp_path/'manifest.csv', index=False)
+    monkeypatch.setattr(P, 'load_booster', lambda repo: (FakeBooster(), FakeXGB, 'sha'))
+    monkeypatch.setattr(P, 'digest', lambda p: 'sha')
+    with pytest.raises(SystemExit):
+        P.score(argparse_ns(features=[tmp_path/'feat.csv'], repo='unused',
+                            manifest=tmp_path/'manifest.csv', output=tmp_path/'scores.csv'))
+
+
 def argparse_ns(**kw):
     import types
     return types.SimpleNamespace(**kw)

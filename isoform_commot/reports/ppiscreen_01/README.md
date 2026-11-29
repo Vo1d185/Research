@@ -52,6 +52,23 @@ export NVRTC_PRELOAD=$HOME/tools/nvrtc-cu12-12.4/nvidia/cuda_nvrtc/lib/libnvrtc.
 
 并发:单任务显存峰值约 4.2 GB,48 GB 的卡可以 `JOBS=3 bash run_ppiscreen.sh 2`,默认 `JOBS=1`。
 
+## 2c. pyRosetta 环境(修订 03)
+
+特征提取必须在装了 pyRosetta 的环境里跑,打分回 `ppiscreen` 环境:
+
+```bash
+conda create -n ppiscreen-rosetta python=3.11 -y
+conda activate ppiscreen-rosetta && pip install biopandas numpy pandas
+# pyRosetta 见 https://www.pyrosetta.org/downloads(学术许可需先注册)
+export ROSETTA_PY=$HOME/.conda/envs/ppiscreen-rosetta/bin/python
+```
+
+`features()` 调的是 `get_features.py` 而不是 `get_classification.py`,所以这个环境**不需要 xgboost**;
+权重只在 `ppiscreen` 环境里验证过,打分一律在那里做。
+
+计时器:`/usr/bin/time -v` 不存在时脚本会自动找 `gtime`,也可手动
+`export TIMER="$HOME/.conda/envs/gnutime/bin/time -v"`。
+
 ## 3. 正式运行
 
 `bash reports/ppiscreen_01/run_ppiscreen.sh <步号>`,一步一步来,每步跑完提交一次。

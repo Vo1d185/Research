@@ -178,6 +178,14 @@ def score(args):
     bst, xgb, sha = load_booster(args.repo)
     feats = pd.concat([pd.read_csv(f) for f in args.features], ignore_index=True)
     check('File_name' in feats.columns, 'feature tables need a File_name column')
+    # amendment_03: get_features.py features every *.pdb in its working directory, so an unrelaxed
+    # model can reach the table. PPIscreenML is defined on AMBER-relaxed models; drop the rest here
+    # rather than relying on the pair_id split to miss them silently.
+    name = feats.File_name.astype(str)
+    is_relaxed = name.str.contains('_relaxed_') & ~name.str.contains('_unrelaxed_')
+    n_excluded = int((~is_relaxed).sum())
+    feats = feats[is_relaxed].reset_index(drop=True)
+    check(len(feats) > 0, 'no relaxed model in the feature tables')
     s, keep = model_scores(bst, xgb, feats)
     per_model = pd.DataFrame(dict(File_name=feats.File_name, score=s, has_interface=keep))
     per_model['pair_id'] = per_model.File_name.str.split('_relaxed_').str[0]
@@ -190,6 +198,8 @@ def score(args):
     for c in ('score_max', 'score_mean', 'score_median'):
         per_pair[c] = per_pair[c].fillna(0.0)      # no model with an interface -> 0, their own rule
     per_pair['score'] = per_pair[f'score_{AGGREGATE}']
+    over = per_pair[per_pair.n_models > 5].pair_id.tolist()
+    check(not over, f'more than 5 relaxed models for {over[:5]}; check the staging directory')
     out = Path(args.output)
     out.parent.mkdir(parents=True, exist_ok=True)
     per_pair.to_csv(out, index=False)
@@ -198,6 +208,7 @@ def score(args):
         created_utc=now(), model_sha256=sha, xgboost=xgb.__version__, aggregate=AGGREGATE,
         features=PUBLISHED_FEATURES, manifest=str(args.manifest), manifest_sha256=digest(args.manifest),
         pairs=int(len(per_pair)), models=int(len(per_model)),
+        models_excluded_not_relaxed=n_excluded,
         pairs_without_models=int((per_pair.n_models == 0).sum()),
         models_without_interface=int((~per_model.has_interface).sum()),
         score=dict(min=float(per_pair.score.min()), max=float(per_pair.score.max()),
