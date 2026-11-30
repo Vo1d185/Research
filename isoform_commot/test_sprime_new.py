@@ -93,6 +93,38 @@ def write_case(folder, receptors, values, error=''):
                       for t in (10, 5, 20)]).to_csv(folder/'metrics.csv', index=False)
 
 
+class UniprotGate(unittest.TestCase):
+    def folder(self, tmp, pm_accessions, iso_accessions, fetched_from_same=True):
+        tmp = Path(tmp)
+        pd.DataFrame(dict(lr_symbol=[f'G{i}' for i in range(len(pm_accessions))], accession=pm_accessions)
+                     ).to_csv(tmp/'protein_map.csv', index=False)
+        f = tmp/'fetch'; f.mkdir()
+        pd.DataFrame(dict(gene='g', accession=iso_accessions, isoform_id=iso_accessions)).to_csv(f/'isoforms.csv', index=False)
+        other = tmp/'other_map.csv'; other.write_text('lr_symbol,accession\nX,P9\n')
+        (f/'fetch.json').write_text(json.dumps(dict(
+            status='complete', protein_map=str(tmp/'protein_map.csv'),
+            protein_map_sha256=sn.file_sha256(tmp/'protein_map.csv' if fetched_from_same else other),
+            isoforms_csv_sha256=sn.file_sha256(f/'isoforms.csv'))))
+        return argparse.Namespace(protein_map=str(tmp/'protein_map.csv'), fetch_dir=str(f), output=str(tmp/'g.json'))
+
+    def test_pass(self):
+        sn.uniprot_gate(self.folder(tempfile.mkdtemp(), ['P1', 'P2', None], ['P1', 'P1', 'P2']))
+
+    def test_stale_cache_fails(self):
+        a = self.folder(tempfile.mkdtemp(), ['P1', 'P2', 'P3'], ['P1', 'P2'], fetched_from_same=False)
+        with self.assertRaises(Exception):
+            sn.uniprot_gate(a)
+        r = json.loads(Path(a.output).read_text())
+        self.assertEqual((r['missing'], r['same_protein_map'], r['passed']), (1, False, False))
+
+    def test_missing_accession_fails_even_with_same_map(self):
+        with self.assertRaises(Exception):
+            sn.uniprot_gate(self.folder(tempfile.mkdtemp(), ['P1', 'P2'], ['P1']))
+
+    def test_incomplete_folder(self):
+        tmp = Path(tempfile.mkdtemp()); (tmp/'f').mkdir()
+        self.assertFalse(sn.uniprot_check(tmp/'nothing.csv', tmp/'f')['passed'])
+
 class RegressionGate(unittest.TestCase):
     def test_tolerance(self):
         tmp = Path(tempfile.mkdtemp())
