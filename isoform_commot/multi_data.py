@@ -55,11 +55,10 @@ VISIUM = {
     'h_ovarian': ('Parent_Visium_Human_OvarianCancer', '1.2.0', 'human', 'human_ovarian'),
     'h_crc': ('Parent_Visium_Human_ColorectalCancer', '1.2.0', 'human', 'human_colorectal'),
 }
-VISIUM_LNORM = {
-    # reports/ligand_norm_01/plan.md: 10x public Visium, Space Ranger 1.3.0, not used in any earlier experiment.
-    # Sample ids listed from memory (10x could not be reached when writing the plan); a sample whose download fails
-    # is excluded before any OT (plan 1.2). IF-stained sections share the cluster of their H&E counterpart
-    # (conservative: they may come from the same block).
+VISIUM_NEW = {
+    # reports/sprime_new_01/plan.md: 10x public Visium, Space Ranger 1.3.0, not used in any earlier experiment.
+    # All 26 file URLs answered HTTP 200 with binary content on 2026-11-30 (plan 1.1). IF-stained sections share the
+    # cluster of their H&E counterpart (conservative: they may come from the same block).
     'hf_breast': ('Visium_FFPE_Human_Breast_Cancer', '1.3.0', 'human', 'human_ffpe_breast'),
     'hf_prostate': ('Visium_FFPE_Human_Prostate_Cancer', '1.3.0', 'human', 'human_ffpe_prostate_cancer'),
     'hf_prostate_if': ('Visium_FFPE_Human_Prostate_IF', '1.3.0', 'human', 'human_ffpe_prostate_cancer'),
@@ -74,7 +73,7 @@ VISIUM_LNORM = {
     'mf_kidney': ('Visium_FFPE_Mouse_Kidney', '1.3.0', 'mouse', 'mouse_ffpe_kidney'),
     'm_olfactory': ('Visium_Mouse_Olfactory_Bulb', '1.3.0', 'mouse', 'mouse_olfactory_bulb'),
 }
-SAMPLES = {**VISIUM, **VISIUM_LNORM}   # every 10x sample the commands below accept
+SAMPLES = {**VISIUM, **VISIUM_NEW}   # every 10x sample the commands below accept
 SLIDESEQ_ZIP = 'slideseqv2-mouse-hippocampus.zip'
 SLIDESEQ_MD5 = 'e8ae8c56b7cf4ba3fe127dde72bb239a'          # Zenodo record 7272562 (checked 2026-11-22)
 SLIDESEQ_MEMBER = 'slideseqv2-mouse-hippocampus/data/adata.h5ad'
