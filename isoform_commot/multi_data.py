@@ -55,6 +55,25 @@ VISIUM = {
     'h_ovarian': ('Parent_Visium_Human_OvarianCancer', '1.2.0', 'human', 'human_ovarian'),
     'h_crc': ('Parent_Visium_Human_ColorectalCancer', '1.2.0', 'human', 'human_colorectal'),
 }
+VISIUM_NEW = {
+    # reports/sprime_new_01/plan.md: 10x public Visium, Space Ranger 1.3.0, not used in any earlier experiment.
+    # All 26 file URLs answered HTTP 200 with binary content on 2026-11-30 (plan 1.1). IF-stained sections share the
+    # cluster of their H&E counterpart (conservative: they may come from the same block).
+    'hf_breast': ('Visium_FFPE_Human_Breast_Cancer', '1.3.0', 'human', 'human_ffpe_breast'),
+    'hf_prostate': ('Visium_FFPE_Human_Prostate_Cancer', '1.3.0', 'human', 'human_ffpe_prostate_cancer'),
+    'hf_prostate_if': ('Visium_FFPE_Human_Prostate_IF', '1.3.0', 'human', 'human_ffpe_prostate_cancer'),
+    'hf_prostate_normal': ('Visium_FFPE_Human_Normal_Prostate', '1.3.0', 'human', 'human_ffpe_prostate_normal'),
+    'hf_prostate_acinar': ('Visium_FFPE_Human_Prostate_Acinar_Cell_Carcinoma', '1.3.0', 'human', 'human_ffpe_prostate_acinar'),
+    'hf_ovarian': ('Visium_FFPE_Human_Ovarian_Cancer', '1.3.0', 'human', 'human_ffpe_ovarian'),
+    'hf_cervical': ('Visium_FFPE_Human_Cervical_Cancer', '1.3.0', 'human', 'human_ffpe_cervical'),
+    'hf_intestinal': ('Visium_FFPE_Human_Intestinal_Cancer', '1.3.0', 'human', 'human_ffpe_intestinal'),
+    'h_breast3': ('Visium_Human_Breast_Cancer', '1.3.0', 'human', 'human_ff_breast_130'),
+    'mf_brain': ('Visium_FFPE_Mouse_Brain', '1.3.0', 'mouse', 'mouse_ffpe_brain'),
+    'mf_brain_if': ('Visium_FFPE_Mouse_Brain_IF', '1.3.0', 'mouse', 'mouse_ffpe_brain'),
+    'mf_kidney': ('Visium_FFPE_Mouse_Kidney', '1.3.0', 'mouse', 'mouse_ffpe_kidney'),
+    'm_olfactory': ('Visium_Mouse_Olfactory_Bulb', '1.3.0', 'mouse', 'mouse_olfactory_bulb'),
+}
+SAMPLES = {**VISIUM, **VISIUM_NEW}   # every 10x sample the commands below accept
 SLIDESEQ_ZIP = 'slideseqv2-mouse-hippocampus.zip'
 SLIDESEQ_MD5 = 'e8ae8c56b7cf4ba3fe127dde72bb239a'          # Zenodo record 7272562 (checked 2026-11-22)
 SLIDESEQ_MEMBER = 'slideseqv2-mouse-hippocampus/data/adata.h5ad'
@@ -93,7 +112,7 @@ def write_json(path, obj):
 # ------------------------------------------------------------------ Visium download and reader
 def fetch_visium(args):
     from stage1 import download
-    sample, version, species, cluster = VISIUM[args.key]
+    sample, version, species, cluster = SAMPLES[args.key]
     out = Path(args.output)
     out.mkdir(parents=True, exist_ok=True)
     src = out/'source.json'
@@ -113,7 +132,7 @@ def fetch_visium(args):
 
 
 def visium_urls(key):
-    sample, version, _, _ = VISIUM[key]
+    sample, version, _, _ = SAMPLES[key]
     return [(sfx, URL.format(version=version, sample=sample, suffix=sfx), f'{sample}_{sfx}') for sfx in SUFFIXES]
 
 
@@ -141,7 +160,7 @@ def register_visium(args):
     """Register files downloaded outside Python (plm_ot_multi_01 amendment_01: the 10x server refuses Python's
     HTTP client, so the run script downloads with curl). First registration records SHA256 in source.json; later
     calls verify them. Files are never modified."""
-    sample, version, species, cluster = VISIUM[args.key]
+    sample, version, species, cluster = SAMPLES[args.key]
     out = Path(args.folder)
     check_visium_files(out, sample)
     files = {sfx: digest(out/name) for sfx, _, name in visium_urls(args.key)}
@@ -249,7 +268,8 @@ def read_slideseq(zenodo_dir):
 
 
 # ------------------------------------------------------------------ shared preparation (exp2x_data.prepare_a rules)
-def prepare(d, dataset, species, cellchat, min_cell_pct, output, genes_output, extra=None):
+def prepare(d, dataset, species, cellchat, min_cell_pct, output, genes_output, extra=None,
+            plan='reports/plm_ot_multi_01/plan.md'):
     import stage2
     from exp2x_data import A_CONFIG, cellchat_pairs, distance_pairs, entity_expression, gene_export
     out = Path(output)
@@ -283,7 +303,7 @@ def prepare(d, dataset, species, cellchat, min_cell_pct, output, genes_output, e
         ['ligand', 'receptor', 'type', 'pathway_name', 'reason', 'min_subunit_fraction']].to_csv(out/'filter_audit.csv', index=False)
     cfg = dict(A_CONFIG, min_cell_pct=min_cell_pct, coordinate_unit='micrometer',
                expression_level='gene; complexes = subunit minimum', expression_state='processed', allow_self=True,
-               dataset=dataset, species=species, line='A', plan='reports/plm_ot_multi_01/plan.md', **contact)
+               dataset=dataset, species=species, line='A', plan=plan, **contact)
     write_json(out/'config.json', cfg)
     n_contact = None
     if contact['contact_rule'] == 'distance':
@@ -311,11 +331,11 @@ def prepare(d, dataset, species, cellchat, min_cell_pct, output, genes_output, e
 
 
 def prepare_visium(args):
-    sample, version, species, cluster = VISIUM[args.key]
+    sample, version, species, cluster = SAMPLES[args.key]
     d = read_visium(args.data)
     check(d['sample'] == sample, f'{args.data} holds {d["sample"]}, not {sample}')
     prepare(d, args.key, species, args.cellchat, args.min_cell_pct, args.output, args.genes_output,
-            extra=dict(cluster=cluster, space_ranger_version=version))
+            extra=dict(cluster=cluster, space_ranger_version=version), plan=args.plan)
 
 
 def prepare_slideseq(args):
@@ -328,15 +348,16 @@ def prepare_slideseq(args):
 def parser():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest='command', required=True)
-    f = sub.add_parser('fetch-visium'); f.add_argument('--key', choices=list(VISIUM), required=True)
+    f = sub.add_parser('fetch-visium'); f.add_argument('--key', choices=list(SAMPLES), required=True)
     f.add_argument('--output', required=True)
-    u = sub.add_parser('urls'); u.add_argument('--key', choices=list(VISIUM), required=True)
-    r = sub.add_parser('register-visium'); r.add_argument('--key', choices=list(VISIUM), required=True)
+    u = sub.add_parser('urls'); u.add_argument('--key', choices=list(SAMPLES), required=True)
+    r = sub.add_parser('register-visium'); r.add_argument('--key', choices=list(SAMPLES), required=True)
     r.add_argument('--folder', required=True); r.add_argument('--method', default='curl (curl default User-Agent)')
-    v = sub.add_parser('prepare-visium'); v.add_argument('--key', choices=list(VISIUM), required=True)
+    v = sub.add_parser('prepare-visium'); v.add_argument('--key', choices=list(SAMPLES), required=True)
     for k in ('data', 'cellchat', 'output', 'genes-output'):
         v.add_argument('--' + k, required=True)
     v.add_argument('--min-cell-pct', type=float, default=0.05)
+    v.add_argument('--plan', default='reports/plm_ot_multi_01/plan.md', help='plan recorded in config.json')
     s = sub.add_parser('prepare-slideseq')
     for k in ('zenodo-dir', 'cellchat', 'output', 'genes-output'):
         s.add_argument('--' + k, required=True)
