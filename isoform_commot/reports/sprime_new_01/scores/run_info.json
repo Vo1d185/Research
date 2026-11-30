@@ -1,0 +1,6 @@
+{
+  "plan": "reports/sprime_new_01/plan.md", "plan_commit": "17b2847c4d4cbc23267bcd32f5c8a4b7145f5b92", "head_commit": "73cbcbfd3fd036786626b8c47be62128b23654e5",
+  "smoke": 0, "runs_dir": "analysis_spn_prep", "visium_dir": "data/visium_sprime_new", "uniprot_dir": "data/sprime_new_uniprot",
+  "checkpoint": "models/plm_650m_humanV12/pytorch_model.bin", "checkpoint_name": "danliu1226/PLM-interact-650M-humanV12", "checkpoint_revision": "2d0e7fb3deef94efa3f217daccc79092a6a42ceb",
+  "run_started_utc": "2026-11-30T07:33:20Z", "run_finished_utc": "2026-11-30T10:01:52Z"
+}

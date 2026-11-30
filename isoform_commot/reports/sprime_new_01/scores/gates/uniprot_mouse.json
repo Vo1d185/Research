@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-11-30T08:45:35+00:00",
+  "protein_map": "reports/sprime_new_01/scores/mouse/gene/protein_map.csv",
+  "fetch_dir": "data/sprime_new_uniprot/mouse",
+  "status": "complete",
+  "fetched_from": "/home/liu/Research/isoform_commot/reports/sprime_new_01/scores/mouse/gene/protein_map.csv",
+  "fetched_utc": "2026-11-30T08:45:32+00:00",
+  "same_protein_map": true,
+  "isoforms_csv_unchanged": true,
+  "accessions": 517,
+  "missing": 0,
+  "missing_examples": [],
+  "passed": true
+}

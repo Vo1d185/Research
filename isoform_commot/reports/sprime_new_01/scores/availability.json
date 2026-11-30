@@ -1,0 +1,54 @@
+{
+  "hf_breast": {
+    "available": true,
+    "note": "downloaded (curl) and prepared"
+  },
+  "hf_prostate": {
+    "available": true,
+    "note": "downloaded (curl) and prepared"
+  },
+  "hf_prostate_if": {
+    "available": true,
+    "note": "downloaded (curl) and prepared"
+  },
+  "hf_prostate_normal": {
+    "available": true,
+    "note": "downloaded (curl) and prepared"
+  },
+  "hf_prostate_acinar": {
+    "available": true,
+    "note": "downloaded (curl) and prepared"
+  },
+  "hf_ovarian": {
+    "available": true,
+    "note": "downloaded (curl) and prepared"
+  },
+  "hf_cervical": {
+    "available": true,
+    "note": "downloaded (curl) and prepared"
+  },
+  "hf_intestinal": {
+    "available": true,
+    "note": "downloaded (curl) and prepared"
+  },
+  "h_breast3": {
+    "available": true,
+    "note": "downloaded (curl) and prepared"
+  },
+  "mf_brain": {
+    "available": true,
+    "note": "downloaded (curl) and prepared"
+  },
+  "mf_brain_if": {
+    "available": true,
+    "note": "downloaded (curl) and prepared"
+  },
+  "mf_kidney": {
+    "available": true,
+    "note": "downloaded (curl) and prepared"
+  },
+  "m_olfactory": {
+    "available": true,
+    "note": "downloaded (curl) and prepared"
+  }
+}

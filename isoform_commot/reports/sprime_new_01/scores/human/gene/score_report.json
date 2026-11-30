@@ -1,0 +1,120 @@
+{
+  "created_utc": "2026-11-30T08:27:31+00:00",
+  "status": "registered-checkpoint",
+  "jobs": {
+    "created_utc": "2026-11-30T08:21:38+00:00",
+    "inputs": {
+      "/home/liu/Research/isoform_commot/stage2_input_n_hf_breast": {
+        "lr.csv": "c14f81188d02b0752da681687252833b74b675c5f2b67dacf487f61a53d087b9",
+        "entities.csv": "ae5ecedea3aa52003a022a140761d761e764df25e1802edf7e47d1235715225c"
+      },
+      "/home/liu/Research/isoform_commot/stage2_input_n_hf_prostate": {
+        "lr.csv": "b00461efeb186da42c7c766cb2fcef19db7313f421583e229254470f2e54dba7",
+        "entities.csv": "ac75bfa518fad82079cbed69106b758fc81bf6399e86446cd3ee06d8278a3464"
+      },
+      "/home/liu/Research/isoform_commot/stage2_input_n_hf_prostate_if": {
+        "lr.csv": "4996c937d44246e4487861cb509c76d51f101a528831ef0dbe673fcc78ab02a6",
+        "entities.csv": "ce8b1c01b4cc7f3b5bdde362dce99e3d93fc3c2b04b2334fbaf0c9ae5dd0742f"
+      },
+      "/home/liu/Research/isoform_commot/stage2_input_n_hf_prostate_normal": {
+        "lr.csv": "2baab4b5e206ba63d8ebfc91764e5c51e80cb8cfa89d58bc02c19f0fc6f0515e",
+        "entities.csv": "2ed47aec0a2cd0a73273878cfcb10082969dede74ca692319c7acdf48b7ee259"
+      },
+      "/home/liu/Research/isoform_commot/stage2_input_n_hf_prostate_acinar": {
+        "lr.csv": "536b93ffa65aa6a6f98d768bd1cf2cee1042fc2d0f93a2156094fb3daa4286f4",
+        "entities.csv": "2b7dded3959d623378f9fe402c55f3dafa732a84d57f1b8b0bee7dbd1b7cf595"
+      },
+      "/home/liu/Research/isoform_commot/stage2_input_n_hf_ovarian": {
+        "lr.csv": "c3f6cb4e613fb997584290132b0bf7f924e32842f4dbb452a3779891bc63a9e9",
+        "entities.csv": "f9473ea8ec300e1aa4a2577683b0850955a183e5f7b028b0a0fd1e2e84a352cc"
+      },
+      "/home/liu/Research/isoform_commot/stage2_input_n_hf_cervical": {
+        "lr.csv": "c1d2bce384c3562162d08bef80353bd034c92dfaf8fef19222627e49de8a5e68",
+        "entities.csv": "658a86fd06e04d776a33e19be2b514157f05bfaca6e05b66e8e4a355a29eb287"
+      },
+      "/home/liu/Research/isoform_commot/stage2_input_n_hf_intestinal": {
+        "lr.csv": "532be90e1bd65178320eee57093f0419897fe6ef630eb437a9319e9d551e723d",
+        "entities.csv": "95ea76303bb1500a1be8985c1ebcec6814f712d563676119f203f2769ad87baf"
+      },
+      "/home/liu/Research/isoform_commot/stage2_input_n_h_breast3": {
+        "lr.csv": "a426d3ca87d216babcba3bc1add8fb8f318f123e1074469c5d0de497350fdc97",
+        "entities.csv": "51b6d82acb832458607e89e57e3607856c2dfc5d83dceba6a9a01d31c872c878"
+      }
+    },
+    "proteins": "/home/liu/Research/isoform_commot/analysis_spn_prep/human/proteins",
+    "proteins_fasta_sha256": "9ef4c7c3c82a47ee8d1af7989760e4c62deb964ee604e1d1c2571bd3fd48a923",
+    "unresolved_genes": [
+      "NRXN1",
+      "NRXN2",
+      "NRXN3",
+      "PRNP"
+    ],
+    "limit_pairs": 0,
+    "seed": 0,
+    "include_longest": false,
+    "n_entity_pairs": 1073,
+    "n_entity_pairs_complete": 1046,
+    "cross_ratio": 0.0,
+    "cross_seed": 1,
+    "cellchat": null,
+    "exclude_pairs": null,
+    "n_cross_pairs": 0,
+    "n_cross_candidates": null,
+    "n_cross_complete": 0,
+    "n_subunit_pairs": 1029,
+    "n_jobs": 2058,
+    "max_tokens": 4690,
+    "n_jobs_over_official_max_tokens": 560,
+    "plm_input_sha256": "2872ad9d22f4f3f1b0327c6a10e22b3805fd63c8efc0123f2e4fadb88fb9e3f4"
+  },
+  "scores_sha256": "b32c63ab925c968374557bc2e61af850cd23f4a95e77ac70a91bc8bac3b2d125",
+  "ppi_sha256": "f1e2fe942a6608678e432c888173e743ccc1b300239220fb2b985564a61e74c3",
+  "model": {
+    "checkpoint_name": "danliu1226/PLM-interact-650M-humanV12",
+    "checkpoint_revision": "2d0e7fb3deef94efa3f217daccc79092a6a42ceb",
+    "checkpoint_sha256": "92565937d65a9b91a4e897c99653c972b99cfe37067eb42d9e783af688350547",
+    "base_model": "models/esm2_t33_650M_UR50D",
+    "torch": "2.4.1+cu121",
+    "transformers": "4.40.1",
+    "device": "cuda:0",
+    "started_utc": "2026-11-30T08:22:06+00:00",
+    "finished_utc": "2026-11-30T08:27:25+00:00"
+  },
+  "n_pairs": 1073,
+  "n_scored": 1046,
+  "n_missing": 27,
+  "n_homophilic": 74,
+  "homophilic_median": 0.9998124241828918,
+  "by_type": {
+    "contact": {
+      "n": 416,
+      "scored": 389,
+      "median": 0.817730039358139,
+      "frac_gt_0_5": 0.5604113110539846
+    },
+    "diffusion": {
+      "n": 657,
+      "scored": 657,
+      "median": 0.8050811290740967,
+      "frac_gt_0_5": 0.5509893455098934
+    }
+  },
+  "score_distribution": {
+    "q05_25_50_75_95": [
+      0.00015643043661832498,
+      0.0156822072749491,
+      0.8078402578830719,
+      0.9989264532923698,
+      0.9998308047652245
+    ],
+    "frac_gt_0_99": 0.41395793499043976,
+    "frac_lt_0_01": 0.2294455066921606,
+    "frac_gt_0_5": 0.5544933078393881
+  },
+  "order_asymmetry": {
+    "mean": 0.09873202665532767,
+    "max": 0.9914452465018257
+  },
+  "panel_vs_unannotated": null,
+  "note": "Model predictions, not measured affinities. Missing = some subunit unmapped; never imputed."
+}

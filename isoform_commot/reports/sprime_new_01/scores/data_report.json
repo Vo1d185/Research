@@ -1,0 +1,238 @@
+{
+  "datasets": {
+    "hf_breast": {
+      "available": true,
+      "species": "human",
+      "cluster": "human_ffpe_breast",
+      "preservation": "ffpe",
+      "spots": 2518,
+      "genes": 17943,
+      "pairs": {
+        "diffusion": 322,
+        "contact": 251
+      },
+      "ligands": 253,
+      "receptors": 280,
+      "spacing_um": 100.21751910774981,
+      "dropped_zero_count_spots": 0
+    },
+    "hf_prostate": {
+      "available": true,
+      "species": "human",
+      "cluster": "human_ffpe_prostate_cancer",
+      "preservation": "ffpe",
+      "spots": 4371,
+      "genes": 17943,
+      "pairs": {
+        "diffusion": 333,
+        "contact": 259
+      },
+      "ligands": 238,
+      "receptors": 264,
+      "spacing_um": 100.20267382736742,
+      "dropped_zero_count_spots": 0
+    },
+    "hf_prostate_if": {
+      "available": true,
+      "species": "human",
+      "cluster": "human_ffpe_prostate_cancer",
+      "preservation": "ffpe",
+      "spots": 3460,
+      "genes": 17943,
+      "pairs": {
+        "diffusion": 358,
+        "contact": 273
+      },
+      "ligands": 247,
+      "receptors": 266,
+      "spacing_um": 100.21799665206507,
+      "dropped_zero_count_spots": 0
+    },
+    "hf_prostate_normal": {
+      "available": true,
+      "species": "human",
+      "cluster": "human_ffpe_prostate_normal",
+      "preservation": "ffpe",
+      "spots": 2543,
+      "genes": 17943,
+      "pairs": {
+        "diffusion": 239,
+        "contact": 213
+      },
+      "ligands": 197,
+      "receptors": 215,
+      "spacing_um": 100.21146602900475,
+      "dropped_zero_count_spots": 0
+    },
+    "hf_prostate_acinar": {
+      "available": true,
+      "species": "human",
+      "cluster": "human_ffpe_prostate_acinar",
+      "preservation": "ffpe",
+      "spots": 3043,
+      "genes": 17943,
+      "pairs": {
+        "diffusion": 367,
+        "contact": 329
+      },
+      "ligands": 285,
+      "receptors": 303,
+      "spacing_um": 100.27581706351256,
+      "dropped_zero_count_spots": 0
+    },
+    "hf_ovarian": {
+      "available": true,
+      "species": "human",
+      "cluster": "human_ffpe_ovarian",
+      "preservation": "ffpe",
+      "spots": 3455,
+      "genes": 17943,
+      "pairs": {
+        "diffusion": 390,
+        "contact": 305
+      },
+      "ligands": 302,
+      "receptors": 326,
+      "spacing_um": 100.42940922284743,
+      "dropped_zero_count_spots": 0
+    },
+    "hf_cervical": {
+      "available": true,
+      "species": "human",
+      "cluster": "human_ffpe_cervical",
+      "preservation": "ffpe",
+      "spots": 2781,
+      "genes": 17943,
+      "pairs": {
+        "diffusion": 372,
+        "contact": 212
+      },
+      "ligands": 237,
+      "receptors": 246,
+      "spacing_um": 100.4088422336763,
+      "dropped_zero_count_spots": 0
+    },
+    "hf_intestinal": {
+      "available": true,
+      "species": "human",
+      "cluster": "human_ffpe_intestinal",
+      "preservation": "ffpe",
+      "spots": 2660,
+      "genes": 17943,
+      "pairs": {
+        "diffusion": 463,
+        "contact": 341
+      },
+      "ligands": 316,
+      "receptors": 344,
+      "spacing_um": 100.28823030696066,
+      "dropped_zero_count_spots": 0
+    },
+    "h_breast3": {
+      "available": true,
+      "species": "human",
+      "cluster": "human_ff_breast_130",
+      "preservation": "fresh_frozen",
+      "spots": 4898,
+      "genes": 36601,
+      "pairs": {
+        "diffusion": 180,
+        "contact": 133
+      },
+      "ligands": 150,
+      "receptors": 164,
+      "spacing_um": 100.23794852219208,
+      "dropped_zero_count_spots": 0
+    },
+    "mf_brain": {
+      "available": true,
+      "species": "mouse",
+      "cluster": "mouse_ffpe_brain",
+      "preservation": "ffpe",
+      "spots": 2264,
+      "genes": 19465,
+      "pairs": {
+        "diffusion": 396,
+        "contact": 333
+      },
+      "ligands": 262,
+      "receptors": 303,
+      "spacing_um": 100.19636579169325,
+      "dropped_zero_count_spots": 0
+    },
+    "mf_brain_if": {
+      "available": true,
+      "species": "mouse",
+      "cluster": "mouse_ffpe_brain",
+      "preservation": "ffpe",
+      "spots": 2438,
+      "genes": 19465,
+      "pairs": {
+        "diffusion": 382,
+        "contact": 324
+      },
+      "ligands": 249,
+      "receptors": 295,
+      "spacing_um": 100.24629987506587,
+      "dropped_zero_count_spots": 0
+    },
+    "mf_kidney": {
+      "available": true,
+      "species": "mouse",
+      "cluster": "mouse_ffpe_kidney",
+      "preservation": "ffpe",
+      "spots": 3124,
+      "genes": 19465,
+      "pairs": {
+        "diffusion": 349,
+        "contact": 248
+      },
+      "ligands": 237,
+      "receptors": 261,
+      "spacing_um": 100.30092354628773,
+      "dropped_zero_count_spots": 0
+    },
+    "m_olfactory": {
+      "available": true,
+      "species": "mouse",
+      "cluster": "mouse_olfactory_bulb",
+      "preservation": "fresh_frozen",
+      "spots": 1185,
+      "genes": 32285,
+      "pairs": {
+        "contact": 264,
+        "diffusion": 243
+      },
+      "ligands": 194,
+      "receptors": 223,
+      "spacing_um": 100.10441838734023,
+      "dropped_zero_count_spots": 0
+    }
+  },
+  "scoring": {
+    "mouse": {
+      "gene": {
+        "device": "cuda:0",
+        "checkpoint_sha256": "92565937d65a9b91a4e897c99653c972b99cfe37067eb42d9e783af688350547"
+      },
+      "canonical_gate": {
+        "n_keys": 820,
+        "max_abs_diff": 1.1102230246251565e-16,
+        "tolerance": 0.0001,
+        "passed": true
+      }
+    },
+    "human": {
+      "gene": {
+        "device": "cuda:0",
+        "checkpoint_sha256": "92565937d65a9b91a4e897c99653c972b99cfe37067eb42d9e783af688350547"
+      },
+      "canonical_gate": {
+        "n_keys": 1029,
+        "max_abs_diff": 1.1102230246251565e-16,
+        "tolerance": 0.0001,
+        "passed": true
+      }
+    }
+  }
+}

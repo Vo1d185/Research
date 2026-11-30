@@ -1,0 +1,154 @@
+{
+  "created_utc": "2026-11-30T08:01:49+00:00",
+  "status": "registered-checkpoint",
+  "jobs": {
+    "created_utc": "2026-11-30T07:56:22+00:00",
+    "inputs": {
+      "/home/liu/Research/isoform_commot/stage2_input_n_mf_brain": {
+        "lr.csv": "daf9c4139644dda5fe4c3d8deae4982f217c8c00aa2e6378aee0b061d87a9168",
+        "entities.csv": "2262be6fbf6d8fd2705a5abb86fb70851084c9e9b360680043fda74de9f5f3c6"
+      },
+      "/home/liu/Research/isoform_commot/stage2_input_n_mf_brain_if": {
+        "lr.csv": "0f0b585ba4f1c1432acf8bdecee4dbc3dfde210f5d9cb7ed125a19e93961c08c",
+        "entities.csv": "1a278cb37e8b17d7d1e460d7a4cecd97ccf26239acf36311ec056273aa52a0f6"
+      },
+      "/home/liu/Research/isoform_commot/stage2_input_n_mf_kidney": {
+        "lr.csv": "b9a3ecda697dbcd29bb3b0924f6645bdad19824ccd75d09a64807a753c77a015",
+        "entities.csv": "ba85119a4771907cdbcb84a2d48282d0736bcb28faff3cd6c4e449ab8a8c2e8a"
+      },
+      "/home/liu/Research/isoform_commot/stage2_input_n_m_olfactory": {
+        "lr.csv": "e10a60184ebd1f037433088f003fd1656c40b83d751a6f98b50e55cafa9eaa79",
+        "entities.csv": "fe515000b7175c9b50baefb4561f144dfa052bde873bc2e8e7c2579da4619606"
+      }
+    },
+    "proteins": "/home/liu/Research/isoform_commot/analysis_spn_prep/mouse/proteins",
+    "proteins_fasta_sha256": "c404c6e04d7e35a1495dfd992a6242f1f87f510edd858a9dbed76c672442c031",
+    "unresolved_genes": [
+      "Col4a6",
+      "H2-Aa",
+      "H2-Ab1",
+      "H2-DMb2",
+      "H2-Eb1",
+      "H2-Ob",
+      "Klk6",
+      "Nrxn1",
+      "Nrxn2",
+      "Nrxn3",
+      "Pcdha1",
+      "Pcdha11",
+      "Pcdha12",
+      "Pcdha3",
+      "Pcdha5",
+      "Pcdha6",
+      "Pcdha8",
+      "Pcdhac1",
+      "Pcdhac2",
+      "Pcdhb10",
+      "Pcdhb11",
+      "Pcdhb12",
+      "Pcdhb13",
+      "Pcdhb15",
+      "Pcdhb16",
+      "Pcdhb17",
+      "Pcdhb19",
+      "Pcdhb2",
+      "Pcdhb20",
+      "Pcdhb22",
+      "Pcdhb3",
+      "Pcdhb4",
+      "Pcdhb5",
+      "Pcdhb7",
+      "Pcdhb9",
+      "Pcdhga1",
+      "Pcdhga10",
+      "Pcdhga11",
+      "Pcdhga12",
+      "Pcdhga2",
+      "Pcdhga3",
+      "Pcdhga5",
+      "Pcdhga6",
+      "Pcdhga7",
+      "Pcdhga8",
+      "Pcdhga9",
+      "Pcdhgb1",
+      "Pcdhgb2",
+      "Pcdhgb4",
+      "Pcdhgb5",
+      "Pcdhgb6",
+      "Pcdhgb7",
+      "Pcdhgc3",
+      "Pcdhgc4",
+      "Pcdhgc5",
+      "Pvr",
+      "Tac2",
+      "Tnfrsf25"
+    ],
+    "limit_pairs": 0,
+    "seed": 0,
+    "include_longest": false,
+    "n_entity_pairs": 954,
+    "n_entity_pairs_complete": 854,
+    "cross_ratio": 0.0,
+    "cross_seed": 1,
+    "cellchat": null,
+    "exclude_pairs": null,
+    "n_cross_pairs": 0,
+    "n_cross_candidates": null,
+    "n_cross_complete": 0,
+    "n_subunit_pairs": 820,
+    "n_jobs": 1640,
+    "max_tokens": 5450,
+    "n_jobs_over_official_max_tokens": 528,
+    "plm_input_sha256": "5183f3ef9cd6d78816016270942fd0234c299970f79f5cf5aee06e4eaf7db1a2"
+  },
+  "scores_sha256": "773e0c1fbc390ff4994483dfc01e19e6796a810491d168ddea4e40cd62ea574b",
+  "ppi_sha256": "c02c3cc904d7b1537a3688f8df0926965c053552ceb7664aac1ddce6306ca98a",
+  "model": {
+    "checkpoint_name": "danliu1226/PLM-interact-650M-humanV12",
+    "checkpoint_revision": "2d0e7fb3deef94efa3f217daccc79092a6a42ceb",
+    "checkpoint_sha256": "92565937d65a9b91a4e897c99653c972b99cfe37067eb42d9e783af688350547",
+    "base_model": "models/esm2_t33_650M_UR50D",
+    "torch": "2.4.1+cu121",
+    "transformers": "4.40.1",
+    "device": "cuda:0",
+    "started_utc": "2026-11-30T07:56:50+00:00",
+    "finished_utc": "2026-11-30T08:01:44+00:00"
+  },
+  "n_pairs": 954,
+  "n_scored": 854,
+  "n_missing": 100,
+  "n_homophilic": 85,
+  "homophilic_median": 0.9998725652694702,
+  "by_type": {
+    "contact": {
+      "n": 396,
+      "scored": 299,
+      "median": 0.14753443002700806,
+      "frac_gt_0_5": 0.411371237458194
+    },
+    "diffusion": {
+      "n": 558,
+      "scored": 555,
+      "median": 0.44578099250793457,
+      "frac_gt_0_5": 0.46306306306306305
+    }
+  },
+  "score_distribution": {
+    "q05_25_50_75_95": [
+      0.00022355659893940003,
+      0.0059478182811289505,
+      0.39622163586318493,
+      0.9947054386138916,
+      0.9998159140348435
+    ],
+    "frac_gt_0_99": 0.2728337236533958,
+    "frac_lt_0_01": 0.2775175644028103,
+    "frac_gt_0_5": 0.4449648711943794
+  },
+  "order_asymmetry": {
+    "mean": 0.09561506970059737,
+    "max": 0.9917548636440189
+  },
+  "panel_vs_unannotated": null,
+  "note": "Model predictions, not measured affinities. Missing = some subunit unmapped; never imputed."
+}
