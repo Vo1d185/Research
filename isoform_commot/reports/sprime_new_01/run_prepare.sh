@@ -16,6 +16,7 @@
 set -euo pipefail
 
 PLAN=reports/sprime_new_01/plan.md ; DATASETS=reports/sprime_new_01/datasets.csv
+AMEND=reports/sprime_new_01/amendment_01.md
 PREV=reports/plm_ot_multi_01/scores
 BENCH_ENV=commot-research ; PLM_ENV=plminteract ; CONDA=${CONDA_EXE:-conda}
 CKPT_NAME=danliu1226/PLM-interact-650M-humanV12 ; CKPT_REV=2d0e7fb3deef94efa3f217daccc79092a6a42ceb
@@ -37,14 +38,15 @@ done
 [[ -e "$RUNS" ]] && { echo "$RUNS exists; use a new --runs" >&2; exit 1; }
 if [[ $SMOKE -eq 1 ]]; then
   RES="$RUNS/scores"; LIMIT=(--limit-pairs "$SMOKE_PAIRS" --seed 0); SMOKE_KEYS=" hf_breast m_olfactory "
+  UNIPROT="$RUNS/uniprot"   # amendment_01: a smoke run never leaves a UniProt folder that a main run could pick up
   SMOKE_FLAG=(--smoke); RECORD=(--record-only)
 else
   [[ -n "$RES" ]] || { echo "--results is required for the main run" >&2; exit 2; }
   [[ -e "$RES" ]] && { echo "$RES exists; use a new --results" >&2; exit 1; }
-  for f in "$PLAN" "$DATASETS"; do
+  for f in "$PLAN" "$DATASETS" "$AMEND"; do
     git ls-files --error-unmatch "$f" >/dev/null 2>&1 || { echo "$f is not committed" >&2; exit 1; }
   done
-  git diff --quiet HEAD -- "$PLAN" "$DATASETS" sprime_new.py multi_data.py sprime_ot.py stage2_ppi.py proteins.py plm_score.py \
+  git diff --quiet HEAD -- "$PLAN" "$DATASETS" "$AMEND" sprime_new.py multi_data.py sprime_ot.py stage2_ppi.py proteins.py plm_score.py \
     || { echo "plan, datasets or code have uncommitted changes" >&2; exit 1; }
   LIMIT=(); SMOKE_KEYS=""; SMOKE_FLAG=(); RECORD=()
 fi
@@ -151,7 +153,12 @@ for species in mouse human; do
   while IFS=$'\t' read -r -u 3 key sp group input rest; do inputs+=("$input"); done \
     3< <(run "$BENCH_ENV" python sprime_new.py list --datasets "$DATASETS" --species "$species" --available "$RES/availability.json")
   d="$RUNS/$species"; out="$RES/$species"; u="$UNIPROT/$species"
+  [[ -e "$u" && ! -f "$u/fetch.json" ]] && { echo "$u is an incomplete download (no fetch.json); move it aside and rerun" >&2; exit 1; }
   [[ -f "$u/fetch.json" ]] || run "$BENCH_ENV" python sprime_ot.py fetch --protein-map "$out/gene/protein_map.csv" --output "$u" 2>&1 | tee "$d/fetch.log"
+  # amendment_01: the folder must have been fetched from THIS protein map and list every mapped accession
+  run "$BENCH_ENV" python sprime_new.py uniprot-gate --protein-map "$out/gene/protein_map.csv" --fetch-dir "$u" \
+      --output "$RES/gates/uniprot_$species.json" | tee -a "$RUNS/run.log" \
+    || { echo "UniProt gate ($species) failed: $u was not fetched from this run's protein map; move it aside and rerun" >&2; exit 1; }
   mkdir -p "$out/isoforms"; cp "$u/isoforms.csv" "$u/sequences.fasta" "$u/fetch.json" "$out/isoforms/"
   run "$BENCH_ENV" python sprime_ot.py jobs --input "${inputs[@]}" --isoforms "$out/isoforms" --output "$d/iso_jobs" \
       ${LIMIT[@]+"${LIMIT[@]}"} | tee "$d/iso_jobs.log"

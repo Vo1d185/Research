@@ -12,6 +12,7 @@
 set -euo pipefail
 
 PLAN=reports/sprime_new_01/plan.md ; DATASETS=reports/sprime_new_01/datasets.csv
+AMEND=reports/sprime_new_01/amendment_01.md
 SCORES=reports/sprime_new_01/scores ; PREV=reports/plm_ot_multi_01
 BENCH_ENV=commot-research ; GPU_ENV=inject-gpu ; CONDA=${CONDA_EXE:-conda}
 RUNS= ; RES= ; JOBS=8 ; GPU_JOBS=2 ; SMOKE=0 ; RESUME=0 ; WALL=0 ; SPARSE_MIN_SPOTS=15000
@@ -32,10 +33,10 @@ if [[ $SMOKE -eq 1 ]]; then
 else
   [[ -n "$RES" ]] || { echo "--results is required for the main run" >&2; exit 2; }
   [[ -e "$RES" ]] && { echo "$RES exists; use a new --results" >&2; exit 1; }
-  for f in "$PLAN" "$DATASETS" "$SCORES/availability.json"; do
+  for f in "$PLAN" "$DATASETS" "$AMEND" "$SCORES/availability.json"; do
     git ls-files --error-unmatch "$f" >/dev/null 2>&1 || { echo "$f is not committed" >&2; exit 1; }
   done
-  git diff --quiet HEAD -- "$PLAN" "$DATASETS" "$SCORES" sprime_new.py sprime_ot.py gpu_unot.py stage2_s.py commot_baseline.py exp2x.py \
+  git diff --quiet HEAD -- "$PLAN" "$DATASETS" "$AMEND" "$SCORES" sprime_new.py sprime_ot.py gpu_unot.py stage2_s.py commot_baseline.py exp2x.py \
     || { echo "plan, datasets, step-1 results or code have uncommitted changes" >&2; exit 1; }
   NITER=50000
 fi
@@ -120,8 +121,9 @@ import sys, pandas as pd
 d = pd.read_csv(sys.argv[1], dtype=str, keep_default_na=False); keys = open(sys.argv[2]).read().split()
 d[d.key.isin(keys) | (sys.argv[4] == '0')].to_csv(sys.argv[3], index=False)   # unavailable datasets stay listed (excluded)
 EOF
+# amendment_01: no pooling with plm_ot_multi_01 (its S' used an incomplete isoform list)
 run "$BENCH_ENV" python sprime_new.py summarise --datasets "$RUNS/datasets_used.csv" --runs "$RUNS" --output "$RES" \
-    --previous-datasets "$PREV/datasets.csv" --previous-summary "$PREV/summary" | tee "$RUNS/logs/summary.log"
+    | tee "$RUNS/logs/summary.log"
 
 log "6/6 copy gates and case records"
 mkdir -p "$RES/gates" "$RES/cases"

@@ -6,6 +6,8 @@
   sprime  our cost with new S' (isoform level)      (sprime_ot.py case iso_sprime, GPU solver)
 
 This script adds:
+  uniprot-gate  the UniProt isoform folder must have been fetched from this run's protein map and list every
+             mapped accession (amendment_01)
   seq-gate   V12 scores of this run vs the committed plm_ot_multi_01 scores, for sequence pairs whose two sequences
              are identical in both runs (SHA256): |diff| <= 1e-4 in both input orders
   gate       one case folder vs a committed receptor table (GPU run vs committed CPU run: |diff| <= --tol)
@@ -79,6 +81,43 @@ def seq_gate(args):
     print(f'seq gate {Path(args.new_scores).name}: {res["compared"]} identical sequence pairs compared, '
           f'max |diff| {res["max_abs_diff"]}', 'passed' if passed else 'FAILED')
     check(passed or args.record_only, 'score gate failed; stop')
+
+
+def file_sha256(path):
+    import hashlib
+    h = hashlib.sha256()
+    with open(path, 'rb') as f:
+        for block in iter(lambda: f.read(1 << 20), b''):
+            h.update(block)
+    return h.hexdigest()
+
+
+def uniprot_check(protein_map, fetch_dir):
+    """amendment_01: a UniProt isoform folder may only be used for the protein map it was fetched from, and must list
+    every mapped accession (a smoke run's folder covers only the smoke datasets' genes)."""
+    fetch_dir = Path(fetch_dir)
+    if not (fetch_dir/'fetch.json').exists():
+        return dict(passed=False, reason='no fetch.json (incomplete or missing download)')
+    meta = json.loads((fetch_dir/'fetch.json').read_text())
+    pm = pd.read_csv(protein_map, dtype=str)
+    iso = pd.read_csv(fetch_dir/'isoforms.csv', dtype=str)
+    wanted = set(pm.accession.dropna())
+    missing = sorted(wanted - set(iso.accession))
+    res = dict(status=meta.get('status'), fetched_from=meta.get('protein_map'), fetched_utc=meta.get('fetched_utc'),
+               same_protein_map=meta.get('protein_map_sha256') == file_sha256(protein_map),
+               isoforms_csv_unchanged=meta.get('isoforms_csv_sha256') == file_sha256(fetch_dir/'isoforms.csv'),
+               accessions=len(wanted), missing=len(missing), missing_examples=missing[:20])
+    res['passed'] = bool(res['status'] == 'complete' and res['same_protein_map'] and res['isoforms_csv_unchanged']
+                         and not missing)
+    return res
+
+
+def uniprot_gate(args):
+    res = uniprot_check(args.protein_map, args.fetch_dir)
+    write_json(args.output, dict(created_utc=now(), protein_map=args.protein_map, fetch_dir=args.fetch_dir, **res))
+    print(f'uniprot gate {args.fetch_dir}: {res.get("accessions")} accessions, missing {res.get("missing")}, '
+          f'same protein map {res.get("same_protein_map")}', 'passed' if res['passed'] else 'FAILED')
+    check(res['passed'], 'UniProt isoform folder does not belong to this protein map; stop (amendment_01)')
 
 
 def metric_column(folder, top_tf=TOP_TF):
@@ -221,6 +260,9 @@ def parser():
     for k in ('new-scores', 'new-seqs', 'old-scores', 'old-seqs', 'id-column', 'output'):
         s.add_argument('--' + k, required=True)
     s.add_argument('--record-only', action='store_true', help='smoke: record, do not stop')
+    u = sub.add_parser('uniprot-gate')
+    for k in ('protein-map', 'fetch-dir', 'output'):
+        u.add_argument('--' + k, required=True)
     g = sub.add_parser('gate')
     for k in ('runs', 'case', 'reference', 'column', 'output'):
         g.add_argument('--' + k, required=True)
@@ -236,4 +278,4 @@ def parser():
 
 if __name__ == '__main__':
     a = parser().parse_args()
-    {'seq-gate': seq_gate, 'gate': gate, 'summarise': summarise, 'list': list_cmd}[a.command](a)
+    {'seq-gate': seq_gate, 'uniprot-gate': uniprot_gate, 'gate': gate, 'summarise': summarise, 'list': list_cmd}[a.command](a)
