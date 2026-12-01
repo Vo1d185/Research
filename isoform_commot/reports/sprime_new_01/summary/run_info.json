@@ -1,0 +1,7 @@
+{
+  "plan": "reports/sprime_new_01/plan.md", "plan_commit": "17b2847c4d4cbc23267bcd32f5c8a4b7145f5b92", "head_commit": "199b109162aac2a20cc07e40d7b9f4795598c914",
+  "smoke": 0, "resumed": 0, "runs_dir": "analysis_spn_main", "scores": "reports/sprime_new_01/scores", "datasets": "reports/sprime_new_01/datasets.csv",
+  "jobs": 8, "gpu_jobs": 2, "gpu_env": "inject-gpu", "nitermax": 50000, "gpu_tolerance": 1e-6,
+  "sparse_distance_min_spots": 15000, "wall_seconds": 484,
+  "run_started_utc": "2026-12-01T05:36:24Z", "run_finished_utc": "2026-12-01T05:47:05Z"
+}

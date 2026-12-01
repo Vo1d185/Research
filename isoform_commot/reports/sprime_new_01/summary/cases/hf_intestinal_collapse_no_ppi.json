@@ -1,0 +1,41 @@
+{
+  "case": {
+    "name": "collapse_no_ppi",
+    "split": false,
+    "s": "none",
+    "pi": "uniform",
+    "beta": 1.0,
+    "group": "gate",
+    "nitermax": 50000
+  },
+  "dataset": "hf_intestinal",
+  "device": "cuda",
+  "input": "/home/liu/Research/isoform_commot/stage2_input_n_hf_intestinal",
+  "combo_scores_sha256": "f6270136cb593ed7a881325c65c7fe73fa3d3aeb3d81e7114ccf645dd3c40d7e",
+  "cutoff_um": 363.0757,
+  "members": 571,
+  "split_entities": 0,
+  "rows": 804,
+  "entries": 11180849,
+  "seconds": 11.5,
+  "error": "",
+  "niter": 21,
+  "cap_reached": false,
+  "checks": {
+    "row_error": 1.2197274440461925e-19,
+    "shape_error": 4.7645603283054394e-21,
+    "rows_checked": 322804,
+    "rows": 322804,
+    "kkt_shape_error": 6.394884621840902e-14,
+    "kkt_components": 10424,
+    "kkt_rows": 322804,
+    "kkt_cols": 361729,
+    "kkt_tol": 1e-15
+  },
+  "total_transport": 57603.75154170847,
+  "s_eff": {
+    "min": 1.0,
+    "max": 1.0,
+    "n_rows": 804
+  }
+}

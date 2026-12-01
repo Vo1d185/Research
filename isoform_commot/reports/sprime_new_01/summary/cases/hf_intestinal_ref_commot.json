@@ -1,0 +1,19 @@
+{
+  "case": {
+    "name": "ref_commot",
+    "group": "reference"
+  },
+  "error": "",
+  "niter": 21,
+  "cap_reached": false,
+  "total_transport": 62250.494306039305,
+  "seconds": 16.7,
+  "results": "/home/liu/Research/isoform_commot/analysis_spn_main/commot_hf_intestinal",
+  "commot": {
+    "eps": 0.2,
+    "rho": 1.0,
+    "weights": "1 0 0 0",
+    "dis_thr_um": 363.0757,
+    "check_passed": true
+  }
+}

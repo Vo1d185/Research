@@ -1,0 +1,1276 @@
+{
+  "created_utc": "2026-12-01T05:47:05+00:00",
+  "plan": "reports/sprime_new_01/plan.md",
+  "top_tf": 10,
+  "n_boot": 2000,
+  "seed": 1,
+  "excluded": {},
+  "decision": {
+    "datasets": [
+      "hf_breast",
+      "hf_prostate",
+      "hf_prostate_if",
+      "hf_prostate_normal",
+      "hf_prostate_acinar",
+      "hf_ovarian",
+      "hf_cervical",
+      "hf_intestinal",
+      "h_breast3",
+      "mf_brain",
+      "mf_brain_if",
+      "mf_kidney",
+      "m_olfactory"
+    ],
+    "clusters": 11,
+    "undetermined": false,
+    "D1_sprime_vs_commot": {
+      "delta": 0.01250411359275915,
+      "ci95": [
+        0.005199059849728136,
+        0.02078794522406206
+      ],
+      "label": "improved",
+      "datasets": 13,
+      "clusters": 11,
+      "receptors": 2097,
+      "datasets_positive": 11,
+      "datasets_negative": 2,
+      "sign_test_p": 0.0224609375,
+      "per_dataset_mean": {
+        "hf_breast": 0.004205949722459606,
+        "hf_prostate": -0.0126101819282573,
+        "hf_prostate_if": 0.02521672487429677,
+        "hf_prostate_normal": 0.02220795498814026,
+        "hf_prostate_acinar": 0.003058995901516802,
+        "hf_ovarian": 0.017394047206008116,
+        "hf_cervical": 0.03200296572955794,
+        "hf_intestinal": 0.03434642289778779,
+        "h_breast3": 0.0033209281053808875,
+        "mf_brain": 0.01508199709832621,
+        "mf_brain_if": 0.009579777126758199,
+        "mf_kidney": -0.014505268896127037,
+        "m_olfactory": 0.02270732979421772
+      }
+    },
+    "D2_sprime_vs_no_s": {
+      "delta": 0.0039961500091021725,
+      "ci95": [
+        0.0009965366782956698,
+        0.0064554372149626445
+      ],
+      "label": "improved",
+      "datasets": 13,
+      "clusters": 11,
+      "receptors": 2097,
+      "datasets_positive": 12,
+      "datasets_negative": 1,
+      "sign_test_p": 0.00341796875,
+      "per_dataset_mean": {
+        "hf_breast": 0.0033521855757773986,
+        "hf_prostate": 0.0003404327592984433,
+        "hf_prostate_if": 0.00833877849946822,
+        "hf_prostate_normal": 0.0046698579735152896,
+        "hf_prostate_acinar": 0.003727433904725539,
+        "hf_ovarian": 0.0055326260932642615,
+        "hf_cervical": 0.00529766660168093,
+        "hf_intestinal": 0.00825674688975974,
+        "h_breast3": 0.002150655001086207,
+        "mf_brain": 0.00670294591889262,
+        "mf_brain_if": 0.0049789025612812475,
+        "mf_kidney": -0.00857604202485435,
+        "m_olfactory": 0.006747000687039389
+      }
+    },
+    "D3_no_s_vs_commot": {
+      "delta": 0.008507963583656979,
+      "ci95": [
+        0.003012695256549549,
+        0.015162960554232477
+      ],
+      "label": "improved",
+      "datasets": 13,
+      "clusters": 11,
+      "receptors": 2097,
+      "datasets_positive": 10,
+      "datasets_negative": 3,
+      "sign_test_p": 0.09228515625,
+      "per_dataset_mean": {
+        "hf_breast": 0.0008537641466822074,
+        "hf_prostate": -0.012950614687555742,
+        "hf_prostate_if": 0.01687794637482855,
+        "hf_prostate_normal": 0.01753809701462497,
+        "hf_prostate_acinar": -0.0006684380032087379,
+        "hf_ovarian": 0.011861421112743855,
+        "hf_cervical": 0.026705299127877013,
+        "hf_intestinal": 0.026089676008028053,
+        "h_breast3": 0.0011702731042946804,
+        "mf_brain": 0.008379051179433588,
+        "mf_brain_if": 0.004600874565476951,
+        "mf_kidney": -0.005929226871272685,
+        "m_olfactory": 0.015960329107178334
+      }
+    }
+  },
+  "descriptive": {
+    "mouse": {
+      "datasets": [
+        "m_olfactory",
+        "mf_brain",
+        "mf_brain_if",
+        "mf_kidney"
+      ],
+      "D1_sprime_vs_commot": {
+        "delta": 0.007388554401312944,
+        "ci95": [
+          -0.013001798648035556,
+          0.02112360162061728
+        ],
+        "label": "uncertain",
+        "datasets": 4,
+        "clusters": 3,
+        "receptors": 631,
+        "datasets_positive": 3,
+        "datasets_negative": 1,
+        "sign_test_p": 0.625,
+        "per_dataset_mean": {
+          "mf_brain": 0.01508199709832621,
+          "mf_brain_if": 0.009579777126758199,
+          "mf_kidney": -0.014505268896127037,
+          "m_olfactory": 0.02270732979421772
+        }
+      },
+      "D2_sprime_vs_no_s": {
+        "delta": 0.0021776645592122405,
+        "ci95": [
+          -0.00815255034247515,
+          0.007891910516394103
+        ],
+        "label": "uncertain",
+        "datasets": 4,
+        "clusters": 3,
+        "receptors": 631,
+        "datasets_positive": 3,
+        "datasets_negative": 1,
+        "sign_test_p": 0.625,
+        "per_dataset_mean": {
+          "mf_brain": 0.00670294591889262,
+          "mf_brain_if": 0.0049789025612812475,
+          "mf_kidney": -0.00857604202485435,
+          "m_olfactory": 0.006747000687039389
+        }
+      },
+      "D3_no_s_vs_commot": {
+        "delta": 0.005210889842100704,
+        "ci95": [
+          -0.00527314049737785,
+          0.01457214506609822
+        ],
+        "label": "uncertain",
+        "datasets": 4,
+        "clusters": 3,
+        "receptors": 631,
+        "datasets_positive": 3,
+        "datasets_negative": 1,
+        "sign_test_p": 0.625,
+        "per_dataset_mean": {
+          "mf_brain": 0.008379051179433588,
+          "mf_brain_if": 0.004600874565476951,
+          "mf_kidney": -0.005929226871272685,
+          "m_olfactory": 0.015960329107178334
+        }
+      }
+    },
+    "human": {
+      "datasets": [
+        "h_breast3",
+        "hf_breast",
+        "hf_cervical",
+        "hf_intestinal",
+        "hf_ovarian",
+        "hf_prostate",
+        "hf_prostate_acinar",
+        "hf_prostate_if",
+        "hf_prostate_normal"
+      ],
+      "D1_sprime_vs_commot": {
+        "delta": 0.014705967514861851,
+        "ci95": [
+          0.006300281186289509,
+          0.024918849162242716
+        ],
+        "label": "improved",
+        "datasets": 9,
+        "clusters": 8,
+        "receptors": 1466,
+        "datasets_positive": 8,
+        "datasets_negative": 1,
+        "sign_test_p": 0.0390625,
+        "per_dataset_mean": {
+          "hf_breast": 0.004205949722459606,
+          "hf_prostate": -0.0126101819282573,
+          "hf_prostate_if": 0.02521672487429677,
+          "hf_prostate_normal": 0.02220795498814026,
+          "hf_prostate_acinar": 0.003058995901516802,
+          "hf_ovarian": 0.017394047206008116,
+          "hf_cervical": 0.03200296572955794,
+          "hf_intestinal": 0.03434642289778779,
+          "h_breast3": 0.0033209281053808875
+        }
+      },
+      "D2_sprime_vs_no_s": {
+        "delta": 0.004778867825528195,
+        "ci95": [
+          0.0030027702771941245,
+          0.006918992481042389
+        ],
+        "label": "improved",
+        "datasets": 9,
+        "clusters": 8,
+        "receptors": 1466,
+        "datasets_positive": 9,
+        "datasets_negative": 0,
+        "sign_test_p": 0.00390625,
+        "per_dataset_mean": {
+          "hf_breast": 0.0033521855757773986,
+          "hf_prostate": 0.0003404327592984433,
+          "hf_prostate_if": 0.00833877849946822,
+          "hf_prostate_normal": 0.0046698579735152896,
+          "hf_prostate_acinar": 0.003727433904725539,
+          "hf_ovarian": 0.0055326260932642615,
+          "hf_cervical": 0.00529766660168093,
+          "hf_intestinal": 0.00825674688975974,
+          "h_breast3": 0.002150655001086207
+        }
+      },
+      "D3_no_s_vs_commot": {
+        "delta": 0.009927099689333658,
+        "ci95": [
+          0.002711711116341948,
+          0.018665310191266406
+        ],
+        "label": "improved",
+        "datasets": 9,
+        "clusters": 8,
+        "receptors": 1466,
+        "datasets_positive": 7,
+        "datasets_negative": 2,
+        "sign_test_p": 0.1796875,
+        "per_dataset_mean": {
+          "hf_breast": 0.0008537641466822074,
+          "hf_prostate": -0.012950614687555742,
+          "hf_prostate_if": 0.01687794637482855,
+          "hf_prostate_normal": 0.01753809701462497,
+          "hf_prostate_acinar": -0.0006684380032087379,
+          "hf_ovarian": 0.011861421112743855,
+          "hf_cervical": 0.026705299127877013,
+          "hf_intestinal": 0.026089676008028053,
+          "h_breast3": 0.0011702731042946804
+        }
+      }
+    },
+    "ffpe": {
+      "datasets": [
+        "hf_breast",
+        "hf_cervical",
+        "hf_intestinal",
+        "hf_ovarian",
+        "hf_prostate",
+        "hf_prostate_acinar",
+        "hf_prostate_if",
+        "hf_prostate_normal",
+        "mf_brain",
+        "mf_brain_if",
+        "mf_kidney"
+      ],
+      "D1_sprime_vs_commot": {
+        "delta": 0.012305030449894621,
+        "ci95": [
+          0.003718475234643401,
+          0.02122975049135819
+        ],
+        "label": "improved",
+        "datasets": 11,
+        "clusters": 9,
+        "receptors": 1850,
+        "datasets_positive": 9,
+        "datasets_negative": 2,
+        "sign_test_p": 0.0654296875,
+        "per_dataset_mean": {
+          "hf_breast": 0.004205949722459606,
+          "hf_prostate": -0.0126101819282573,
+          "hf_prostate_if": 0.02521672487429677,
+          "hf_prostate_normal": 0.02220795498814026,
+          "hf_prostate_acinar": 0.003058995901516802,
+          "hf_ovarian": 0.017394047206008116,
+          "hf_cervical": 0.03200296572955794,
+          "hf_intestinal": 0.03434642289778779,
+          "mf_brain": 0.01508199709832621,
+          "mf_brain_if": 0.009579777126758199,
+          "mf_kidney": -0.014505268896127037
+        }
+      },
+      "D2_sprime_vs_no_s": {
+        "delta": 0.003904655011096936,
+        "ci95": [
+          0.00046582725039414724,
+          0.0064396724157583934
+        ],
+        "label": "improved",
+        "datasets": 11,
+        "clusters": 9,
+        "receptors": 1850,
+        "datasets_positive": 10,
+        "datasets_negative": 1,
+        "sign_test_p": 0.01171875,
+        "per_dataset_mean": {
+          "hf_breast": 0.0033521855757773986,
+          "hf_prostate": 0.0003404327592984433,
+          "hf_prostate_if": 0.00833877849946822,
+          "hf_prostate_normal": 0.0046698579735152896,
+          "hf_prostate_acinar": 0.003727433904725539,
+          "hf_ovarian": 0.0055326260932642615,
+          "hf_cervical": 0.00529766660168093,
+          "hf_intestinal": 0.00825674688975974,
+          "mf_brain": 0.00670294591889262,
+          "mf_brain_if": 0.0049789025612812475,
+          "mf_kidney": -0.00857604202485435
+        }
+      },
+      "D3_no_s_vs_commot": {
+        "delta": 0.008400375438797687,
+        "ci95": [
+          0.00209336891474693,
+          0.015622508262536215
+        ],
+        "label": "improved",
+        "datasets": 11,
+        "clusters": 9,
+        "receptors": 1850,
+        "datasets_positive": 8,
+        "datasets_negative": 3,
+        "sign_test_p": 0.2265625,
+        "per_dataset_mean": {
+          "hf_breast": 0.0008537641466822074,
+          "hf_prostate": -0.012950614687555742,
+          "hf_prostate_if": 0.01687794637482855,
+          "hf_prostate_normal": 0.01753809701462497,
+          "hf_prostate_acinar": -0.0006684380032087379,
+          "hf_ovarian": 0.011861421112743855,
+          "hf_cervical": 0.026705299127877013,
+          "hf_intestinal": 0.026089676008028053,
+          "mf_brain": 0.008379051179433588,
+          "mf_brain_if": 0.004600874565476951,
+          "mf_kidney": -0.005929226871272685
+        }
+      }
+    },
+    "fresh_frozen": {
+      "datasets": [
+        "h_breast3",
+        "m_olfactory"
+      ],
+      "D1_sprime_vs_commot": {
+        "delta": 0.013995222152675662,
+        "ci95": [
+          0.0011219744999924413,
+          0.0265913330625136
+        ],
+        "label": "improved",
+        "datasets": 2,
+        "clusters": 2,
+        "receptors": 247,
+        "datasets_positive": 2,
+        "datasets_negative": 0,
+        "sign_test_p": 0.5,
+        "per_dataset_mean": {
+          "h_breast3": 0.0033209281053808875,
+          "m_olfactory": 0.02270732979421772
+        }
+      },
+      "D2_sprime_vs_no_s": {
+        "delta": 0.0046814364314086065,
+        "ci95": [
+          0.0010354064588716026,
+          0.009172976745707318
+        ],
+        "label": "improved",
+        "datasets": 2,
+        "clusters": 2,
+        "receptors": 247,
+        "datasets_positive": 2,
+        "datasets_negative": 0,
+        "sign_test_p": 0.5,
+        "per_dataset_mean": {
+          "h_breast3": 0.002150655001086207,
+          "m_olfactory": 0.006747000687039389
+        }
+      },
+      "D3_no_s_vs_commot": {
+        "delta": 0.009313785721267056,
+        "ci95": [
+          -0.000740126111212731,
+          0.018984886208270994
+        ],
+        "label": "uncertain",
+        "datasets": 2,
+        "clusters": 2,
+        "receptors": 247,
+        "datasets_positive": 2,
+        "datasets_negative": 0,
+        "sign_test_p": 0.5,
+        "per_dataset_mean": {
+          "h_breast3": 0.0011702731042946804,
+          "m_olfactory": 0.015960329107178334
+        }
+      }
+    },
+    "top_tf_5": {
+      "datasets": [
+        "h_breast3",
+        "hf_breast",
+        "hf_cervical",
+        "hf_intestinal",
+        "hf_ovarian",
+        "hf_prostate",
+        "hf_prostate_acinar",
+        "hf_prostate_if",
+        "hf_prostate_normal",
+        "m_olfactory",
+        "mf_brain",
+        "mf_brain_if",
+        "mf_kidney"
+      ],
+      "D1_sprime_vs_commot": {
+        "delta": 0.006871254604919597,
+        "ci95": [
+          0.00034575346839775664,
+          0.013796889245272077
+        ],
+        "label": "improved",
+        "datasets": 13,
+        "clusters": 11,
+        "receptors": 1809,
+        "datasets_positive": 10,
+        "datasets_negative": 3,
+        "sign_test_p": 0.09228515625,
+        "per_dataset_mean": {
+          "hf_breast": -2.7834590114105898e-05,
+          "hf_prostate": -0.018681306587781117,
+          "hf_prostate_if": 0.011715915141783844,
+          "hf_prostate_normal": 0.012167079142854512,
+          "hf_prostate_acinar": 0.0012157479688216398,
+          "hf_ovarian": 0.012228914564485034,
+          "hf_cervical": 0.02261825678068267,
+          "hf_intestinal": 0.025566048954421414,
+          "h_breast3": 0.004581093540308263,
+          "mf_brain": 0.011943765882473105,
+          "mf_brain_if": 0.005475321112899117,
+          "mf_kidney": -0.01346301256460908,
+          "m_olfactory": 0.014449208385929311
+        }
+      },
+      "D2_sprime_vs_no_s": {
+        "delta": 0.002856774553826301,
+        "ci95": [
+          -0.00025684056870073975,
+          0.0053734428515216336
+        ],
+        "label": "uncertain",
+        "datasets": 13,
+        "clusters": 11,
+        "receptors": 1809,
+        "datasets_positive": 11,
+        "datasets_negative": 2,
+        "sign_test_p": 0.0224609375,
+        "per_dataset_mean": {
+          "hf_breast": 0.00393117574333613,
+          "hf_prostate": -0.0009153677049348818,
+          "hf_prostate_if": 0.005388697773910315,
+          "hf_prostate_normal": 0.002210776401911735,
+          "hf_prostate_acinar": 0.0029881875386434434,
+          "hf_ovarian": 0.0048434003267118116,
+          "hf_cervical": 0.002770796114598398,
+          "hf_intestinal": 0.007909489808885142,
+          "h_breast3": 0.003373447109433116,
+          "mf_brain": 0.004443199366122672,
+          "mf_brain_if": 0.003100608740135729,
+          "mf_kidney": -0.009185971722263049,
+          "m_olfactory": 0.007255012415288899
+        }
+      },
+      "D3_no_s_vs_commot": {
+        "delta": 0.0040144800510932945,
+        "ci95": [
+          -0.0009628921674435878,
+          0.009281623209893446
+        ],
+        "label": "uncertain",
+        "datasets": 13,
+        "clusters": 11,
+        "receptors": 1809,
+        "datasets_positive": 9,
+        "datasets_negative": 4,
+        "sign_test_p": 0.266845703125,
+        "per_dataset_mean": {
+          "hf_breast": -0.003959010333450235,
+          "hf_prostate": -0.01776593888284624,
+          "hf_prostate_if": 0.006327217367873528,
+          "hf_prostate_normal": 0.009956302740942778,
+          "hf_prostate_acinar": -0.0017724395698218032,
+          "hf_ovarian": 0.007385514237773223,
+          "hf_cervical": 0.019847460666084272,
+          "hf_intestinal": 0.017656559145536276,
+          "h_breast3": 0.0012076464308751473,
+          "mf_brain": 0.007500566516350434,
+          "mf_brain_if": 0.002374712372763388,
+          "mf_kidney": -0.004277040842346032,
+          "m_olfactory": 0.007194195970640413
+        }
+      }
+    },
+    "top_tf_20": {
+      "datasets": [
+        "h_breast3",
+        "hf_breast",
+        "hf_cervical",
+        "hf_intestinal",
+        "hf_ovarian",
+        "hf_prostate",
+        "hf_prostate_acinar",
+        "hf_prostate_if",
+        "hf_prostate_normal",
+        "m_olfactory",
+        "mf_brain",
+        "mf_brain_if",
+        "mf_kidney"
+      ],
+      "D1_sprime_vs_commot": {
+        "delta": 0.014541720319974718,
+        "ci95": [
+          0.006522184947773515,
+          0.023521951609285215
+        ],
+        "label": "improved",
+        "datasets": 13,
+        "clusters": 11,
+        "receptors": 2196,
+        "datasets_positive": 11,
+        "datasets_negative": 2,
+        "sign_test_p": 0.0224609375,
+        "per_dataset_mean": {
+          "hf_breast": 0.010280365296894583,
+          "hf_prostate": -0.016246787171748073,
+          "hf_prostate_if": 0.028481452370630763,
+          "hf_prostate_normal": 0.026891776364073076,
+          "hf_prostate_acinar": 0.003410708995054083,
+          "hf_ovarian": 0.022057394178534757,
+          "hf_cervical": 0.03979928390519812,
+          "hf_intestinal": 0.03385181231245179,
+          "h_breast3": 0.004020953332091744,
+          "mf_brain": 0.015025877278277764,
+          "mf_brain_if": 0.008577917247857645,
+          "mf_kidney": -0.014090352991823861,
+          "m_olfactory": 0.024072713427564053
+        }
+      },
+      "D2_sprime_vs_no_s": {
+        "delta": 0.005208545673517127,
+        "ci95": [
+          0.002346450743214398,
+          0.007471539401298872
+        ],
+        "label": "improved",
+        "datasets": 13,
+        "clusters": 11,
+        "receptors": 2196,
+        "datasets_positive": 12,
+        "datasets_negative": 1,
+        "sign_test_p": 0.00341796875,
+        "per_dataset_mean": {
+          "hf_breast": 0.005522840962244069,
+          "hf_prostate": 0.0020375364108114603,
+          "hf_prostate_if": 0.010476154221290567,
+          "hf_prostate_normal": 0.007053779795908276,
+          "hf_prostate_acinar": 0.00499330794554635,
+          "hf_ovarian": 0.006192405803943643,
+          "hf_cervical": 0.007831172697877364,
+          "hf_intestinal": 0.009313462304819355,
+          "h_breast3": 0.00266245705478492,
+          "mf_brain": 0.006344199870982093,
+          "mf_brain_if": 0.004252531216664527,
+          "mf_kidney": -0.007363801819979571,
+          "m_olfactory": 0.007182300544020338
+        }
+      },
+      "D3_no_s_vs_commot": {
+        "delta": 0.00933317464645759,
+        "ci95": [
+          0.003020885423072732,
+          0.016854899762537696
+        ],
+        "label": "improved",
+        "datasets": 13,
+        "clusters": 11,
+        "receptors": 2196,
+        "datasets_positive": 10,
+        "datasets_negative": 3,
+        "sign_test_p": 0.09228515625,
+        "per_dataset_mean": {
+          "hf_breast": 0.004757524334650514,
+          "hf_prostate": -0.01828432358255953,
+          "hf_prostate_if": 0.01800529814934019,
+          "hf_prostate_normal": 0.0198379965681648,
+          "hf_prostate_acinar": -0.0015825989504922669,
+          "hf_ovarian": 0.01586498837459111,
+          "hf_cervical": 0.03196811120732076,
+          "hf_intestinal": 0.024538350007632437,
+          "h_breast3": 0.0013584962773068227,
+          "mf_brain": 0.008681677407295672,
+          "mf_brain_if": 0.004325386031193119,
+          "mf_kidney": -0.006726551171844293,
+          "m_olfactory": 0.016890412883543718
+        }
+      }
+    }
+  },
+  "per_dataset": {
+    "hf_breast": {
+      "species": "human",
+      "cluster": "human_ffpe_breast",
+      "preservation": "ffpe",
+      "status": {
+        "commot": {
+          "error": "",
+          "device": null,
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 9.3,
+          "total_transport": 37068.767342352
+        },
+        "no_s": {
+          "error": "",
+          "device": "cuda",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 5259544,
+          "rows": 573,
+          "seconds": 6.7,
+          "total_transport": 32435.552886228194
+        },
+        "sprime": {
+          "error": "",
+          "device": "cuda",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 34722895,
+          "rows": 3051,
+          "seconds": 42.2,
+          "total_transport": 9140.668038616497
+        }
+      },
+      "failed": [],
+      "transport_vs_no_s": {
+        "commot": 1.1428437021676614,
+        "no_s": 1.0,
+        "sprime": 0.28181015044443813
+      },
+      "receptors": 175,
+      "M": {
+        "commot": 0.08295456021899424,
+        "no_s": 0.08380832436567645,
+        "sprime": 0.08716050994145384
+      }
+    },
+    "hf_prostate": {
+      "species": "human",
+      "cluster": "human_ffpe_prostate_cancer",
+      "preservation": "ffpe",
+      "status": {
+        "commot": {
+          "error": "",
+          "device": null,
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 13.6,
+          "total_transport": 37638.471035996125
+        },
+        "no_s": {
+          "error": "",
+          "device": "cuda",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 7086948,
+          "rows": 592,
+          "seconds": 9.0,
+          "total_transport": 35761.64486124893
+        },
+        "sprime": {
+          "error": "",
+          "device": "cuda",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 40476889,
+          "rows": 2877,
+          "seconds": 44.8,
+          "total_transport": 9241.039296259985
+        }
+      },
+      "failed": [],
+      "transport_vs_no_s": {
+        "commot": 1.0524815394266416,
+        "no_s": 1.0,
+        "sprime": 0.25840643885688575
+      },
+      "receptors": 162,
+      "M": {
+        "commot": 0.057479319151579764,
+        "no_s": 0.04452870446402404,
+        "sprime": 0.044869137223322475
+      }
+    },
+    "hf_prostate_if": {
+      "species": "human",
+      "cluster": "human_ffpe_prostate_cancer",
+      "preservation": "ffpe",
+      "status": {
+        "commot": {
+          "error": "",
+          "device": null,
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 12.7,
+          "total_transport": 37295.38317771621
+        },
+        "no_s": {
+          "error": "",
+          "device": "cuda",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 7341405,
+          "rows": 631,
+          "seconds": 9.4,
+          "total_transport": 33287.186593484184
+        },
+        "sprime": {
+          "error": "",
+          "device": "cuda",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 46014258,
+          "rows": 3120,
+          "seconds": 46.7,
+          "total_transport": 8164.353669123895
+        }
+      },
+      "failed": [],
+      "transport_vs_no_s": {
+        "commot": 1.1204125969905974,
+        "no_s": 1.0,
+        "sprime": 0.24527016262533977
+      },
+      "receptors": 144,
+      "M": {
+        "commot": 0.07649277400710933,
+        "no_s": 0.09337072038193789,
+        "sprime": 0.1017094988814061
+      }
+    },
+    "hf_prostate_normal": {
+      "species": "human",
+      "cluster": "human_ffpe_prostate_normal",
+      "preservation": "ffpe",
+      "status": {
+        "commot": {
+          "error": "",
+          "device": null,
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 3.2,
+          "total_transport": 17145.15598867736
+        },
+        "no_s": {
+          "error": "",
+          "device": "cuda",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 1843884,
+          "rows": 452,
+          "seconds": 3.3,
+          "total_transport": 15400.203066065636
+        },
+        "sprime": {
+          "error": "",
+          "device": "cuda",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 13693624,
+          "rows": 2315,
+          "seconds": 14.1,
+          "total_transport": 3818.2169138151094
+        }
+      },
+      "failed": [],
+      "transport_vs_no_s": {
+        "commot": 1.1133071372582568,
+        "no_s": 1.0,
+        "sprime": 0.24793289396479157
+      },
+      "receptors": 118,
+      "M": {
+        "commot": 0.056228100354998777,
+        "no_s": 0.07376619736962375,
+        "sprime": 0.07843605534313904
+      }
+    },
+    "hf_prostate_acinar": {
+      "species": "human",
+      "cluster": "human_ffpe_prostate_acinar",
+      "preservation": "ffpe",
+      "status": {
+        "commot": {
+          "error": "",
+          "device": null,
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 14.7,
+          "total_transport": 45591.54612789426
+        },
+        "no_s": {
+          "error": "",
+          "device": "cuda",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 8326685,
+          "rows": 696,
+          "seconds": 9.4,
+          "total_transport": 43345.22244579188
+        },
+        "sprime": {
+          "error": "",
+          "device": "cuda",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 42559383,
+          "rows": 3592,
+          "seconds": 40.2,
+          "total_transport": 11585.269064612647
+        }
+      },
+      "failed": [],
+      "transport_vs_no_s": {
+        "commot": 1.051824020165352,
+        "no_s": 1.0,
+        "sprime": 0.2672790312496687
+      },
+      "receptors": 188,
+      "M": {
+        "commot": 0.0657769974239857,
+        "no_s": 0.06510855942077695,
+        "sprime": 0.0688359933255025
+      }
+    },
+    "hf_ovarian": {
+      "species": "human",
+      "cluster": "human_ffpe_ovarian",
+      "preservation": "ffpe",
+      "status": {
+        "commot": {
+          "error": "",
+          "device": null,
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 21.4,
+          "total_transport": 67994.24446510166
+        },
+        "no_s": {
+          "error": "",
+          "device": "cuda",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 14991641,
+          "rows": 695,
+          "seconds": 16.4,
+          "total_transport": 62682.869656112845
+        },
+        "sprime": {
+          "error": "",
+          "device": "cuda",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 86248649,
+          "rows": 3964,
+          "seconds": 83.9,
+          "total_transport": 20886.79107057287
+        }
+      },
+      "failed": [],
+      "transport_vs_no_s": {
+        "commot": 1.0847340722932401,
+        "no_s": 1.0,
+        "sprime": 0.33321370232666087
+      },
+      "receptors": 205,
+      "M": {
+        "commot": 0.1156499337759241,
+        "no_s": 0.12751135488866797,
+        "sprime": 0.1330439809819322
+      }
+    },
+    "hf_cervical": {
+      "species": "human",
+      "cluster": "human_ffpe_cervical",
+      "preservation": "ffpe",
+      "status": {
+        "commot": {
+          "error": "",
+          "device": null,
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 13.4,
+          "total_transport": 53426.74959011501
+        },
+        "no_s": {
+          "error": "",
+          "device": "cuda",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 8152798,
+          "rows": 584,
+          "seconds": 8.8,
+          "total_transport": 51433.092871305504
+        },
+        "sprime": {
+          "error": "",
+          "device": "cuda",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 37472062,
+          "rows": 2986,
+          "seconds": 33.3,
+          "total_transport": 15476.81389495398
+        }
+      },
+      "failed": [],
+      "transport_vs_no_s": {
+        "commot": 1.038762139461416,
+        "no_s": 1.0,
+        "sprime": 0.3009115927303778
+      },
+      "receptors": 155,
+      "M": {
+        "commot": 0.09701853246266706,
+        "no_s": 0.12372383159054409,
+        "sprime": 0.129021498192225
+      }
+    },
+    "hf_intestinal": {
+      "species": "human",
+      "cluster": "human_ffpe_intestinal",
+      "preservation": "ffpe",
+      "status": {
+        "commot": {
+          "error": "",
+          "device": null,
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 16.7,
+          "total_transport": 62250.494306039305
+        },
+        "no_s": {
+          "error": "",
+          "device": "cuda",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 11180849,
+          "rows": 804,
+          "seconds": 11.5,
+          "total_transport": 57603.75154170847
+        },
+        "sprime": {
+          "error": "",
+          "device": "cuda",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 57317893,
+          "rows": 3948,
+          "seconds": 58.9,
+          "total_transport": 15035.411074468402
+        }
+      },
+      "failed": [],
+      "transport_vs_no_s": {
+        "commot": 1.0806673634956974,
+        "no_s": 1.0,
+        "sprime": 0.26101444215107916
+      },
+      "receptors": 208,
+      "M": {
+        "commot": 0.0758587127586797,
+        "no_s": 0.10194838876670774,
+        "sprime": 0.11020513565646749
+      }
+    },
+    "h_breast3": {
+      "species": "human",
+      "cluster": "human_ff_breast_130",
+      "preservation": "fresh_frozen",
+      "status": {
+        "commot": {
+          "error": "",
+          "device": null,
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 6.2,
+          "total_transport": 23107.41580136474
+        },
+        "no_s": {
+          "error": "",
+          "device": "cuda",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 3206355,
+          "rows": 313,
+          "seconds": 3.6,
+          "total_transport": 19915.42256577269
+        },
+        "sprime": {
+          "error": "",
+          "device": "cuda",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 30467865,
+          "rows": 1751,
+          "seconds": 28.5,
+          "total_transport": 6757.321439365405
+        }
+      },
+      "failed": [],
+      "transport_vs_no_s": {
+        "commot": 1.1602774545732168,
+        "no_s": 1.0,
+        "sprime": 0.33930093208159007
+      },
+      "receptors": 111,
+      "M": {
+        "commot": 0.07153553652641807,
+        "no_s": 0.07270580963071274,
+        "sprime": 0.07485646463179899
+      }
+    },
+    "mf_brain": {
+      "species": "mouse",
+      "cluster": "mouse_ffpe_brain",
+      "preservation": "ffpe",
+      "status": {
+        "commot": {
+          "error": "",
+          "device": null,
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 13.8,
+          "total_transport": 63232.096464084105
+        },
+        "no_s": {
+          "error": "",
+          "device": "cuda",
+          "niter": 31,
+          "cap_reached": false,
+          "entries": 5806592,
+          "rows": 729,
+          "seconds": 6.3,
+          "total_transport": 64929.905385423146
+        },
+        "sprime": {
+          "error": "",
+          "device": "cuda",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 21518340,
+          "rows": 1809,
+          "seconds": 18.2,
+          "total_transport": 35204.9033127276
+        }
+      },
+      "failed": [],
+      "transport_vs_no_s": {
+        "commot": 0.9738516649414338,
+        "no_s": 1.0,
+        "sprime": 0.5421985925245342
+      },
+      "receptors": 164,
+      "M": {
+        "commot": 0.024725350148954703,
+        "no_s": 0.033104401328388294,
+        "sprime": 0.03980734724728091
+      }
+    },
+    "mf_brain_if": {
+      "species": "mouse",
+      "cluster": "mouse_ffpe_brain",
+      "preservation": "ffpe",
+      "status": {
+        "commot": {
+          "error": "",
+          "device": null,
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 14.5,
+          "total_transport": 64555.25982666799
+        },
+        "no_s": {
+          "error": "",
+          "device": "cuda",
+          "niter": 31,
+          "cap_reached": false,
+          "entries": 5972112,
+          "rows": 706,
+          "seconds": 6.5,
+          "total_transport": 66719.25447922006
+        },
+        "sprime": {
+          "error": "",
+          "device": "cuda",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 22427138,
+          "rows": 1777,
+          "seconds": 19.4,
+          "total_transport": 36067.56404655155
+        }
+      },
+      "failed": [],
+      "transport_vs_no_s": {
+        "commot": 0.9675656649726796,
+        "no_s": 1.0,
+        "sprime": 0.5405870363522259
+      },
+      "receptors": 162,
+      "M": {
+        "commot": 0.01981548192679483,
+        "no_s": 0.02441635649227178,
+        "sprime": 0.029395259053553023
+      }
+    },
+    "mf_kidney": {
+      "species": "mouse",
+      "cluster": "mouse_ffpe_kidney",
+      "preservation": "ffpe",
+      "status": {
+        "commot": {
+          "error": "",
+          "device": null,
+          "niter": 21,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 17.3,
+          "total_transport": 66873.48285513512
+        },
+        "no_s": {
+          "error": "",
+          "device": "cuda",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 12679501,
+          "rows": 597,
+          "seconds": 14.7,
+          "total_transport": 56201.12065060978
+        },
+        "sprime": {
+          "error": "",
+          "device": "cuda",
+          "niter": 21,
+          "cap_reached": false,
+          "entries": 26323880,
+          "rows": 1446,
+          "seconds": 25.9,
+          "total_transport": 30260.43854081273
+        }
+      },
+      "failed": [],
+      "transport_vs_no_s": {
+        "commot": 1.1898958967539652,
+        "no_s": 1.0,
+        "sprime": 0.5384312303830263
+      },
+      "receptors": 169,
+      "M": {
+        "commot": 0.13836095394800016,
+        "no_s": 0.13243172707672746,
+        "sprime": 0.1238556850518731
+      }
+    },
+    "m_olfactory": {
+      "species": "mouse",
+      "cluster": "mouse_olfactory_bulb",
+      "preservation": "fresh_frozen",
+      "status": {
+        "commot": {
+          "error": "",
+          "device": null,
+          "niter": 31,
+          "cap_reached": false,
+          "entries": null,
+          "rows": null,
+          "seconds": 3.5,
+          "total_transport": 22288.646707090644
+        },
+        "no_s": {
+          "error": "",
+          "device": "cuda",
+          "niter": 31,
+          "cap_reached": false,
+          "entries": 1537387,
+          "rows": 507,
+          "seconds": 2.5,
+          "total_transport": 20301.878898112634
+        },
+        "sprime": {
+          "error": "",
+          "device": "cuda",
+          "niter": 31,
+          "cap_reached": false,
+          "entries": 4973343,
+          "rows": 1409,
+          "seconds": 3.2,
+          "total_transport": 11968.439434268414
+        }
+      },
+      "failed": [],
+      "transport_vs_no_s": {
+        "commot": 1.0978612777146803,
+        "no_s": 1.0,
+        "sprime": 0.5895237329674476
+      },
+      "receptors": 136,
+      "M": {
+        "commot": 0.05631191852075019,
+        "no_s": 0.07227224762792853,
+        "sprime": 0.07901924831496793
+      }
+    }
+  },
+  "note": "decisions = pooled over the 13 new datasets; every other grouping is descriptive"
+}

@@ -1,0 +1,41 @@
+{
+  "case": {
+    "name": "iso_sprime",
+    "split": true,
+    "s": "sprime",
+    "pi": "uniform",
+    "beta": 1.0,
+    "group": "decision",
+    "nitermax": 50000
+  },
+  "dataset": "hf_breast",
+  "device": "cuda",
+  "input": "/home/liu/Research/isoform_commot/stage2_input_n_hf_breast",
+  "combo_scores_sha256": "f6270136cb593ed7a881325c65c7fe73fa3d3aeb3d81e7114ccf645dd3c40d7e",
+  "cutoff_um": 363.0757,
+  "members": 1098,
+  "split_entities": 241,
+  "rows": 3051,
+  "entries": 34722895,
+  "seconds": 42.2,
+  "error": "",
+  "niter": 21,
+  "cap_reached": false,
+  "checks": {
+    "row_error": 2.354751593366955e-19,
+    "shape_error": 6.988021814847978e-21,
+    "rows_checked": 517721,
+    "rows": 517721,
+    "kkt_shape_error": 9.237055564881302e-14,
+    "kkt_components": 6993,
+    "kkt_rows": 517721,
+    "kkt_cols": 557734,
+    "kkt_tol": 1e-15
+  },
+  "total_transport": 9140.668038616497,
+  "s_eff": {
+    "min": 1.6725226107156045e-06,
+    "max": 1.0,
+    "n_rows": 3051
+  }
+}

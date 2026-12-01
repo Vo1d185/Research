@@ -1,0 +1,41 @@
+{
+  "case": {
+    "name": "collapse_no_ppi",
+    "split": false,
+    "s": "none",
+    "pi": "uniform",
+    "beta": 1.0,
+    "group": "gate",
+    "nitermax": 50000
+  },
+  "dataset": "mf_brain",
+  "device": "cuda",
+  "input": "/home/liu/Research/isoform_commot/stage2_input_n_mf_brain",
+  "combo_scores_sha256": "795b6b7420b030f5f81c1208cc673bc1dccfcdc4814b5f300a9d1e1a2023f619",
+  "cutoff_um": 363.0757,
+  "members": 476,
+  "split_entities": 0,
+  "rows": 729,
+  "entries": 5806592,
+  "seconds": 6.3,
+  "error": "",
+  "niter": 31,
+  "cap_reached": false,
+  "checks": {
+    "row_error": 1.3383120566617945e-19,
+    "shape_error": 6.45862622281404e-21,
+    "rows_checked": 213772,
+    "rows": 213772,
+    "kkt_shape_error": 6.039613253960852e-14,
+    "kkt_components": 9504,
+    "kkt_rows": 213772,
+    "kkt_cols": 247326,
+    "kkt_tol": 1e-15
+  },
+  "total_transport": 64929.905385423146,
+  "s_eff": {
+    "min": 1.0,
+    "max": 1.0,
+    "n_rows": 729
+  }
+}

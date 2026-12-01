@@ -1,0 +1,41 @@
+{
+  "case": {
+    "name": "collapse_no_ppi",
+    "split": false,
+    "s": "none",
+    "pi": "uniform",
+    "beta": 1.0,
+    "group": "gate",
+    "nitermax": 50000
+  },
+  "dataset": "mf_kidney",
+  "device": "cuda",
+  "input": "/home/liu/Research/isoform_commot/stage2_input_n_mf_kidney",
+  "combo_scores_sha256": "795b6b7420b030f5f81c1208cc673bc1dccfcdc4814b5f300a9d1e1a2023f619",
+  "cutoff_um": 363.0757,
+  "members": 431,
+  "split_entities": 0,
+  "rows": 597,
+  "entries": 12679501,
+  "seconds": 14.7,
+  "error": "",
+  "niter": 21,
+  "cap_reached": false,
+  "checks": {
+    "row_error": 2.7731858693105793e-18,
+    "shape_error": 5.399835038746165e-21,
+    "rows_checked": 294920,
+    "rows": 294920,
+    "kkt_shape_error": 5.861977570020827e-14,
+    "kkt_components": 8545,
+    "kkt_rows": 294920,
+    "kkt_cols": 342225,
+    "kkt_tol": 1e-15
+  },
+  "total_transport": 56201.12065060978,
+  "s_eff": {
+    "min": 1.0,
+    "max": 1.0,
+    "n_rows": 597
+  }
+}

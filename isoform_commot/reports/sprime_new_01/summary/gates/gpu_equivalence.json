@@ -1,0 +1,19 @@
+{
+  "entries": 4598429,
+  "iterations": 501,
+  "order_preserved": true,
+  "max_abs_diff": 1.6517142471458857e-20,
+  "max_rel_diff": 2.4978688934208696e-15,
+  "cpu_seconds": 62.521,
+  "port_seconds": 3.868,
+  "speedup": 16.16,
+  "variant": "none",
+  "norm": "raw",
+  "beta": 1.0,
+  "eps": 0.2,
+  "rho": 1.0,
+  "diffusion_cutoff_um": 363.0757,
+  "device": "cuda",
+  "tolerance": 1e-09,
+  "passed": true
+}

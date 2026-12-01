@@ -1,0 +1,12 @@
+{
+  "created_utc": "2026-12-01T05:38:46+00:00",
+  "runs": "analysis_spn_main/gate_post",
+  "case": "collapse_no_ppi",
+  "reference": "reports/plm_ot_multi_01/summary/post_receptor_partial_spearman.csv",
+  "column": "no_s",
+  "receptors": 138,
+  "missing_here": [],
+  "max_abs_diff": 0.0,
+  "tolerance": 1e-06,
+  "passed": true
+}
